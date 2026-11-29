@@ -1,5 +1,85 @@
 [
  {
+  "id": "e560f62aec052fed",
+  "url": "https://news.pollstar.com/2026/11/28/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85/",
+  "title": "Mike Love, Co-Founder Of Beach Boys And Lead Singer Of ‘California Girls,’ Has Died At 85",
+  "summary": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85. Love, who had called off numerous Beach Boys shows this year, died Saturday, h…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-29T05:45:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "a9787eb6b8b02373",
+  "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+  "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+  "summary": "Vocalist and songwriter Mike Love, a co-founding member of the Beach Boys and the group’s longest-standing mainstay, died Saturday. He was 85. “With great respect, I share that Mike Love died this evening, surrounded by family,” said his press representative, Katie Altman. “An A…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-29T03:57:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "6ab009137bb473bc",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUZhVmJtOU9QNXNkOG00d1gySzNISm0wTjdfalJUU2JMaXpjajF1ZmRjUG53ODd4M1pPc0gwdDh1Njl1R3hrV2pJYU9TUmllUnMzTGpCbkpDT3haR1NfRzVLVVZ3TzB0ZU44TVdNMmluODY2Y1A2YXEwTXMyV1FCU0hVQldNNmNPMDJYR3FJSTdjaXNsVnRzQ2NHM3FaRjlUUXI4YTJxeVVmcjVmekZPWnRJNlhhVFJJODJ6dzA0aUJadw?oc=5",
+  "title": "Songwriters Get A 2027 Raise On Vinyl, CDs & Downloads, But There's A Catch & Eminem Is Fighting It",
+  "summary": "Songwriters Get A 2027 Raise On Vinyl, CDs & Downloads, But There's A Catch & Eminem Is Fighting It AllHipHop",
+  "source": "AllHipHop",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-29T00:02:21.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "f7ef2088a867b84b",
+  "url": "https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/",
+  "title": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’",
+  "summary": "Kelly Osbourne spoke candidly about her struggles with her weight following the death of her father, Ozzy, and the “fucking cruel” body-shaming that ensued in the months following in a new interview with The Telegraph, published Saturday. “My life [recently] has been so low. I m…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-28T20:34:52.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "d8f0b0faf1cb3bbf",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2VyVVVKRnQxcWJIMk96OE1aNU5rVW9HTVpDSXZpbWFSQllZRmhaTmZaamhHUGxDVnJ6Y3VrZzRZSW5kVTVDVXZIQkJYNVBZamNnR0gyeU9WOFoxTEREQzk5U1pSV2JFZjVaSzUtNnM3SDFsazlKX0FFN3c5WVdjb3J5cGdjQi10MGpzMHA1U3JSZElSMl9VZnpBUFFxSGJqdHJ6Z2NYVV9hRk9WMm1KYnZjczd4NlVwZWdvaHFrTQ?oc=5",
+  "title": "Faces Of The Independent Sector – Ukrainian Music Today: Six Voices From The Industry",
+  "summary": "Faces Of The Independent Sector – Ukrainian Music Today: Six Voices From The Industry CelebrityAccess",
+  "source": "CelebrityAccess",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-28T16:17:22.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
   "id": "3a25833b254e9ece",
   "url": "https://www.digitalmusicnews.com/2026/11/27/wu-tang-clan-thanksgiving-day-halftime/",
   "title": "Wu-Tang Clan Thanksgiving Day Halftime Show Performance Arrives Amid Broader NFL ‘Mini-Festival,’ Including U2, Miranda Lambert, Goo Goo Dolls & More",
@@ -952,6 +1032,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "247055f3e64eee2d",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXZuR0FSU2pMbHZrNmVJZzRpNHpURjJCOWo3dG5QaXZkcUJ4VWdiOVBNZ1VaQzJ5XzJkSmJfVGdrdUoyc1JuZnRDYjN3YjZQRXVqZk94NWJaTFhQdXJzTXNldC1hcjVFX0M4NGVTd20tSVd1Y0xURzdpYVVONUFYc1hQQmlZOTBXMWpVNlh5NzJURWNvWVE?oc=5",
+  "title": "Roblox Music Licensing Deal With PRS for Music",
+  "summary": "Roblox Music Licensing Deal With PRS for Music InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-26T03:31:04.000Z",
+  "entities": [
+   "prs"
+  ],
+  "types": [
+   "pro"
+  ],
+  "topics": [],
+  "score": 18,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
  },
  {
   "id": "fbd9d145eb9e308e",
@@ -2453,6 +2553,28 @@
   "firstSeen": "2026-11-25T17:08:20.048Z"
  },
  {
+  "id": "31c631da39020de6",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmhYMnVFVFRfeW1QTmNnV19tdFhheGg1UkhuY3B5RFhkb3hoOENXcktwSGpJajlmelJ2RmRhWTZBTTdvWFNnb1FmT2MzVURET29ieVZZVm5uUjhRVnlfRU42cmQ1YkVBMzhKVHltMFBybUpuMEZwVjN0SjdRZkROWV8zUQ?oc=5",
+  "title": "Tidal Is the First Streaming Service to Ban AI Music",
+  "summary": "Tidal Is the First Streaming Service to Ban AI Music Rolling Stone",
+  "source": "Rolling Stone",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-24T21:20:28.000Z",
+  "entities": [
+   "tidal"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 22,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
   "id": "4143704d50f4497d",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWENXS3lFYmVGektYSmw1eXhlelpBMlRqNzQzZmpiTjV5U0c2OUZTaGZlVnMtdllDRXNFNmt4TjhWQjBsUjNUY3pvNFlpWVE4MTJyRHNsR1Fsb0dBRlNCSjJsZHd0bTNGQUI0TXBYRVdlRDNKSW9mS2pYWk9KV0lOd3l5SXMyb1ZIenVFSGpLV3IyMTVpaXlfYTNlZU8wNTktQnQ4?oc=5",
   "title": "Eminem’s Publishers Add 108 Alleged AI Tracks to Suno Copyright Lawsuit",
@@ -3918,6 +4040,26 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-11-23T17:59:15.347Z"
+ },
+ {
+  "id": "76680d767fadff70",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXBIcTdPS21wVUtQTmxhWndxZzJUMUFDME9DTGgxbzk5czYyWFlPQ2lyalZhanBOcVZ2YWVWRm02TWFyN1dMTGRKTjRxR1g1RVdUMnVGeFZ4MXEtOU5nTUFOOTliY3ozbHUya2g0NDVzZERlcGQ4N250UWROYjZkQ0pYTFlDWG1DYjBPT3lLUDBORHo4LWNGbFUwZW1RSnVNX2lub0JLeno5RlZKX0pvV0ln?oc=5",
+  "title": "Live Nation Revenue Rises 12% as $450M Legal Accrual Pushes Company to Q1 Loss",
+  "summary": "Live Nation Revenue Rises 12% as $450M Legal Accrual Pushes Company to Q1 Loss TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-23T16:44:04.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
  },
  {
   "id": "105980a7f4fb9333",
@@ -9039,6 +9181,28 @@
   "topics": [],
   "score": 0,
   "firstSeen": "2026-11-27T16:34:57.833Z"
+ },
+ {
+  "id": "e31e44dc52be9545",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1dGFVM3NnUWVLUm5yaWM5c05Tam85RFhBbG1mZmhyVkY2N0JaVXJLTFNLVF95ekJ6TGxHSWJkdktpcTJtUTJn?oc=5",
+  "title": "Litmus Music Secures $475M For More Catalog Acquisitions",
+  "summary": "Litmus Music Secures $475M For More Catalog Acquisitions AllHipHop",
+  "source": "AllHipHop",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-18T08:00:00.000Z",
+  "entities": [
+   "litmus-music"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 30,
+  "firstSeen": "2026-11-29T15:28:53.150Z"
  },
  {
   "id": "a98eb7a53a1bd582",
