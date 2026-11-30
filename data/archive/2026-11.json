@@ -1,5 +1,657 @@
 [
  {
+  "id": "aacc1ec293be1d05",
+  "url": "https://www.billboard.com/pro/fuerza-regida-sues-sony-music-to-escape-distribution-deal/",
+  "title": "Fuerza Regida Sues Sony Music to Escape Distro Deal After Big Legal Win Against Rancho Humilde",
+  "summary": "The regional Mexican stars just won a court ruling that their record deal had expired. Now, they say that decision frees them from Sony Music, too.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T18:46:41.000Z",
+  "entities": [
+   "sony-music-entertainment"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 37,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "4e4e39fcde0453c9",
+  "url": "https://news.pollstar.com/2026/11/30/nominations-open-for-pollstars-2027-impact-brand-honors/",
+  "title": "Nominations Open For Pollstar’s 2027 Impact: Brand Honors",
+  "summary": "Today Pollstar announced nominations for its IMPACT: Brand Honors, a new editorial initiative celebrating the people, brands, agencies, partnerships and innovations shaping the next era of live entertainment. Nominations are officially open through Dec. 31, 2026, with honorees t…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T18:18:47.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "0e4c9f01670e358b",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/fuerza-regida-lawsuit-rancho-humilde/",
+  "title": "Fuerza Regida Scores Seven-Year Statute Win in Rancho Humilde Legal Battle — Label Preps Appeal as the Underlying Contract Suit Proceeds",
+  "summary": "Fuerza Regida has scored a seven-year-statute victory in its legal battle with Rancho Humilde Entertainment – though the label intends to appeal, and the underlying breach of contract dispute is still unfolding. Judge Hernán Vera recently sided with Fuerza Regida, which in Augus…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T17:49:29.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "d78c288e2e1ed441",
+  "url": "https://variety.com/2026/music/news/questlove-record-room-digital-series-vic-mensa-first-guest-1236960943/",
+  "title": "Questlove Launching New Digital Series ‘Questlove’s Record Room’ With Vic Mensa, Jon Batiste and Michelle Buteau Among First Guests (EXCLUSIVE)",
+  "summary": "Ahmir “Questlove” Thompson is launching a new digital series, “Questlove’s Record Room,” which uses his remarkable personal archive of more than 200,000 vinyl records as the catalyst for a fresh take on the traditional music interview. “What if you could step inside one of the w…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T17:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "aaa1bb1d94a3ccac",
+  "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
+  "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
+  "summary": "In the world where some are trying to legitimize AI music, some are trying to help those making the songs get paid. Enter the AI Music Rights Organization, a new alternative to publishing companies including the American Society of Composers, Authors and Publishers and BMI for A…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T17:32:26.000Z",
+  "entities": [
+   "bmi"
+  ],
+  "types": [
+   "pro"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 39,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "9e2ac028fbdd6139",
+  "url": "https://completemusicupdate.com/bumastemra-sues-ai-music-company-yourneurotune-over-suno-generated-tracks-that-would-not-exist-without-the-work-of-our-members/",
+  "title": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”",
+  "summary": "BumaStemra, the Dutch collecting society, has formally begun legal proceedings against YourNeuroTune, a background music company that uses music generated with Suno’s unlicensed AI model and then tells businesses they don’t need licences from the music industry’s collecting soci…",
+  "source": "Complete Music Update",
+  "sourceId": "cmu",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T17:11:47.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation",
+   "pro-reform"
+  ],
+  "score": 49,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "13eb6d2265f2e950",
+  "url": "https://news.pollstar.com/2026/11/30/nsw-queensland-find-new-ways-to-boost-night-time-economies/",
+  "title": "NSW, Queensland Find New Ways To Boost Night Time Economies",
+  "summary": "New South Wales and Queensland launched new initiatives to boost their respective night time economies. For Sydney, its A$110 billion ($72.9 billion) after-dark economy is essential for its economic and tourist branding as a 24-hour global city. Ahead of the tourist boom in the…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T16:49:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "fa8dac61fbb1d356",
+  "url": "https://news.pollstar.com/2026/11/30/live-nation-lands-2500-capacity-venue-on-australias-gold-coast/",
+  "title": "Live Nation Lands 2,500-Capacity Venue On Australia’s Gold Coast",
+  "summary": "Live Nation Australia has partnered with the city of Gold Coast in Queensland for a 2,500-capacity live music venue set to open in mid-2028. It is the Coast’s first dedicated music space of this scale. LN will operate the Surfers Music Hall booking a range of promoters, which wi…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T16:43:57.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "481524b6b4be2774",
+  "url": "https://news.pollstar.com/2026/11/30/smashing-pumpkins-announce-rats-in-a-cage-european-tour/",
+  "title": "Smashing Pumpkins Announce ‘Rats In A Cage’ European Tour",
+  "summary": "After wrapping up a North American tour leg of “The Rats In A Cage Tour,” the Smashing Pumpkins have announced a full UK/European run for for next spring, running May 26 to June 25. Dates kick off May 26 at Scarborough Open Air Theatre in Scarborough, UK, followed by notable sto…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T16:41:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "9116f1168d23ab49",
+  "url": "https://news.pollstar.com/2026/11/30/eagles-set-new-record-at-sphere-add-two-more-2027-dates/",
+  "title": "Eagles Set Record At Sphere & Add Two More 2027 Dates",
+  "summary": "The Eagles continue to make history at Sphere in Las Vegas, becoming the first act to surpass 1 million tickets sold at the iconic venue after its Nov. 14th show, and they’re going to keep the momentum going with two additional shows in March. The new “Eagles – Live in Concert a…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:55:37.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "05c4a592fbdb56ed",
+  "url": "https://www.musicbusinessworldwide.com/proctor-who-spent-18-years-at-the-birmingham-music-charity-will-report-to-lucy-noble-aeg-presents-svp-uk-venues-from-december-7/",
+  "title": "AEG Presents appoints B:Music’s Chris Proctor as Programming Director for four UK venues, including British Airways ARC",
+  "summary": "Proctor, who spent 18 years at the Birmingham music charity, will report to Lucy Noble, AEG Presents' SVP, UK Venues, from December 7. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:55:08.000Z",
+  "entities": [
+   "aeg",
+   "aeg-presents"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 43,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "9f6f144569cf2135",
+  "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/",
+  "title": "From Roblox royalties to a GTA VI buyout offer: Inside the music industry’s fight to fix gaming’s broken licensing model",
+  "summary": "PRS's push for recurring royalties gains ground as GTA VI's record launch puts one-off payments back in the spotlight. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:54:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "pe-capital"
+  ],
+  "score": 25,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "2d62e10f4f3d83c6",
+  "url": "https://www.musicbusinessworldwide.com/bandai-namco-and-cj-enm-team-up-to-create-a-virtual-k-pop-boy-band-via-mnet-survival-show/",
+  "title": "Bandai Namco and CJ ENM team up to create a virtual K-pop boy band via Mnet survival show",
+  "summary": "A global audition for the 2028 show opened on Mnet Plus on Friday, with applications closing in February 2027. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:53:38.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "e5f71abbfb38e5a7",
+  "url": "https://www.musicbusinessworldwide.com/beach-boys-co-founder-mike-love-dies-aged-85-umpg-al-jardine-and-john-stamos-pay-tribute/",
+  "title": "Beach Boys co-founder Mike Love dies aged 85; UMPG, Al Jardine, and John Stamos pay tribute",
+  "summary": "The singer co-wrote some of the band's biggest hits and played his final show at Nashville's Ryman Auditorium in October Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:51:36.000Z",
+  "entities": [
+   "umpg"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "a5aeb3a9368a7cd7",
+  "url": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/",
+  "title": "GTA VI album becomes the first video game soundtrack to top the Billboard 200 – with 57,000 vinyl sales in week one",
+  "summary": "The Atlantic Records and Rockstar Games release earned 165,000 equivalent album units in the US in the week ending November 26, according to Luminate. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:51:21.000Z",
+  "entities": [
+   "luminate"
+  ],
+  "types": [
+   "data"
+  ],
+  "topics": [],
+  "score": 21,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "e9d6809a99337026",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWw5MWZ3dnJ0SzRZdGpKVW1BMnE3V0x2QTdNcE5QamZEUm42d0RPWVU0UWdJWDFBZzZWa2g4a0tQOG1qRTdtdG1TSkdvNXkyUVZOdmVPcGdsMEwwNzBYVE5BejVBTE5famlpMDB3ejd0NnNxbXFsaVNSdElqNnBhbXN6bTVqWVY0SWJ3VXRHYVhsQnJIY1VN?oc=5",
+  "title": "BumaStemra takes YourNeuroTune to court over AI music licensing",
+  "summary": "BumaStemra takes YourNeuroTune to court over AI music licensing RouteNote",
+  "source": "RouteNote",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:41:38.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 31,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "5fda77b27b3f3040",
+  "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-ep-1-2026/",
+  "title": "The MBW Podcast: Warner’s Big Year, Tidal’s AI Ban, and What 2027 Holds",
+  "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:35:10.000Z",
+  "entities": [
+   "spotify",
+   "tidal"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 47,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "39148dd330bf34a9",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XQXJXZ18wZDRKNHUwcW5HemtsS3g3NHNXcXJPcXZlckpOZFpZTzRyclAzUUpSNVEwUDhKRFV3ZHJuZmRZVFVKZzNKZUV4VDlCS2Nmc2RTeW95RU1pXzZVYktYOEJic0JPd084dkM4MlpQd3l3OVZUUHNvVHRXUQ?oc=5",
+  "title": "Spotify streams in Nigeria can earn $400 per million plays",
+  "summary": "Spotify streams in Nigeria can earn $400 per million plays TechCabal",
+  "source": "TechCabal",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:27:09.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "672afc8a097e5c96",
+  "url": "https://news.pollstar.com/2026/11/30/cleo-sol-announces-two-new-africa-dates-for-2027-gentlewoman-tour/",
+  "title": "Cleo Sol Announces Two New Africa Dates For 2027 ‘Gentlewoman Tour’",
+  "summary": "Cleo Sol has announced two new South Africa dates on the “Gentlewoman Tour,” marking her first-ever performances on the African continent. Cleo will make her South Africa debut at SunBet Arena in Pretoria on May 29, followed by a performance at Grand Arena in Cape Town on June 1…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:56:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "0d79e0db8681497d",
+  "url": "https://musically.com/2026/11/30/fantasy-game-my-virtual-music-label-opens-up-for-public-testing/",
+  "title": "Fantasy game My Virtual Music Label opens up for public testing",
+  "summary": "Turning music discovery into a fantasy sports-style game, a virtual stock exchange or a multiplayer labels battle has been a popular startup idea down the years. Most struggled to make it popular enough with fans to be a success though. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "437843704f44bd08",
+  "url": "https://musically.com/2026/11/30/audience-travel-may-be-41-of-arts-sectors-carbon-footprint/",
+  "title": "Audience travel may be 41% of arts sector’s carbon footprint",
+  "summary": "A new report from Julie’s Bicycle and Arts Council England has been exploring the carbon footprint of organisations funded by the latter – including music, but also arts, theatre and museums among other categories. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "700ef50d76a035d8",
+  "url": "https://musically.com/2026/11/30/dutch-pro-bumastemra-is-set-to-sue-ai-music-firm-yourneurotune/",
+  "title": "Dutch PRO BumaStemra is set to sue AI-music firm YourNeuroTune",
+  "summary": "The latest AI-music lawsuit has been brewing in the Netherlands, where collecting society BumaStemra is set to do battle with startup YourNeuroTune. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation",
+   "pro-reform"
+  ],
+  "score": 33,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "74a68a748bbb0bd4",
+  "url": "https://musically.com/2026/11/30/mariah-carey-to-livestream-christmastime-concert-on-tiktok/",
+  "title": "Mariah Carey to livestream Christmastime concert on TikTok",
+  "summary": "If you’re one of the hardline ‘no Christmas cheer until December’ people, we suspect you’re not going to Maria Carey’s ‘Christmastime’ concert at London’s O2 Arena tonight. Nor will you be watching it on TikTok. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 32,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "758a54ea602ca569",
+  "url": "https://musically.com/2026/11/30/57-of-south-koreas-current-top-100-hits-are-catalogue-tracks/",
+  "title": "57% of South Korea’s current Top-100 hits are catalogue tracks",
+  "summary": "The growing streaming-share of catalogue music isn’t just a western thing. Analysis in South Korea shows tracks that are more than 18 months old are also riding high in the country’s music charts. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 27,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "b424129819af1407",
+  "url": "https://musically.com/2026/11/30/drake-may-be-fortnites-mysterious-captain-x-character/",
+  "title": "Drake may be Fortnite’s mysterious ‘Captain X’ character",
+  "summary": "Exciting times for Fortnite players this week, as the game’s ‘Out of Time’ chapter prepares for its grand finale on Saturday (5 December). The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "16ae2066436e5ff2",
+  "url": "https://news.pollstar.com/2026/11/30/backstreet-boys-return-to-o2-arena-for-exclusive-2027-uk-dates/",
+  "title": "Backstreet Boys Return To O2 Arena For Exclusive 2027 UK Dates",
+  "summary": "The Backstreet Boys have announced a slew of ‘Into the Millennium: Homecoming’ dates through Europe in 2027. The iconic boy band will hit London’s O2 Arena starting on June 8, followed by stops in Vienna, Amsterdam, Berlin, Zurich, Hamburg and Munich. Promoted by Live Nation, th…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:44:07.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "978fad1f01e2e2d6",
+  "url": "https://musically.com/2026/11/30/three-biggest-dsp-partners-increase-their-share-of-wmg-revenues/",
+  "title": "Three biggest DSP partners increase their share of WMG revenues",
+  "summary": "Warner Music Group’s latest annual report has plenty of interesting data-points, including an update on how much of its business comes from its three biggest streaming partners: Spotify, YouTube and Apple Music. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T14:00:00.000Z",
+  "entities": [
+   "apple-music",
+   "spotify",
+   "wmg"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [
+   "earnings"
+  ],
+  "score": 67,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "43ac1a667c2406bb",
+  "url": "https://variety.com/2026/music/global/rihanna-shooting-la-home-traumatic-terrifying-1236960807/",
+  "title": "Rihanna Opens Up About ‘Traumatic’ and ‘Terrifying’ Shooting at L.A. Home: ‘I Didn’t Know if Any of My Kids Were Hurt’",
+  "summary": "Rihanna has discussed the “terrifying” incident earlier this year when a woman opened fire on the nine-time Grammy winner’s LA home. Speaking in Barbados in an interview with Rap-Up, Rihanna said that she was inside the house with her mother and three children at the time of the…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T13:44:04.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "056117b42d3e8383",
+  "url": "https://www.digitalmusicnews.com/2026/11/29/beach-boys-co-founder-mike-love-dead-at-85/",
+  "title": "Beach Boys Co-Founder Mike Love Dead at 85",
+  "summary": "Beach Boys singer and longstanding frontman Mike Love, who co-founded the band with his cousins, passed away over the weekend at his home in Malibu. Singer-songwriter Mike Love, the Beach Boys’ longtime frontman and co-founder, passed away on Saturday at his home in Malibu, Cali…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T04:52:17.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "ff23c1c650b24fbd",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHY5Z05Ja1VPVDcwYUZnZnhmU1cwVHl4b2NtMW53azU4X19FNjU4NjRoeF83cHRPRU1LWGpsYUhIQy1SUzRvRkRCZWF1S2V3V0JaNVptZWgwLUVoZkNVRlRNUktmWno4SWtDS3RvR0JlRjkyRVdwanBUQXoxN1c3d2RVU1NIdVMwOS1SdDYtYVNUWnlETEE?oc=5",
+  "title": "POWER 50 2026: Jaime Gough (BMG/Concord)",
+  "summary": "POWER 50 2026: Jaime Gough (BMG/Concord) themusic.com.au",
+  "source": "themusic.com.au",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T02:33:56.000Z",
+  "entities": [
+   "bmg",
+   "concord"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 46,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "b1a1f669e23f245b",
+  "url": "https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574/",
+  "title": "‘Grand Theft Auto IV’ Soundtrack Debuts at No. 1 … and It’s the First Videogame ST Album to Even Reach the Top 20",
+  "summary": "With “Grand Theft Auto VI” fever in full gear, it’s no great shock that a soundtrack album for the latest iteration of the franchise debuted at No. 1 on the Billboard 200 album chart. What is perhaps surprising is that “Grand Theft Auto VI: The Album” is the first videogame soun…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T00:21:11.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "8c71242c276a3c43",
+  "url": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/",
+  "title": "Donald Trump Pays Tribute to the Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’",
+  "summary": "Donald Trump took to social media Sunday to pay tribute to Mike Love, a co-founding member of the Beach Boys and the group’s longest-standing mainstay, who died Saturday. He was 85. “The Great Mike Love, a good friend of mine, is dead at 85,” Trump wrote on Truth Social. “Mike w…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-29T23:08:01.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "54c32d24db925760",
+  "url": "https://variety.com/2026/music/news/roger-waters-david-gilmouir-scorched-earth-interview-sphere-1236960448/",
+  "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’",
+  "summary": "Roger Waters used a fresh interview with The Times of London to lay into former bandmate David Gilmour, arguably even more harshly than he has in the past… which is saying something. Let’s just say that the temperature for any Pink Floyd reunion ever taking place has now plummet…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-29T21:30:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "5bf410c8b9e8f66b",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM19NVWNoUUM2MXlQcDhGZF9uNkNRdmhtQ05wSTRkRmwwaGhZajQ0dkVWZDNLQWZmSWJ1SWhVbHZkb2JzREs4QnFiakxRRFJnQ2FmQ2tHS0RvWGExM3l5WW5CNEgwY1VfRy04T0RPeklPb2Q2aHVuVmVkdVZCc2EwamhRWlhnQ1ZyN09mRUlHZzJreVdGN2VCQm56aXBjanZiM2JhWndBQ1dtS0R2dWdvcXFKMzNWMU9XUmd1eTFVTFZvMXRPdkdHT0pHUlFaTU45RmlUYS1kUk9vQVVrcTJESkEyMTJsazIwYUVMdw?oc=5",
+  "title": "Eminem's Publishers Challenge Future Songwriter Royalty Deal as 2027 Raise Lands on Vinyl, CDs and Downloads",
+  "summary": "Eminem's Publishers Challenge Future Songwriter Royalty Deal as 2027 Raise Lands on Vinyl, CDs and Downloads DancehallMag",
+  "source": "DancehallMag",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-29T15:48:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "340099996c54d10c",
+  "url": "https://variety.com/2026/music/news/john-stamos-mike-love-tribute-1236960356/",
+  "title": "John Stamos Pays Tribute to The Beach Boys’ Co-Founder Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
+  "summary": "John Stamos has paid tribute to his Beach Boys bandmate Mike Love, writing on Instagram, “Tonight, I’ll cry myself to sleep.” “I can’t remember the last time I did that. I’ve spent so much of my life celebrating the joy that he brought. Now I’m realizing that the deeper the joy,…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-29T15:32:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
   "id": "e560f62aec052fed",
   "url": "https://news.pollstar.com/2026/11/28/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85/",
   "title": "Mike Love, Co-Founder Of Beach Boys And Lead Singer Of ‘California Girls,’ Has Died At 85",
@@ -30,6 +682,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "11832000d0d3882c",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVIyTmN6bDZBMzh4aGFLazZTaS0tR1lTdy0zdW9HVGtJR2d5cFZJM2RuOTBwc2xEcERxa2IwOUhuSlJoNEVSRkQtNXN4ancyV1l1dlNjUWt6ZmNaVWMxNFZmenVNXzdMMTFDT3gtUzhzUkdVX2tWclRxaE9PT0xmWXZnMWZ6WUtfZlIwT1l5dWU?oc=5",
+  "title": "Music Royalties: Separate Rights Clearance, Tariffs and Payouts",
+  "summary": "Music Royalties: Separate Rights Clearance, Tariffs and Payouts InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-29T01:40:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
   "id": "6ab009137bb473bc",
@@ -1016,6 +1684,29 @@
   ],
   "score": 15,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "11a5729de28037db",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVRpR2RiYnZXdWhkalFlTnVLNEZEXzA1bTBBWW9xdVpNRVk0UFd6T18tR3E0cmF3NW9rNEYyVGtDSWN2S0tfRTNBMDdiQVA5N08xa3NBTXNNV1h4VWk0ZHZjeEpWY3ZFWS1iYWFQdHpNd213VHAxaVVsbGxmM0tKQUx3ZjJMaW8wR093cDZyMG1LRF81MlpTME5UUU5fS0did014LXA4V3BXRGxZWEpsdDZzR2FSTzA?oc=5",
+  "title": "Believe announces catalogue acquisition partnership with Tianyue Huayin",
+  "summary": "Believe announces catalogue acquisition partnership with Tianyue Huayin Music Week",
+  "source": "Music Week",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-26T07:26:00.000Z",
+  "entities": [
+   "believe"
+  ],
+  "types": [
+   "artist-services"
+  ],
+  "topics": [
+   "catalog-deal",
+   "m&a"
+  ],
+  "score": 30,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
   "id": "ee0e6a38ad45c914",
@@ -3000,6 +3691,22 @@
   ],
   "score": 20,
   "firstSeen": "2026-11-24T17:37:14.319Z"
+ },
+ {
+  "id": "dfca233355cf1fd5",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ySHBVOXEtdUpJeEdTdEc2V1RBT05mNS1ldlN1c0t4VUZ3WnNVMlFVNW1zaEFZREs5Nko3bDNxVmN6M25CU21VSS1SeE5VV3dzYlQ4N2FQaF9YUmVzZVloalRMdXFvUjRlaENEcm91N2xqZkNDQjNnT3lsS1lFakk?oc=5",
+  "title": "Tim McGraw Signs New Record Deal With BBR Music Group",
+  "summary": "Tim McGraw Signs New Record Deal With BBR Music Group www.acrossthecountry.com",
+  "source": "www.acrossthecountry.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-24T14:14:48.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
   "id": "ebb0aa6e4c38d9a0",
@@ -5164,6 +5871,26 @@
   "topics": [],
   "score": 16,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "cfb3193f06c0a19d",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTS0zSW1xUEw1d0VUOVBPYlRrakZGX3Fmb2hSMkpoVkV4elo3bk5oTmZleDJEeUFnX0ZGTjQycFExR3J6bHpuWHVaVExSM3hHeElUWW5ySVRTUlp0Z3hjTUp5anhMQVc4ME5HWUpKa2Npak8xRkxOZHg2MURsZHppOUVwZGtqNWRuV2YzbVYteVkwT1JnQS11TldoUnF3QTZvYXMxcWdwOA?oc=5",
+  "title": "New Report Says NIVA’s “Independent” Stance Masks Deep Live Nation Ties",
+  "summary": "New Report Says NIVA’s “Independent” Stance Masks Deep Live Nation Ties TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-20T20:10:49.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
   "id": "0a38ab5b4b70b78b",
