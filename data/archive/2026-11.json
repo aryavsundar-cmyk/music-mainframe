@@ -1,5 +1,162 @@
 [
  {
+  "id": "0eeb5fa2f70d1571",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/12-reasons-why-netflix-should-not-buy-nbcuniversal/",
+  "title": "12 Reasons Why Netflix Should Not Buy NBCUniversal",
+  "summary": "The idea has a certain Hollywood logic. Netflix (NASDAQ: NFLX) has become one of the most powerful entertainment companies in the world. NBCUniversal owns Universal Pictures, a deep television and film library, a broadcast network, Peacock, sports and news properties, internatio…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T23:00:59.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "04f9923f7d872d41",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/can-apple-musics-replay-ever-beat-spotify-wrapped/",
+  "title": "Can Apple Music’s Replay Ever Beat Spotify Wrapped?",
+  "summary": "Year-end recap season is here, with summaries of your year in music delivered by your streaming platform of choice. Apple Music’s Replay has already arrived to beat its rivals to the punch. The year is quickly coming to an end, and year-end recap season is in full force across f…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T22:51:18.000Z",
+  "entities": [
+   "apple-music",
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 37,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "1f937abb14f5d5c6",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/real-cost-being-an-artist/",
+  "title": "The (Real) Cost of Being an Artist",
+  "summary": "Imagine finally getting an hour to make music. You have worked your other job. Answered the emails. Checked the distribution dashboard. Dealt with the artwork. There is a rehearsal to schedule, an invoice to chase, and something wrong with the link to your latest release. You ha…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T22:03:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "59f9f4a9bc1e74ba",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/katseye-cancellations-cause-fan-backlash/",
+  "title": "Katseye Battles Growing Fan Backlash After Fourth Cancellation This Month",
+  "summary": "Fan patience is waning as backlash mounts following Katseye’s fourth cancellation this month, as the group nixes all their remaining 2026 shows. It’s been a rough year for Katseye, despite things starting off strong with Grammy nominations for Best New Artist and Best Pop Duo/Gr…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T22:02:26.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "c610f2a59568a453",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/winamp-gets-a-new-lease-on-life-with-deezer/",
+  "title": "Winamp Gets a New Lease on Life (And a Brand-New Deal with Deezer)",
+  "summary": "Winamp unveils its new Winamp Player app and launches Winamp Music, its streaming option providing Deezer’s full catalog and offerings from Winamp’s other partners. The legendary Winamp has announced a new version of its classic Winamp Player, available on iOS, Android, macOS, W…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T21:13:21.000Z",
+  "entities": [
+   "deezer"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 29,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "7c7f7678368cdcfb",
+  "url": "https://variety.com/2026/music/news/mike-love-cause-of-death-revealed-1236961215/",
+  "title": "Mike Love’s Cause of Death Revealed",
+  "summary": "A cause of death has been revealed for Beach Boys co-founder Mike Love, who died Saturday at 85. Love died of cardiac arrest at a home his family was renting, his rep told the New York Times. Love, who had looked increasingly frail during the past year of performances and often…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T20:44:18.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "eec1fe49542f468a",
+  "url": "https://www.billboard.com/pro/indie-venue-of-month-november-2026-mohawk-austin/",
+  "title": "How the Owners of Austin Club Mohawk Turned ‘A S—thole Into a Landmark’",
+  "summary": "James Moody purchased the indie venue in 2006 during a quarter-life crisis. Twenty years later, it’s become an institution.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T20:43:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 10,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "1c23d4f1cfeaa08b",
+  "url": "https://www.digitalmusicnews.com/2026/11/30/grand-theft-auto-vi-album-success/",
+  "title": "Grand Theft Auto VI: The Album Is Officially the Most Successful Video Game Soundtrack In History",
+  "summary": "Grand Theft Auto VI: The Album becomes the first video game soundtrack to top the Billboard 200. It also marks the biggest release week for a soundtrack since 2018’s A Star Is Born. The release of Rockstar Games’ Grand Theft Auto VI has not only broken records for video game sal…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T20:10:37.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "f8029c9525c65d57",
+  "url": "https://variety.com/2026/music/news/paul-mcguiness-dead-u2-manager-1236961145/",
+  "title": "Longtime U2 Manager Paul McGuinness Dies at 75: ‘We Owe Him So Much’",
+  "summary": "Paul McGuinness, who managed U2 for 35 years, from their earliest days as Dublin teenagers to becoming one of the biggest rock bands in history, died Monday, according to an announcement on the band’s social media accounts. No cause of death was announced; he was 75. “Even when…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-11-30T19:23:52.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
   "id": "aacc1ec293be1d05",
   "url": "https://www.billboard.com/pro/fuerza-regida-sues-sony-music-to-escape-distribution-deal/",
   "title": "Fuerza Regida Sues Sony Music to Escape Distro Deal After Big Legal Win Against Rancho Humilde",
@@ -347,6 +504,29 @@
   "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
+  "id": "07e8dfcc639308d5",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY3lVbVNZUFNScDhYSEU0aHdnd1VmanBRTk8wbmRQVFNWeHhPQllzSmtiVjVMZnU1UGd0TWxoakF3T0JKZjE5ZXNZZ3pFeGk5X3pyUnkzTUt1Z0dqT25TeF9rM0FXOVN6SmJBQTFkQ0lsczY0S3hidTQ4TmswblJFdFBxTmFBXzE3UjVQZHhLb0xZT2tFTnJoWkhsNDVfZFVSMkpnekl4VTZuT1AzVGExVmRLMGxQdXFLdVBVRDB3MWlKS1J6V2Fla3JNZUV5T1Qtb3c?oc=5",
+  "title": "The Chicks Join Jason Isbell's Suno Lawsuit as Amended Complaint Names 16 New Plaintiffs",
+  "summary": "The Chicks Join Jason Isbell's Suno Lawsuit as Amended Complaint Names 16 New Plaintiffs Music Times",
+  "source": "Music Times",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T15:19:52.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 29,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
   "id": "672afc8a097e5c96",
   "url": "https://news.pollstar.com/2026/11/30/cleo-sol-announces-two-new-africa-dates-for-2027-gentlewoman-tour/",
   "title": "Cleo Sol Announces Two New Africa Dates For 2027 ‘Gentlewoman Tour’",
@@ -551,6 +731,42 @@
   "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
+  "id": "6f7b30b10026f3cb",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIeGxwcUtjXzRlWlhPLVdhLWhwY0VxanJNTG1BZ1hlcThIMy1rYUNPWl9sOUQ0ZnpSM3daX1RtYUt1V0dralI1TUcxWC1oZl9CSTlQWQ?oc=5",
+  "title": "The Music Power 50 of 2026",
+  "summary": "The Music Power 50 of 2026 themusic.com.au",
+  "source": "themusic.com.au",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T04:27:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "d9b35d14a03f2b32",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1hnZWRwOGpvYnhCUGtqbXR1SnFETGJsRWFkQkZFYjh4c29ReWVYTUhCZkdHSTBtZVJHV2VwUnROSUNKWjZieENkcjZZXzlWNlFfekNYMjltWHdCNDZmN0FEYVBESmZiajN5UV95S0dFM1lKLWZ4WHRJQWlkTzU2Wl80SXA0NFdlLUww?oc=5",
+  "title": "POWER 50 2026: Heath Johns (BMG)",
+  "summary": "POWER 50 2026: Heath Johns (BMG) theMusic",
+  "source": "theMusic",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T02:34:10.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
   "id": "ff23c1c650b24fbd",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHY5Z05Ja1VPVDcwYUZnZnhmU1cwVHl4b2NtMW53azU4X19FNjU4NjRoeF83cHRPRU1LWGpsYUhIQy1SUzRvRkRCZWF1S2V3V0JaNVptZWgwLUVoZkNVRlRNUktmWno4SWtDS3RvR0JlRjkyRVdwanBUQXoxN1c3d2RVU1NIdVMwOS1SdDYtYVNUWnlETEE?oc=5",
   "title": "POWER 50 2026: Jaime Gough (BMG/Concord)",
@@ -714,6 +930,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "c7519111da20ebcb",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY04xVlZLYnRiTl9BZkdseGtOTXFHNjI2ck85QUVLR1dxbERBdHV0NzBrcmZhRWx5bDhCaWJJcWFlUWVVRUhzVDRQdEJ3RExfY3BiWFFJU1lHNlVQazZWYXNyZ1U1aDFTdkNBNzZ6VFhmd3pKdGJtaGRFa0dueGdRZVp1ckhxbWdFY0M0Y1RHWWpRRERE?oc=5",
+  "title": "Disney faces copyright suit over music in 7 ESPN, Hulu and creator videos",
+  "summary": "Disney faces copyright suit over music in 7 ESPN, Hulu and creator videos PPC Land",
+  "source": "PPC Land",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-28T21:05:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "f7ef2088a867b84b",
@@ -1116,6 +1348,22 @@
   "topics": [],
   "score": 27,
   "firstSeen": "2026-11-27T16:34:57.833Z"
+ },
+ {
+  "id": "640f64e0d9877b99",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TTS12YWg4a2JYRzJvR0VXd3A3T1ZxS1poY3pBWE9adGVKM09tOEo5VFBsTVR4WUVpa3UxSWlnaWJfcTY0Z1J3Yk9nQS1ZWkk5eDEySzd1a04tc3dQRUE5VnZVaWVRZw?oc=5",
+  "title": "13 Rock Legends Who Sold Their Songs (One Got $1.27 Billion)",
+  "summary": "13 Rock Legends Who Sold Their Songs (One Got $1.27 Billion) Metal Shout",
+  "source": "Metal Shout",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-27T12:05:20.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "d22e5b2ee22b90de",
@@ -1684,6 +1932,24 @@
   ],
   "score": 15,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "abcf8a9d1ce57cf5",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzVzQ0JzQ3pOZ3E2NDA5WWxZMWZNY01JSUFWNE5reGpxYXpCTnRHQXVJa05FTXZCa3RPYTZCRXpXSmhsTDd1di1PWmVmSzU4aDJwMmY0Z2VRcVREelJHR1h5T3VSR0k5UkNQSENaX1g4Rm9iU0FzWUVxYUZwbXRkRWtHMFdMT3pVYno0YjJNZTU5RnByTHR5TWFHT1hZZFVac1lMMUg4Z01aWVAyTXgw?oc=5",
+  "title": "Onex founder-controlled Trilogy to take Indigo Books & Music private",
+  "summary": "Onex founder-controlled Trilogy to take Indigo Books & Music private PEI Private Equity",
+  "source": "PEI Private Equity",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-26T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "pe-capital"
+  ],
+  "score": 12,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "11a5729de28037db",
@@ -3134,6 +3400,27 @@
   "firstSeen": "2026-11-25T17:08:20.048Z"
  },
  {
+  "id": "08e4c727b75bccc4",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0NlTE4xYW9RZnVIWmppelJjb1VIMHdKZVdYZzFYd1VGNUI0SVdVNlBoalduTUxuMzE5MEhEZEpRSENFem4yclFJUlNMRGp4YkFvNV81QllUS2FpSk9DaE9yTVlxUXIyVkdnYndFQkVBVUMzM1p1b19leS1DRzM4RlNWNGtXQVg1cXFkYXJHZDNwN0JzZUJyZ2l4VVR3WGhDM0pyUkc0OEgyN2ZPaDhZbDVZZUdLQ0VqU1N1YTFlc3RmZXpJeTlCcGUxdXZMZHM?oc=5",
+  "title": "Connecticut Audit Confirms OVG Bypassed Bidding Rules for Ticketmaster Deal at Hartford’s XL Center",
+  "summary": "Connecticut Audit Confirms OVG Bypassed Bidding Rules for Ticketmaster Deal at Hartford’s XL Center TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-25T00:36:52.000Z",
+  "entities": [
+   "oak-view-group",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 28,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
   "id": "934ab54891e3c955",
   "url": "https://www.billboard.com/pro/dolly-parton-estate-creative-team-star-legacy/",
   "title": "Dolly Parton Estate Reveals Creative Team That Will ‘Preserve and Carry Forward’ Her Legacy",
@@ -3242,6 +3529,50 @@
   ],
   "score": 15,
   "firstSeen": "2026-11-25T17:08:20.048Z"
+ },
+ {
+  "id": "c1c4b05d820068bb",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGZ21HMHVCd3F4Y2xRZUpBSEIyYUpwWU5hUTY3OWE1MTdYbFRxX21XNWZjUHVYdm1XWV94eFVPVmtTbFVSbVpCREF1Q2R4VUlmY211WE13MGFhX0djOUJZZXJtd3JZNm1iQUVBN1FxbWs?oc=5",
+  "title": "Tidal Announces AI Music Ban",
+  "summary": "Tidal Announces AI Music Ban Live For Live Music",
+  "source": "Live For Live Music",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-24T21:36:27.000Z",
+  "entities": [
+   "tidal"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "5b702751497e2a1c",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXJpSW5hZ19HaXFXZ0FBUVNaTWRsTmk5VjFHYUFTaFNzT0o5dVJUTlcxSXNwZ1piNlMwa0ZlRFVRcWZ5LU9fQ3J5Ry1YSnBGdy1sUXBNcFlzTWNDT2E3SUVFOUcwaTFrcm5lQ0NPc2JfTTlHTjJwamRqdlY2Vi01RWhLRFA?oc=5",
+  "title": "Raskin, Nadler Urge Judge to Probe ‘Corrupt and Improper’ Influence Behind Live Nation Settlement",
+  "summary": "Raskin, Nadler Urge Judge to Probe ‘Corrupt and Improper’ Influence Behind Live Nation Settlement TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-24T21:20:43.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "31c631da39020de6",
@@ -8163,6 +8494,26 @@
   "firstSeen": "2026-11-19T15:40:41.921Z"
  },
  {
+  "id": "0970b21c9ac977eb",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaGRWTFctdEprRFZtSmF3MzFteWlmT21oQ0ZleEtCMUdNSmpUOVVtelpNcnlLZmtSdmwzTHQ5M0dWSHhycmtVRUFlUWhrSHVLSmNNNDVjTEhpUklXbVVMRWpkZTMxaUNxNWpDeGFqcDBLLTRkcDhiWHFpSk1XRXE5bkZDN1VYMnRuMllrREI5emtBMDdfblVtazZvaXB0S0RMaUZSWnlGaE5oQlFMb0J2UGpSanFoNEpjRXFjUm9kYWphZzNtOVJmX3dET190TldnYXhpVERJcWhsOUliWWdxTnJ2TVc4cDdvbVRONUhFeWg?oc=5",
+  "title": "Warner Music Group tops $2B in a quarter for the first time; FY subscription streaming revenues up 12.4% YoY",
+  "summary": "Warner Music Group tops $2B in a quarter for the first time; FY subscription streaming revenues up 12.4% YoY Music Business Worldwide",
+  "source": "Music Business Worldwide",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-19T08:00:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
   "id": "2804281b4a77ee90",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbG12VVdORFQyRXFWdkRVNkRuMjhwU29lR1N5LThLcDVLN21neDVHYlcxN1BfdDJoUDdsQjJCUm5DVWdVNzR2ZzhKMEM1dURuck9OczgtWW5CRmFYX3F3Ml9OVTQtS0R3RmdYaGJOYjZSLUNTbC1EYVJfRDNNVDJXcHpya2ItbGliTzNJNQ?oc=5",
   "title": "Warner Music Subscription Sales Up 15%; Cites AI Licensing",
@@ -8201,6 +8552,26 @@
   ],
   "score": 6,
   "firstSeen": "2026-11-28T15:27:07.572Z"
+ },
+ {
+  "id": "c19bebf219b15798",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaUhKVjBVekU0U3docEpuWkMtLWJyaUNHcjBmVUExeFJ4NHlyZ1M5cUh1enRHaUtjNHBSaFZOdTVuRnZ0REw3eUZnMXlsNHdxbTc2TUFyYW1wcnMzX3Foc0ROdS1GSnVwbnQxaFVwb3p5N1liNnNLTVlQR3paQ1FsQ2U4NA?oc=5",
+  "title": "What Spotify’s Planned AI Remix Fee Means for Rights Holders",
+  "summary": "What Spotify’s Planned AI Remix Fee Means for Rights Holders InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-19T08:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "f72175b0e6ccde5d",
@@ -8787,6 +9158,26 @@
   "topics": [],
   "score": 24,
   "firstSeen": "2026-11-19T15:40:41.921Z"
+ },
+ {
+  "id": "e2d1c8e5e38ea8e9",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY2UyVEJXWTRJZEszeGRuTGl0RHV4WE5IVUo3UGpHOGE5ZEw5c1FqTzQyU09LbVU1MGdHeWx6bTFiWkNmTVZVVF95SXpSLTFfRWJCU0dfZHZGSUFyTVFDTlFVbWRCZHJKWDMxbmhpN0VIaHZ0RHhXbmN3cWNnRkdGNXl2T1Q2Znp0dVA2ZmExZV9VN0g0dXhSbmM4dUstd29rTFhndG5iUEl4YjA?oc=5",
+  "title": "Warner Music Mogul Len Blavatnik Builds $5 Billion SpaceX Stake",
+  "summary": "Warner Music Mogul Len Blavatnik Builds $5 Billion SpaceX Stake Bloomberg Law News",
+  "source": "Bloomberg Law News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-18T19:49:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
   "id": "77eed14468f46bff",
