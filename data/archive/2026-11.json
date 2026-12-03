@@ -229,6 +229,24 @@
   "firstSeen": "2026-11-30T19:03:26.138Z"
  },
  {
+  "id": "e977d069705a92a1",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTzFGTGtJejc3eGFPenpEM1lLUmwtdEdUU1RfTC03UUJ1ZGVOd1ctb3BxSndPQUJOamUyX2lHdVdtWDdrZEVmUWJEUUwxNUtzVElv?oc=5",
+  "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model",
+  "summary": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model شبكة تواصل الإخبارية",
+  "source": "شبكة تواصل الإخبارية",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T17:32:51.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
+ },
+ {
   "id": "aaa1bb1d94a3ccac",
   "url": "https://variety.com/2026/music/news/aimro-ai-music-organization-licensing-royalites-1236960864/",
   "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model (EXCLUSIVE)",
@@ -834,6 +852,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-30T19:03:26.138Z"
+ },
+ {
+  "id": "335f09852296c42a",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV2dGYTVnZDhpWWp2Y1lxQW5zQ3hqTDcwdmgzUHZPVkpGb2Y5Um5ibWE0YVVDTlpIQjJTOGE1c0prRzJFZTdMREI4a1VudHVna1JIWWhSNlUzN004YXlZR24wZ1l2YlpPUzI3UXBsdXVzTGxQYnpUZ3hzQ2dPZHducDI5d1FHQ3NjZGpUaEd1Z3REcklmVld4c3Z6R0JZTVBDb0E?oc=5",
+  "title": "Brazil Streaming Royalty Corrections: The Deadline",
+  "summary": "Brazil Streaming Royalty Corrections: The Deadline InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-29T17:46:22.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
  },
  {
   "id": "5bf410c8b9e8f66b",
@@ -1952,6 +1986,26 @@
   "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
+  "id": "b0abb4e56d6ba92d",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdkRlTWk3U1ZoclVaWVlaeHN3aTREOFVLVk92ZnowTURZN09rMEh4U1E3aGN6OTRYOW1lRU1taExEbUlUc3luMnNQSnNHMmdWcTVJVlJyd0lYVGE5NUdVWjJWOTE1OUpDX2MzSmNKdThhWmstdC1Hc2FOVlFjdHl6akliU25vRklPekJyNWhpTzhNTUV2a2tjSXlmLWt6bUJQ?oc=5",
+  "title": "BMG and Sonopress Play A Part in ‘Grand Theft Auto VI’",
+  "summary": "BMG and Sonopress Play A Part in ‘Grand Theft Auto VI’ Bertelsmann",
+  "source": "Bertelsmann",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-26T08:00:00.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
+ },
+ {
   "id": "11a5729de28037db",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVRpR2RiYnZXdWhkalFlTnVLNEZEXzA1bTBBWW9xdVpNRVk0UFd6T18tR3E0cmF3NW9rNEYyVGtDSWN2S0tfRTNBMDdiQVA5N08xa3NBTXNNV1h4VWk0ZHZjeEpWY3ZFWS1iYWFQdHpNd213VHAxaVVsbGxmM0tKQUx3ZjJMaW8wR093cDZyMG1LRF81MlpTME5UUU5fS0did014LXA4V3BXRGxZWEpsdDZzR2FSTzA?oc=5",
   "title": "Believe announces catalogue acquisition partnership with Tianyue Huayin",
@@ -2118,6 +2172,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "5856257defbb5ed0",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Zc0JCLVlncHpIRkdheFBoRzBGeGF1QXVnTy0wTVM4ZUZ1MGw4cUhFQTRNT0hYN3VXRmJGUnN1WE1nbG8wek1MZTJ0QWI0TTVYNm5GaTRJT0dxalc5TGxiRk5kaFpVUEZKYmJaSjNRQlI?oc=5",
+  "title": "Recharge Fund Racial Equity: Apply by 4 Dec",
+  "summary": "Recharge Fund Racial Equity: Apply by 4 Dec Neon Music",
+  "source": "Neon Music",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-25T22:06:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
  },
  {
   "id": "ebe12ad21bd81ee6",
@@ -5926,6 +5996,29 @@
   "firstSeen": "2026-11-21T14:35:29.415Z"
  },
  {
+  "id": "8e5e0b7a65b394e8",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHM4d1M4QlhwZ3g5dHBHUUVaOVJVY09uVTIteVk3Z3ktVG5YTk5lR0FZVldfUm5BcXRNTVBSWWJXOFNRWmFETEc3WkdzdWNsRlFOU3o1YWJkOExkMnYzZU91N1NncHZDSXBjcmM1QzdrTXRpa3BPenVMN05CVnFuQlNIWm9GZlU?oc=5",
+  "title": "Eminem’s Publishers Add 108 Examples To Suno Copyright Lawsuit",
+  "summary": "Eminem’s Publishers Add 108 Examples To Suno Copyright Lawsuit AllHipHop",
+  "source": "AllHipHop",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-21T08:00:00.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 24,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
+ },
+ {
   "id": "1613e0c48c2c2160",
   "url": "https://www.digitalmusicnews.com/2026/11/20/apple-music-club-live-gta-vi-circoloco/",
   "title": "Apple Music’s Club Live Transforms Into The Vault From Grand Theft Auto VI for Free CircoLoco Records Radio Livestream",
@@ -7046,6 +7139,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-20T15:22:51.600Z"
+ },
+ {
+  "id": "30eab9f26ca9f141",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaXVuWVpUTXVZZXZ5bk5PODl3cnFOOWhCY19MMWxWUUFjaWVWZGh4WUhLU3dKVzIyVFJnQW1IRDZ6eE9KNVR4RTN1Nl85eHhBcXpoNkFKTEc3Rm9vS2hSNkJEYnVzMjVXb1FzT01pcVRRUUdrOElDRmgzeGZGankyY2lLMlZvMk1BczBmOUFfM2FwWHplR2JrOTJqNU1NY3dvcWVvTXh1SnBYd3F4eHNrQU44dmJlVlh5cTV5NXpyY3hBOHFCMzNYaXhSN041NVpkQlBpM0RkbjVNTWJhX0RlcjV3?oc=5",
+  "title": "The Wu-Tang Clan Album That Broke New Legal Ground: How PleasrDAO v. Shkreli Extended Trade Secret Protection to Music",
+  "summary": "The Wu-Tang Clan Album That Broke New Legal Ground: How PleasrDAO v. Shkreli Extended Trade Secret Protection to Music Law.com",
+  "source": "Law.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-20T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
  },
  {
   "id": "8c53e92bd5f3e72a",
@@ -8572,6 +8681,28 @@
   "topics": [],
   "score": 12,
   "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "d03801d702e7a589",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTlJR0g0RzdKX3VROVZmRlRseWtYejd6aTFGUXg3WkRGeVNOR2ZnQ3VoYzRvWVVNMnItWDZsNWxhY0Y0cjU5aGk0a2xza3FlR01jX0RLckg1ZkFwb0U1dmg3SUxQMGtvRXpfTndEZVJOQ01nd3lDQXFQYVJ3Q3FETGIzSUw5akE3SXJ6QnNKdjQwcE8tV3Fj?oc=5",
+  "title": "Concord Theatricals acquires licensing rights to ‘The Balusters’",
+  "summary": "Concord Theatricals acquires licensing rights to ‘The Balusters’ Broadway News",
+  "source": "Broadway News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-19T08:00:00.000Z",
+  "entities": [
+   "concord"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "m&a"
+  ],
+  "score": 22,
+  "firstSeen": "2026-12-03T07:06:15.785Z"
  },
  {
   "id": "f72175b0e6ccde5d",
