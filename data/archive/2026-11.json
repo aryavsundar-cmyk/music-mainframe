@@ -918,6 +918,26 @@
   "firstSeen": "2026-11-29T15:28:53.150Z"
  },
  {
+  "id": "8533ef35b5b2e805",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wUTU2aEtHdUtqYjh1WndNWEdLNTJXVnp1NFltSFFvLTJYcTFFNFZISm5zeTVoVG5OS1hvdVFrSGEtODlCb19NelllMXZUd3BpelFuY3hwR0JVUENwaWJSamdkT0dIQQ?oc=5",
+  "title": "Universal Music Group N.V. (UMGN.MX) stock price, news, quote and history",
+  "summary": "Universal Music Group N.V. (UMGN.MX) stock price, news, quote and history Yahoo Finance UK",
+  "source": "Yahoo Finance UK",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-29T05:20:58.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
+ },
+ {
   "id": "a9787eb6b8b02373",
   "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
   "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
@@ -1012,6 +1032,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-29T15:28:53.150Z"
+ },
+ {
+  "id": "70f880d38f4945b8",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54YXMzU2NsWWlLaHBJdWZPaW1QOGJ3M0N5Ty1VYWZOWkZSaGJHZEVBUzBpZnpOdFg2OU4wekZwaVhEMUxqSExiSkJmcHJDenhYdDM5U1BYWS1uMC1IUlhXTy1FZHM1Y3VpWDFxblIzdTEtNkpLX3c?oc=5",
+  "title": "The Best Ethical Spotify Alternatives for Emerging Artists",
+  "summary": "The Best Ethical Spotify Alternatives for Emerging Artists Ones To Watch",
+  "source": "Ones To Watch",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-28T08:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
   "id": "3a25833b254e9ece",
@@ -2277,6 +2317,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-11-26T16:49:25.871Z"
+ },
+ {
+  "id": "c60727da34bbd1d5",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PaWJYM3QzU3FCUlN3MkdkV0wxU3lwcVUzU2dHenRfeXd3VkpfV2JsZHh1VEFLdWdkTGhfdm5VUE5ib29IMDlRakdiV2xkamh1UmZWVkl5eENod3VhVG9fcFpYQm9ITXItNHkzN2NQU0htTTFG?oc=5",
+  "title": "Essentials Fund Round Five: Apply by 6 Dec",
+  "summary": "Essentials Fund Round Five: Apply by 6 Dec Neon Music",
+  "source": "Neon Music",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-25T21:18:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
   "id": "3d7d05d9403de907",
@@ -5923,6 +5979,29 @@
   "firstSeen": "2026-11-22T14:29:56.743Z"
  },
  {
+  "id": "f50c1af6147f7a55",
+  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNb1RBeXZBMTB6Z182WjhZcGNkbWVITXpiMW5leUF6TzE2RkNvdlc1WHZpN0J2VHBJWmFuM1VCY0N1aG9UdTlvcV9zQVBqZndCNEZYeFphTnk4SnpZcHJQb2l2cnU4UzB0YjdGZ2VxaEdFNXdsYlJDc1d4OFRESkN6R0kzNVdmS1hReEtJQjV3U1ZjbGxLRldWRXBfUnNvbjNxTlRyc0w4QVVMYTdwamQwOEEzd3BSaFRzTkFDUDBnWElrcFdpSDYtdTVXWGw2MXZWREZFWHFzQVQ4RnlDa1luUmNTMlFwR0JJdzFuWDQ4ZzROaGI3MFJjNGpNZEpORUNkZXdTSEZQMlgtREViME5OTm5TazJhNHl5YVpFS3VvZE9LcUU?oc=5",
+  "title": "In 1995, Des Moines, Iowa musicians formed Slipknot; 30 years later, the band sold a majority stake in its catalog to HarbourView Equity Partners for around $120 million",
+  "summary": "In 1995, Des Moines, Iowa musicians formed Slipknot; 30 years later, the band sold a majority stake in its catalog to HarbourView Equity Partners for around $120 million Parade Magazine",
+  "source": "Parade Magazine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-22T08:00:00.000Z",
+  "entities": [
+   "harbourview"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [
+   "catalog-deal",
+   "pe-capital"
+  ],
+  "score": 40,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
+ },
+ {
   "id": "8c6e137e09d0ecaa",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGVFVEpOR0pIZzVqLWR3ZWVranZnWmU3eHpRX0xTaXhodlJCY01nUERoNEViX2lCOHYtVzhuUXlNeXQzTUJFMVVkTUthU0xZTi00Z1FJWE1EM1ZUc094ZG9HbUxoenlNNmpOeEttRmFRYU51cThTT3FHY2I5RE5UX0FGNDJFTjlTSHBXWEpRYWpRWUh4UUszNFdTQ2VMZw?oc=5",
   "title": "Music Licensing France in 2026: A Producer's Guide to SACEM, ADAMI and SPEDIDAM",
@@ -5957,6 +6036,22 @@
   "topics": [],
   "score": 5,
   "firstSeen": "2026-11-24T17:37:14.319Z"
+ },
+ {
+  "id": "1fe8cc231249e4b4",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFZ0WVVwYUNSUGEtc0ZHVVBCU3lYUUNLVE9ReG5jRjVzMlJyUmRYa3ZoMHlYdlo1b0EydVFWX3JpQkdObERReER6UGVuQlJmWGN4RFMza1VHTGtfcEh3X3NKVHFOMTNtUU9KbUdGeW41TG5fQVFuX3NuQUN2T1paX1gyVHhMV1E?oc=5",
+  "title": "Irish Live Royalties: IMRO Needs the Setlist and the Paid Invoice",
+  "summary": "Irish Live Royalties: IMRO Needs the Setlist and the Paid Invoice InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-21T17:54:57.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
   "id": "d91de20ba8b6d7c0",
@@ -6387,6 +6482,26 @@
   "topics": [],
   "score": 24,
   "firstSeen": "2026-11-21T14:35:29.415Z"
+ },
+ {
+  "id": "59eed67c2a48f4b8",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3NaS3Ztc1YzeHFmWU5DNDAzMUZCX010MExnOUxOOXFxMW53YXR1el9NT3VQMVBQMk5oZmd3aUdwUlUwWVlsUUhXSmg2QWxHRHlHQlRyaTFqakdDbHpLOGVkNkVTQzlGdmJqRzNKQWhQWHRLbE56dGluaEtKTTV4d0lVWDV2SmdjRVBGRjVsdG45TUtrMm1ydndNb2ZQZw?oc=5",
+  "title": "Warner Music Group Price Target Raised to $35.00/Share From $30.00 by B of A Securities",
+  "summary": "Warner Music Group Price Target Raised to $35.00/Share From $30.00 by B of A Securities Moomoo",
+  "source": "Moomoo",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-20T17:59:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
   "id": "946879cfcda43419",
