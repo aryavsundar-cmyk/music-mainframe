@@ -1730,6 +1730,28 @@
   "firstSeen": "2026-11-27T16:34:57.833Z"
  },
  {
+  "id": "77f7a1c0e2446571",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWkdhbjlCZ2ZUVmFVRkl0UUVLdmRoTFhPdUZjdDFUOTE4dHEyWVlOR2EtU2x3NXIyUjlkdkV5Y29haXRfeHpnTTZmQUo3ek1qTzRTYlluS196Y3hPVlhZeU91b1VaUUVxZTU2QWY4dmFkTWczakRkX0pNRktZbmxUdER0N1pLY3dpV2tZaHFtbGs3ajVhVVVuUkh0M0MyM1lsTHVnR0FteTROcFVjSUdTTzBQTXpKemdqQkhKNndnUmdGNUNFUkl5UnprMkZ0YlBaZlhOZg?oc=5",
+  "title": "Sony Music And NetEase Cloud Music Sign Major Licensing Deal To Bring Global Superstars To China",
+  "summary": "Sony Music And NetEase Cloud Music Sign Major Licensing Deal To Bring Global Superstars To China That Eric Alper",
+  "source": "That Eric Alper",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-27T01:05:00.000Z",
+  "entities": [
+   "netease-cloud-music",
+   "sony-music-entertainment"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [],
+  "score": 34,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "fb630fdf16d6d458",
   "url": "https://musically.com/2026/11/26/singer-songwriter-ashwin-syam-bets-on-kitalbums-as-an-offering-for-superfans/",
   "title": "Singer-songwriter Ashwin Syam bets on KiTalbums as an offering for superfans",
@@ -3472,6 +3494,26 @@
   "topics": [],
   "score": 2,
   "firstSeen": "2026-11-28T15:27:07.572Z"
+ },
+ {
+  "id": "0a990647585da590",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUVybjhUM09naUJ1TktpT2NER3pEbEVRblZ2NTlzTmEwb0VhaUlBWElHdVVXSV9kSkxVTzliaHFlR0ZGZFNOcHNWSE5SMGEwQ0h5T1hrZEx1Rm9KTjF0NVcyUm5MWkJtanRfUHppd0tWdzZfTFlFSjFORW85UHM0YnAtWUstQThrdTdB?oc=5",
+  "title": "Spotify Technology SA Stock (SPOT) Moved Up by 3.65% on Nov 25: Key Drivers Unveiled",
+  "summary": "Spotify Technology SA Stock (SPOT) Moved Up by 3.65% on Nov 25: Key Drivers Unveiled TradingKey",
+  "source": "TradingKey",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-25T08:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
  },
  {
   "id": "73acce69c373d540",

@@ -1,5 +1,752 @@
 [
  {
+  "id": "6509face101ed00b",
+  "url": "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/",
+  "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Returns to Top of Singles Chart With 23rd Week at No. 1",
+  "summary": "‘Tis the season for holiday songs to stake their claim on the charts as Mariah Carey’s “All I Want for Christmas Is You” returns to No. 1 on the Billboard Hot 100, unseating Ella Langley’s record-setting “Choosin’ Texas.” The perennial holiday classic earns a 23rd total week ato…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T18:40:22.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "c96b2da6f592e2c1",
+  "url": "https://news.pollstar.com/2026/12/07/drakes-fortnite-concert-draws-record-breaking-19-million-players/",
+  "title": "Drake’s ‘Fortnite’ Concert Draws Record-Breaking 19 Million Players",
+  "summary": "Drake has made history, setting a new record with his Fortnite debut. The Toronto-based artist headlined the game’s highly anticipated Chapter 7 “Out of Time” event on Dec. 5, performing a slew of hits from his discography. The virtual concert drew more than 19 million concurren…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T18:13:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "74d5d1776354f8e1",
+  "url": "https://www.billboard.com/pro/mariah-carey-wins-600k-ruling-all-want-for-christmans-suit/",
+  "title": "Mariah Carey Wins $600K Legal Bill From Accuser Who Sued Her Over ‘All I Want for Christmas’",
+  "summary": "If you come at the Queen of Christmas, you best not miss.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:52:48.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation",
+   "policy"
+  ],
+  "score": 29,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "f4eda87ef05431d0",
+  "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
+  "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
+  "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:50:54.000Z",
+  "entities": [
+   "elevenlabs",
+   "spotify",
+   "suno"
+  ],
+  "types": [
+   "dsp",
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 59,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "309ad8e9bf2bad6e",
+  "url": "https://news.pollstar.com/2026/12/07/third-eye-blind-311-set-summer-2027-tour-dates/",
+  "title": "Third Eye Blind, 311 Set Summer 2027 Tour Dates",
+  "summary": "311 and Third Eye Blind will hit the sheds next summer in a U.S. run featuring Saves the Day on all dates. Each band will perform its self-titled debut album in full, with hits and fan favorites also included in the set. The Live Nation-promoted 28-date tour launches June 12 at…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:44:56.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "886a119bbfe131bf",
+  "url": "https://news.pollstar.com/2026/12/07/creed-readies-2027-39-city-the-one-tour/",
+  "title": "Creed Readies 2027 39-City ‘The One Tour’",
+  "summary": "Creed’s “The One Tour,” a 39-city, Live Nation North American jaunt by the multi-platinum Grammy-winning rock band, will kick off at KFC Yum! Center in Louisville, KY, on June 2, and wrap at Ruoff Music Center in Noblesville, Indiana, on Aug. 20, with Shinedown supporting on all…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:20:07.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "f375132dfcd6dd97",
+  "url": "https://completemusicupdate.com/music-industry-welcomes-youtube-musics-decision-to-demonetise-ai-generated-tracks/",
+  "title": "Music industry welcomes YouTube Music’s decision to demonetise AI-generated tracks",
+  "summary": "YouTube has made three AI announcements, revealing it will stop allocating money from the YouTube Music royalty pool to fully AI-generated tracks, as well as unveiling a tool to help artists stop unapproved AI voice clones, and committing to label AI music across the entire YouT…",
+  "source": "Complete Music Update",
+  "sourceId": "cmu",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:10:44.000Z",
+  "entities": [
+   "youtube-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "f1c0944842d9675e",
+  "url": "https://www.billboard.com/pro/big-loud-jordan-pettit-and-brianne-deslippe-depart/",
+  "title": "Big Loud’s Jordan Pettit and Brianne DeSlippe Depart in Restructuring",
+  "summary": "Stacy Blythe remains as president of the label.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:01:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "eee79ace3f0934f2",
+  "url": "https://www.billboard.com/lists/biggest-music-publishing-stories-2026-ai-acquisitions/",
+  "title": "The 6 Biggest Music Publishing Stories of 2026",
+  "summary": "From major acquisitions to a brewing fight over royalties, it was anything but a mild year for music publishers.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T17:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "47e29c1c5fd967d6",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0pjUTdENFpVZUhOUjJENjJ3RVo3MFBGVTUzRzBKam5XU0twRWQ4TmgtTFNjUnFzamtkZGlCb0plaFg4MUVWZUQxSjZCdTd2cU9abmh1MndPVmV5end2QWREa2ZRVHczNEV4Z3ZTd2p2S2I5Y3Q4SFhpMU1qWGRfVjRlaUpvT280Ymc?oc=5",
+  "title": "Indie Artist Sues AI Music Generator Udio for Copyright",
+  "summary": "Indie Artist Sues AI Music Generator Udio for Copyright Wisevoter",
+  "source": "Wisevoter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:58:00.000Z",
+  "entities": [
+   "udio"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 39,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "30f4545040faca8c",
+  "url": "https://news.pollstar.com/2026/12/07/jewel-announces-an-evening-with-jewel-2027-solo-acoustic-tour/",
+  "title": "Jewel Announces ‘An Evening With Jewel’ 2027 Solo Acoustic Tour",
+  "summary": "Jewel has announced “An Evening with Jewel,” an intimate solo acoustic 2027 tour with performances of the artist’s most career-defining hits and fan favorites alike. The 26-date North American tour will kick off on April 16 in Bensalem, Pennsylvania, and will see Jewel perform i…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:22:46.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "8efcf2f7f81d0d55",
+  "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+  "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
+  "summary": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:10:16.000Z",
+  "entities": [
+   "hipgnosis-songs-fund",
+   "udio"
+  ],
+  "types": [
+   "catalog-fund",
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 65,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "96e4d55ad3126819",
+  "url": "https://www.musicbusinessworldwide.com/live-nation-voids-bts-tickets-in-singapore-over-scalping-puts-them-back-on-sale-via-ticketmaster/",
+  "title": "Live Nation voids BTS tickets in Singapore over scalping, puts them back on sale via Ticketmaster",
+  "summary": "All four shows sold out again within 35 minutes, as Singapore's consumer association pushed for secure digital tickets to become the default. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:09:37.000Z",
+  "entities": [
+   "live-nation",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 43,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "055beba651d29106",
+  "url": "https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad/",
+  "title": "One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad",
+  "summary": "The court filings don't say whether Coca-Cola paid the Cash trust to end the case, and each side will cover its own legal costs. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:07:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "c1f09eedeee2d820",
+  "url": "https://www.musicbusinessworldwide.com/drakes-fortnite-concert-drew-more-than-19-million-concurrent-players-says-epic-games-the-games-previous-concert-record-was-14-3-million/",
+  "title": "Drake’s Fortnite concert drew more than 19 million concurrent players. The game’s previous concert record was 14.3 million.",
+  "summary": "The show closed out Fortnite's Chapter 7, less than nine months after Epic laid off more than 1,000 employees. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T15:06:20.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "04e133187363c303",
+  "url": "https://musically.com/2026/12/07/kings-ai-principles-developed-with-tech-leaders-avoid-copyright/",
+  "title": "King’s AI principles developed with tech leaders avoid copyright",
+  "summary": "Exciting news: Britain’s King Charles recently “convened leading voices from the artificial intelligence sector” to draw up a set of principles “to ensure that the future development and deployment of artificial intelligence serves human dignity and benefits societies”.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "3bd4a0166d6a71a2",
+  "url": "https://musically.com/2026/12/07/ariana-grande-and-cortis-top-tiktoks-2026-global-music-charts/",
+  "title": "Ariana Grande and Cortis top TikTok’s 2026 global music charts",
+  "summary": "TikTok has published its end-of-year roundups, including charts of the top music and moments on its platform in 2026.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "3fe800282c88c03a",
+  "url": "https://musically.com/2026/12/07/drake-analysis-the-answer-to-a-diss-track-is-more-diss-tracks/",
+  "title": "Drake analysis: ‘The answer to a diss track is more diss tracks’",
+  "summary": "Drake’s efforts to overturn a ruling dismissing his defamation lawsuit against UMG continue: his legal team were in court on Friday in New York to press his appeal.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "4390eb09bb7089e2",
+  "url": "https://musically.com/2026/12/07/more-than-19m-players-logged-in-to-watch-drakes-fortnite-concert/",
+  "title": "More than 19m players logged in to watch Drake’s Fortnite concert",
+  "summary": "Sorry, optimistic Post Malone fans: the secret ‘Captain X’ performance in Fortnite this weekend did indeed turn out to be Drake. He revealed that himself in an Instagram post before Saturday’s event that was seen by 41.3 million people.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "a53cd031d4b10f87",
+  "url": "https://musically.com/2026/12/07/burna-boy-is-first-african-artist-to-reach-10bn-lead-spotify-streams/",
+  "title": "Burna Boy is first African artist to reach 10bn ‘lead’ Spotify streams",
+  "summary": "Nigerian star Burna Boy is figuring prominently in the various streaming and social best-of-2026 charts thanks to his World Cup collaboration with Shakira. But this week, he’s set a milestone of his own on Spotify.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "d65b277c2043f513",
+  "url": "https://musically.com/2026/12/07/amuse-joins-distrokid-in-launching-a-distribution-partner-api/",
+  "title": "Amuse joins DistroKid in launching a ‘distribution partner’ API",
+  "summary": "Distributor Amuse has launched its first partner API, working with UK-based music-collaboration startup Chaos, whose pre-seed funding round we reported on in October.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [
+   "distrokid"
+  ],
+  "types": [
+   "distributor"
+  ],
+  "topics": [],
+  "score": 25,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "eaf721d8befb4f7e",
+  "url": "https://musically.com/2026/12/07/distrokid-hits-back-at-umg-with-filing-seeking-lawsuit-dismissal/",
+  "title": "DistroKid hits back at UMG with filing seeking lawsuit dismissal",
+  "summary": "DistroKid has responded to Universal Music Group’s lawsuit against it with a filing in the District of Delaware asking the court to dismiss the action. You can read it in full here.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "entities": [
+   "distrokid",
+   "umg"
+  ],
+  "types": [
+   "distributor",
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 55,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "ce821d9209f2839e",
+  "url": "https://news.pollstar.com/2026/12/07/severine-philardeau-to-lead-cts-eventims-uk-ticketing-business/",
+  "title": "Severine Philardeau To Lead CTS Eventim’s UK Ticketing Business",
+  "summary": "Severine Philardeau, currently Chief Commercial Officer of Eventim UK, will take over the leadership of CTS Eventim’s UK ticketing business as of Jan. 1, 2027. She succeeds Rob Wilmshurst, who is leaving CTS EVENTIM on the best of terms after decades at the helm of See Tickets b…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T13:39:49.000Z",
+  "entities": [
+   "cts-eventim"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "de8e6a87e78e5fc3",
+  "url": "https://musically.com/2026/12/07/youtube-is-barring-fully-ai-music-from-its-subscription-payouts/",
+  "title": "YouTube is barring fully-AI music from its subscription payouts",
+  "summary": "The dominoes are falling when it comes to the biggest music-streaming services toughening up their rules for AI-generated music. But are they moving as fast and as far as the music industry would like? That remains a debate.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "132d29a0d736b201",
+  "url": "https://variety.com/2026/film/awards/taylor-swift-golden-globe-nomination-toy-story-5-i-knew-it-i-knew-you-1236966559/",
+  "title": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
+  "summary": "Taylor Swift has landed a Golden Globe nomination for best original song for “’I Knew It, I Knew You” from “Toy Story 5.“ This marks her sixth nomination. Previously, Swift earned four nominations in the best original song category for “Safe & Sound” from “The Hunger Games,” “Sw…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T13:19:15.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 33,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "2a040a722e565c17",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTN6TlV0YTNjNGJpeWk5bW16bnMwXzM3QmNyOUFTOHdpcTkwV0dNWFBtNzBiZDlhNVJNb0pGNms4dDM5dWlUaWthbUpfRlUwcndpaXNjeXhVZXdFSUt6b1c5ZFc5c0xNemVqbWpiY1lZVDktSmFoeEhNM1Q2cUh0Y01KWVNBaVZPR0FBVGhraVJOUHc?oc=5",
+  "title": "What Every Music Company Made in Q2 2026 (Updating)",
+  "summary": "What Every Music Company Made in Q2 2026 (Updating) Billboard",
+  "source": "Billboard",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T11:33:01.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "e9d9595ae8dece9b",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnlJclphZFdQeVBZUlp4blZ6b1BDb2NhU1dMM1JhMGc1Y3VkZU5jVTRBdnZsNExwMEZJMExnYXVhZWRKQjdfMWNULUx3TEprNFh0dnM1cHM0Sm9aNERmUE9wYzR0NkNEaVVxSU04Yjlya08wZnBEZzRXbktkVEVVYjBkMy1mLUlGRms4VDV5NEI4N1VISmx5eUloMUZQanN3cmdVd21zQkJWcFBrNjhDbA?oc=5",
+  "title": "New Music USA is opening up $3,500 Creator Grants for recording and collaboration.",
+  "summary": "New Music USA is opening up $3,500 Creator Grants for recording and collaboration. famemagazine.co.uk",
+  "source": "famemagazine.co.uk",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T11:18:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "800f02ff01f15e0c",
+  "url": "https://news.pollstar.com/2026/12/07/bookmyshow-live-hails-new-live-production-era-for-india-after-diljit-dosanjhs-ahmedabad-performance/",
+  "title": "BookMyShow Live Hails ‘New Live Production Era’ For India After Diljit Dosanjh’s Ahmedabad Performance",
+  "summary": "Diljit Dosanjh made history at Ahmedabad’s Narendra Modi Stadium, becoming the first artist of Indian origin to headline a concert at the world’s largest stadium on Nov. 21, 2026. Drawing over 90,000 fans, the landmark performance was “a defining moment for Indian music and the…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T10:34:55.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "67c4cbab97259fa2",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1hQczYzU2RQejlFbE13czFTc2UtWm4tUkc4QWRrVTZzVkFNbzhMT0h1bmNOQTVpRU1NQ3A1TWZuQkttT01ockZveF9fVndDOEt5b2J5MEdqYi16V0RRR1BhcHRraEtwNlp2U3hneUVPNVhBVkRBU014aXJiUU1GdDh6LTN4M3R6dFpzTjRMbU5kWVQwR1RySElUdDliMkJYdlp4RjU4Z1Y3UDJNYkdidjkzNVlaTEFxR0FPc0gzekRmbEhaVmc?oc=5",
+  "title": "Independent artists hope lawsuit stops their music from being used for AI training",
+  "summary": "Independent artists hope lawsuit stops their music from being used for AI training NPR",
+  "source": "NPR",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T09:44:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "b80c6d63a474552d",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wUHNIZ1VVZUI4R3NPT2tGcGVPY0d4blIzREtSTDl0Rm9BYXU0cHo0eTlVb1Z0NGR3VzhFT0xhRldwejdCR2YwMFo3ak9KajZMSFBVSkIxM2hxbHp4R1k4enUteHZVNzFxY1NtWndB?oc=5",
+  "title": "The music industry is slowly making peace with AI. It just wants to be paid fairly",
+  "summary": "The music industry is slowly making peace with AI. It just wants to be paid fairly Fortune",
+  "source": "Fortune",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T09:07:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "de862da2188a6b1b",
+  "url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+  "title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+  "summary": "The Academy previously accepted 90% human authorship for its awards.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "9e246e773b9d4737",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3UmlYdzVFcmNSZ1cxaTVCNzhtYWNUcmpHSnpTSlJaX05LUGl0QXZrUGZ6R2JzWVh2LXk2Q1ZIbGJRQW91Qnh0UWUyRHJxZndhLUFBdHZKXzJHem01XzdCNUFFaw?oc=5",
+  "title": "Music Catalogs Move From Assets You Hear to IP You Watch as Video and FAST Open a Second Market - K-EnterTech Hub",
+  "summary": "Music Catalogs Move From Assets You Hear to IP You Watch as Video and FAST Open a Second Market K-EnterTech Hub",
+  "source": "Google News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T06:47:53.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "e538170330f9dfea",
+  "url": "https://www.digitalmusicnews.com/2026/12/06/the-strange-business-of-awarding-art/",
+  "title": "The Strange Business of Awarding Art",
+  "summary": "How the entertainment industry monetized the insecurities of creative people — and why we continue to cooperate… Every year when the Grammy nominations are announced, I get 10–20 messages from people who say, “Wow, I can’t believe you weren’t nominated.” I can. Then, when I do g…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T05:57:45.000Z",
+  "entities": [
+   "believe"
+  ],
+  "types": [
+   "artist-services"
+  ],
+  "topics": [],
+  "score": 18,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "1fefb092cec6f991",
+  "url": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/",
+  "title": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
+  "summary": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles Press Club on Sunday night in downtown Los Angeles. Reporter Ethan Shanfeld earned no less than five trophies in top categories for his signatur…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T05:22:44.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "ab62b8b97e4517e3",
+  "url": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
+  "title": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
+  "summary": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo doesn’t know if he’ll be watching the announcement in real time. “Let me see where I am going to be,” he says as he grabs his phone. Calvo and his cr…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T03:44:35.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "4595d941e5a82bb4",
+  "url": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
+  "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+  "summary": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC purposes. When the discussion’s host (and fellow animation voi…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T01:02:57.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "5aeb486137e88948",
+  "url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
+  "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
+  "summary": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. “The saddest news today from his wife Sue, that my dear friend of fifty years, the talented Kevin Godley brill…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-06T23:06:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "acd6ed8495d0f73b",
+  "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+  "title": "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
+  "summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-06T20:25:10.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "1e183a359b65b862",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmFzY2JNaEJiQXh4N1RjZFp1RTRnc3RTSTUybXdwSm1xOTcxZHhvbFpuSXEwcjl6QUx2bWFBUk9NVm9BVnVSLVJCaS1ZQ1IxOWpiVUpLbVh2bTV0d053TjRzdGpPX0FxZU9TbnVoRktPOWZsY0t0TFJZMVFsQjZTSEM0R3ZoUjJYeEt4NTl4cm11ck1kMkRZY3R3aUFyY2NxUVlYbTNKVQ?oc=5",
+  "title": "Mariah Carey's Christmas song earns millions every year – here's who gets the money",
+  "summary": "Mariah Carey's Christmas song earns millions every year – here's who gets the money Metro Mode",
+  "source": "Metro Mode",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-06T15:54:17.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 23,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "a64bfd6aa21c100d",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBNRHR3WlRTWmk0bTdLdlZZYWlnVHBzLWlKRU9WLTVQdVFJQzZmbE1ZOVpGaUdtdnlLV2l2MjlyTQ?oc=5",
+  "title": "YouTube excludes fully AI-generated songs from subscription revenue",
+  "summary": "YouTube excludes fully AI-generated songs from subscription revenue jawlah.co",
+  "source": "jawlah.co",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-06T15:52:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "14313aab33e1ef10",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0YwRkdDQklzZGZvZm1TME1jbWQybFpTY0xMbXRvOU9MdTk4b1hXYnEtNUphVWU0WWNxaHltZHNOOWVMWGJaWmpZWHBTMTdnME8wS1ZValh6T3pCQjhxaFNETmQ3NmVGamZ6TERFdlhVbjYwTWxWRnNLRW1fQjFERnJJaWc2NWlyWGtLZnFfbHNCdjZ3Y2N0Z3h2ellyQUFvYzNCblI0Y2w4Y1ZoUzB0b3FFbw?oc=5",
   "title": "Granada Theater Owners Say Sale Is Binding Despite Efforts To Save Music Venue",
@@ -210,6 +957,51 @@
   "firstSeen": "2026-12-05T15:32:40.219Z"
  },
  {
+  "id": "9f98ea795a48d399",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUtXV1pfNHFqOXZwMVJmcWNuTHdQMU52UUhsZVNSOXZwUXpLZ0lzeXZmUUV2WXlQaXRLY21PQjhxc180aExFWHNFX1ZrUW9UVkxBWmstQXNJODE1bEpNdHBFTVFhaVhIQ0d6cE0wMzFLWkVENjJwV2lMVGxPZzdLLVZNbllxZGQwU21VekczcTkyS3ZraVpGaVA3UUpiZFlmY0dscGZzcnRQVWxkV1E?oc=5",
+  "title": "MBW Round-Up: Spotify’s $230m DistroKid Stake Payday, Suno Faces Danish Lawsuit",
+  "summary": "MBW Round-Up: Spotify’s $230m DistroKid Stake Payday, Suno Faces Danish Lawsuit Music Industry Weekly",
+  "source": "Music Industry Weekly",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-05T12:20:29.000Z",
+  "entities": [
+   "distrokid",
+   "spotify",
+   "suno"
+  ],
+  "types": [
+   "distributor",
+   "dsp",
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 59,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "fbc938b6536ff43f",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWNuZmZvdk1jejMzOTlUdmI0ZWRUN1JnNnE1ZndqVmtETm1saGhfOWFYSVBTTnFTTU82NmZubjRiRVpqZEJBMGdFblJxX0c1UFNZckttRm5sOGZIcVp5dVlDU2l4bmRyY3NQbkdGMDZaZ2hFQkVubDhkTm1VbVEwWUtPUzZ3TGlZcmt2aW5pMWFSWTRkLXlN?oc=5",
+  "title": "YouTube blocks Premium payouts for AI music and hunts cloned voices",
+  "summary": "YouTube blocks Premium payouts for AI music and hunts cloned voices Pasquale Pillitteri",
+  "source": "Pasquale Pillitteri",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-05T11:26:55.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "58d85b7d7e9c0b29",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONy1hbDdtblB0WmJ4bTM3VzlTUjExYVR0ajl3Qk14enJ6UzFhZWZZNHJnc1dTYlpMY2xQSHQ1ZC1JemdsR084M0NmQmQ5OU5BLXFGR0VXQXh6SFc4TFBpVjBkNTNMck4xRVRGdHlveTNtTVE2SFlPaVZZd1cyOGJETVRKak5wTlYxYXI5UlVrTU1FUE0?oc=5",
   "title": "Merlin Signs Soda Music Licensing Deal for Mainland China",
@@ -228,6 +1020,30 @@
   "topics": [],
   "score": 21,
   "firstSeen": "2026-12-05T15:32:40.219Z"
+ },
+ {
+  "id": "8cb29a57f47a697c",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yOWlkQUVGWmRHYlFKdTlqZlZxNFZEaDRkY0JfTmZITl9YZ3hBSmNHa3FOa2w1Z3R6Q3B3bEFXWEdvMVQyd0VCSGtiSG5LRGRXOVJScWxQaDJTN09CUnlfZkF2aW5FUGNzenR5SnhvZ2VsT1JydEE?oc=5",
+  "title": "BMG and Suno Reach Licensing Deal for AI Music Model",
+  "summary": "BMG and Suno Reach Licensing Deal for AI Music Model Billboard",
+  "source": "Billboard",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-05T10:33:50.000Z",
+  "entities": [
+   "bmg",
+   "suno"
+  ],
+  "types": [
+   "label",
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 43,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
  },
  {
   "id": "8d23758327b9b9fc",
@@ -2341,6 +3157,22 @@
   "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
+  "id": "552d6d143adbf964",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45cXhaMHVpZW5OY25YeGVJQmsxSU5KVWdSczZydHd1ZTJLTWs4V1NOX1c1dVpMcTJtRWdTeVNFTXZHdkFKNjFCRTFyTFk3N3hHY21XTDNtcmJoR2xScS1CTHZIRDNjSFE?oc=5",
+  "title": "GTA 6: Rockstar Reportedly Spent up to $16 Million Licensing 800+ Songs",
+  "summary": "GTA 6: Rockstar Reportedly Spent up to $16 Million Licensing 800+ Songs IMDb",
+  "source": "IMDb",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-03T17:49:47.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "1c0f546fa9f1d193",
   "url": "https://news.pollstar.com/2026/12/03/niva-urges-congress-to-reject-ticket-act-over-spec-tix-loophole/",
   "title": "NIVA Urges Congress To Reject TICKET Act Over Spec Tix Loophole",
@@ -2831,6 +3663,30 @@
   ],
   "score": 53,
   "firstSeen": "2026-12-04T14:44:46.271Z"
+ },
+ {
+  "id": "e94216e58bfb6ea3",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTd5MjBGWkNYdXRiRG0xRS14ZDdTT1o0d3c0X3gydDc1X19iV3ROYzZiODdSYXRZQkx5NHNIMGU2b2xOZzhzcU84NFpmdERVMVNENTBHYlNJSmV1R0tLa21teDlMS0kxVG1jaEVrZDZ6VTlsU3hoNjY2M3lyd1RNVVZab29rTnpkN1JkRTVGcTNFNFB4Q1dfNHR6T0taVkJCUHFPazNSTHhtZzJHMUE?oc=5",
+  "title": "PRS For Music joins Koda in Danish legal action against Suno",
+  "summary": "PRS For Music joins Koda in Danish legal action against Suno Music Week",
+  "source": "Music Week",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-03T11:02:00.000Z",
+  "entities": [
+   "prs",
+   "suno"
+  ],
+  "types": [
+   "music-tech",
+   "pro"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 42,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
  },
  {
   "id": "cf1e3de7161cee7b",
@@ -4007,6 +4863,26 @@
   "firstSeen": "2026-12-03T07:06:15.785Z"
  },
  {
+  "id": "92a350eaf6fe2b04",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObndDSnR0X1lLcmp2SGNaVHhTZFQyWGU4V0ZNNWtmTlVjMy1nWU4tdGJTdTlHQno5eHFsb2IyNWZPYzE4LVk2aHFsaTgzelF2ZjNhT192QW9oNmNacHl5d1FxMjBuUUlHbHRMZGRnOTdycEZWQUR6eXYwVjFXT2hFWk9OUjd5WHNpVWtfcWFWRGppUm9HU1FxajZDc25tYkphTHU1OF82SXJGMFV3Ri1tUFFiZS1kYjFFejVRNg?oc=5",
+  "title": "Kenny McGoff appointed EVP, Head of International A&R at Warner Chappell Music",
+  "summary": "Kenny McGoff appointed EVP, Head of International A&R at Warner Chappell Music Music Business Worldwide",
+  "source": "Music Business Worldwide",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-02T14:00:49.000Z",
+  "entities": [
+   "warner-chappell"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "9aa4a1d5efe67ac6",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE5vckZabVdlYnFtLTNSRlB5aW9rZ3F0X2ZDdGdGYkpkckxfelJJS0VkU05lRHZvVEc5VmZkX3hYcjZSbVlwWnc4VFRHQy1sdmlxMVJXRzBHeFBqMTR5TGRuRG56bGdfOTZPUjlUZXo4eXVNU2dnc1pvQ2c0eEhWcUVRenA?oc=5",
   "title": "Amazon Music Seeks MLC Documents in Rate Fight",
@@ -5065,6 +5941,26 @@
   "firstSeen": "2026-12-02T02:13:29.405Z"
  },
  {
+  "id": "c4148c56329f841a",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1NDaXZSdWg3WWtBMDkyVF9EMWhTNG9rUU5VUzYzMVJUQ3ZGQjBIUWVrYXZwSUN5dVNXc1drdnV1dHRQOG8zZlVEalZaZ2RJQ1I3Zlk4UzI2Z3Z2ZEJUeFdGNGZkZWlla1ZzOWhuQ2FZUmplTlJZdFZqeEI0VVN0YVhvU3RUelZKRzlNZG9HRE9UQ2dvaFZvVVBjeVFLS01WbGtQNm1vdDJOc3NHd1d4ZnRyX2k?oc=5",
+  "title": "List of 19 Acquisitions by Warner Music Group (Dec 2026)",
+  "summary": "List of 19 Acquisitions by Warner Music Group (Dec 2026) Tracxn",
+  "source": "Tracxn",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-01T16:48:47.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
   "id": "a38da17af5cac78f",
   "url": "https://news.pollstar.com/2026/12/01/live-industry-vets-todd-dyer-dan-casale-join-program-productions/",
   "title": "Live Industry Vets Todd Dyer, Dan Casale Join Program Productions",
@@ -5747,6 +6643,22 @@
   ],
   "score": 32,
   "firstSeen": "2026-12-02T02:13:29.405Z"
+ },
+ {
+  "id": "841aff10437b7132",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0hNT2hqU1JFQlZOREdqbG1TUGpzb2FpeVlKb2RMUUdiWDEyRDFwSFJOUFJxekNiUGd5N1ktR3BBUFVaTEJyaFg1S1lXdWdoODB5Z1FST0Fkc0hxUTUxdXR1OVZia1dtVVhDbW5XYU40MmtyM2dNVEZrTUgxSnFNd2RjVlRxWVA1WmhMbkpLVkJzdkRJQTgyQnh3eGs3dlRUd3ZUZ2hCcFZfYkh6d0JUallB?oc=5",
+  "title": "Where Did Vinyl Group Ltd (ASX:VNL) See Revenue and Cash Receipts Rise in Q1?",
+  "summary": "Where Did Vinyl Group Ltd (ASX:VNL) See Revenue and Cash Receipts Rise in Q1? Kalkine",
+  "source": "Kalkine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-01T02:54:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-07T19:08:30.309Z"
  },
  {
   "id": "d77fd57ff80121b1",
