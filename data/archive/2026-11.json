@@ -787,6 +787,26 @@
   "firstSeen": "2026-12-05T15:32:40.219Z"
  },
  {
+  "id": "e91773b0c06660fb",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zQVJYVUpXc3BjbDVUcFRzM3l0bDN5WjJqSmVMQklUdUU3NnhENHpBV3FLcVFxcjV5QlltQmdtbHhUUUlqNFJKYTQtQ1dXMF9lSVgwS3JJMDc?oc=5",
+  "title": "How to use TikTok: A beginner’s guide for 2027",
+  "summary": "How to use TikTok: A beginner’s guide for 2027 Hootsuite Blog",
+  "source": "Hootsuite Blog",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-30T08:00:00.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "624eb0655910706f",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaU9QMllFUzJ5M0JzcXFpSG9wUEhNdFpRWmQ0N0s4OWhRemgxV25BREtqckVVRjV1ZDF3d00yZlRMRXV6bFJBWkFXVGhNQlhHZjIzZkpFOGowYjNWZWZmVmIzbFRWVHJXQUkyMUpfNEIxM3FzQUhOQU5IU09PbEkwX1NqRExYQ0xFSEZ2Y2JuNHFSTU1jMjQwbXRVN2lGaDJnY2R2RXpNeEpxVFMzUmJlNDFUYmlrQUw2VGduRWdvU19fOTFORnVZY1dITQ?oc=5",
   "title": "YouTube Generated About $1 Billion for Warner Music in Fiscal 2026, Filing Indicates",
@@ -3514,6 +3534,22 @@
   "topics": [],
   "score": 12,
   "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "b116516138373bdf",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNDhkUUVvcVRoQWVlYU41RUp1N0JiU2N2R1NFM1JZSjFHUUUyVmJrb1ZuM1Z1dEp5aWtCSU1DYXFqWERyajZOZjNfcGQ1eFJZcGFJZWR6eUpmdTcza3J1dTY3MXI3amZ1V3FWSGlvOVdKT3ozN1JQOHRiNGRNTC04MmJqVVc4THFE?oc=5",
+  "title": "NSW Government Launches $5 Million Fund to Boost Night-Time Economy",
+  "summary": "NSW Government Launches $5 Million Fund to Boost Night-Time Economy The Music Network",
+  "source": "The Music Network",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-11-25T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
   "id": "73acce69c373d540",

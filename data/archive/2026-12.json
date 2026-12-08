@@ -1,5 +1,1378 @@
 [
  {
+  "id": "d49680a1a76f16fc",
+  "url": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
+  "title": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
+  "summary": "Vevo, a company that provided music videos to YouTube, announced that it is ceasing operations in 2027. The announcement came from a press release from Vevo’s Board of Directors on Dec. 8. “Vevo will wind down operations, with a phased transition of sales and video operations ta…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T18:08:32.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "e96c2e3b3ef6c92a",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3VzcmUweTRSQk9BTUwzRmdfSy1vd2RnbjdXNV82ZzM2RFRkS01zci13NGdQSlMxSDdndGRfT1NaaXZyM05QbnZodEtVRVFORWdnV0VBVXI0eDBEbE1qbi1nVFg1OTY3Y3Z1cTdoX01jbDRZTXlESGgwM3drNVFpRldfbmpvZ1VrOWVWaXZmakh0Nms?oc=5",
+  "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
+  "summary": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG ESG Today",
+  "source": "ESG Today",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T18:07:02.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "c0762d8afd973d72",
+  "url": "https://news.pollstar.com/2026/12/08/cage-the-elephant-war-on-drugs-block-party-deadmau5-to-headline-back-channel-music-festival/",
+  "title": "Cage The Elephant, War On Drugs, Bloc Party, Deadmau5 To Headline Back Channel Music Festival",
+  "summary": "Cage the Elephant, The War on Drugs and Garbage are the headliners for the brand-new, two-day Back Channel Music Festival, which will debut June 5–6, 2027, at the Anne Arundel County Fairgrounds in Crownsville, MD. The weekend will also feature a lineup of guitar rock’s biggest…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T18:06:36.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b2542738450aef7f",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGVmVTc0ZndRZzBmOTBBU21PcFFWdTM2eFg5LXFwc0NDdmFFS05HbWwyVnFOMkxXV0FNYTFKQjRZVnBGSnhEU2JfeTFGLTlHT3FoOHRibHRGV1NrRFp2QjBpamVYQ1BtQ2JqejI1by1xTk0tU2dJb3J0QlhBcE1UN0pOTlRGelBPWlg4QTBxX1Q?oc=5",
+  "title": "Big Tech Pushes the Music Business Around. Now Comes the Showdown",
+  "summary": "Big Tech Pushes the Music Business Around. Now Comes the Showdown The Ankler",
+  "source": "The Ankler",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T18:05:33.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "2f66459803ed35be",
+  "url": "https://completemusicupdate.com/approved-mascolo/",
+  "title": "🎧 Approved: Mascolo",
+  "summary": "French-American producer Mascolo makes beautifully layered, slightly melancholic dance music. Despite the title, a lot changes in new single ‘NeverChanges’, which builds from a twinkling intro to a deliciously euphoric peak in under three and a half minutes",
+  "source": "Complete Music Update",
+  "sourceId": "cmu",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:44:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "4423301387fb0c88",
+  "url": "https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/",
+  "title": "Suno boss agrees with “the spirit” of demonetising AI-generated music, but wants to decide what is labelled as AI",
+  "summary": "Following the announcement that YouTube will demonetise AI tracks on its premium music service, the boss of Suno has penned a blog post saying he supports the “spirit” of that decision. However, he wants involvement in how AI-assisted music - not subject to demonetisation - is d…",
+  "source": "Complete Music Update",
+  "sourceId": "cmu",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:40:42.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 31,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "96d32d2bdf295d65",
+  "url": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
+  "title": "Music Video Company VEVO to Shut Down",
+  "summary": "Vevo's board said artists' videos it distributed will remain viewable as it transitions sales and video operations through March 30.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:26:26.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "c68bb510af03a89e",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGlocUxFUjN2QlpaMDhuVmNIRWxpUG5VcEhDZWJZeDVyYWZZdURwZlpYeXN6b0VzUUk0OVh3YndzMUZRcDIydEc4RndBTnZlY01SeXA4SkowUGdhanFEX0NQN1NuQ2RzVFRQTVNQdFJsSGtibzg5OEllTGNEN3FsczNB?oc=5",
+  "title": "Primary Wave Music Launches Artist Advisory Board",
+  "summary": "Primary Wave Music Launches Artist Advisory Board Wisevoter",
+  "source": "Wisevoter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:09:00.000Z",
+  "entities": [
+   "primary-wave"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "0ade939c2b714ba4",
+  "url": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
+  "title": "Vevo shock: Video service to shut down in early 2027",
+  "summary": "Online estimates suggest Vevo has somewhere in the region of 400 staff. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:08:10.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "6937a4d98ad6aaf1",
+  "url": "https://news.pollstar.com/2026/12/08/knitting-factory-play-nice-creative-relaunch-socals-historic-bridges-auditorium/",
+  "title": "Knitting Factory, Play Nice Creative Relaunch SoCal’s Historic Bridges Auditorium",
+  "summary": "Music and entertainment company Knitting Factory Entertainment is teaming with marketing agency Play Nice Creative to relaunch the historic Bridges Auditorium, a 2,400-cap space for the performing arts in Claremont, CA. KFE’s live music division, Knitting Factory Presents, will…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:06:51.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "a5f662dc65163aa8",
+  "url": "https://news.pollstar.com/2026/12/08/c3-live-nation-to-bring-6000-capacity-longhorn-live-to-ut-austin/",
+  "title": "C3 / Live Nation To Bring 6,000-Capacity Longhorn Live To UT Austin",
+  "summary": "C3 Presents, Live Nation and the University of Texas at Austin are partnering to build a new 6,000-capacity indoor live music and volleyball arena adjacent to the on-campus Moody Center arena. The announcement says the venue will fill a gap in Austin’s live music landscape, prov…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:01:52.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "e602eb87e1085a66",
+  "url": "https://www.billboard.com/lists/biggest-music-streaming-stories-2026-spotify-remixes-ai/",
+  "title": "The 10 Biggest Music Streaming Stories of 2026",
+  "summary": "Battles over AI “slop,” a crackdown on streaming fraud and an ongoing war over subscription bundles were some of the biggest issues at play this year.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T17:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "a475d50c60ac8735",
+  "url": "https://news.pollstar.com/2026/12/08/aeg-presents-names-michael-harrison-president-of-asia-touring/",
+  "title": "AEG Presents Names Michael Harrison President Of Asia Touring",
+  "summary": "Michael Harrison has been promoted to AEG Presents’ President of Asia Touring, the live entertainment company announced. The executive previously served as senior vice president of global touring and developed a deep knowledge of the Asian market when working on K-pop global tou…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:55:10.000Z",
+  "entities": [
+   "aeg",
+   "aeg-presents"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 43,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "9aaab9d12b6fb9fa",
+  "url": "https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/",
+  "title": "Ashley Winton promoted to EVP, Global Creative Services & Catalog Development at Warner Chappell Music",
+  "summary": "The move brings the publisher's Creative Services and Global Catalog teams together in a single division. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:23:04.000Z",
+  "entities": [
+   "warner-chappell"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 41,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "7886e7e6f8994b7d",
+  "url": "https://variety.com/lists/best-albums-2026/",
+  "title": "The Best Albums of 2026",
+  "summary": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come together, as one of this year’s returning veterans once said. When Madonna sang that sentiment, she wasn’t foreseeing the stan wars that would even…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:18:42.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "dfa7667d74d6dd39",
+  "url": "https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/",
+  "title": "‘Music streaming fraud is a serious problem in the industry with serious consequences.’",
+  "summary": "The following MBW op/ed comes from Stephen White, Chair of the Music Fights Fraud Alliance (MFFA) and Chief Product Officer at EMPIRE Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:08:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "83a8b040b6595704",
+  "url": "https://www.musicbusinessworldwide.com/primary-wave-launches-artist-advisory-board-with-pete-townshend-and-questlove-as-first-members/",
+  "title": "Primary Wave launches Artist Advisory Board with Pete Townshend and Questlove as first members",
+  "summary": "David Simoné to serve as Chairman of Primary Wave's Artist Advisory Board Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:03:23.000Z",
+  "entities": [
+   "primary-wave"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "1033297be828ea4f",
+  "url": "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423/",
+  "title": "Miley Cyrus Receives First-Ever Emmy Nod as the 5th Annual Children’s & Family Emmys Announce Nominations",
+  "summary": "Miley Cyrus is finally an Emmy nominee — it just took 20 years for it to happen. Cyrus has been nominated for a Children’s & Family Emmy Award in the original song for a children’s or young teen program category, thanks to the new song “Younger You.” She is credited as one of th…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T16:00:00.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 33,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "ad07ed90ddb9a9da",
+  "url": "https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/",
+  "title": "Global value of music copyright hits $51.1B in 2025 as growth accelerates to 7.6%, says new Will Page report",
+  "summary": "Growth in the global value of music copyright accelerated in 2025, according to the eleventh annual estimate from economist Will Page. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T15:41:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b3ccd0df738441d0",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkU1TkttS1pOekNLWWI4TWdtcFVrTUR4QjRDWTVmQ0l1Y3ZPeG5MZVFkWEJETkJJMWRSWnZUbHl4NFk2S0NMc1VmcEs2c3BvSkNyLTh1b255UTRNcEY1SHluMEp4NHIxM2VOSFRjTWRKTHRmOVlzWHdodkdRT2xRWjdoeXRHOFFyemVtZg?oc=5",
+  "title": "Chart of the Day: Warner Music Group Has Room To Run",
+  "summary": "Chart of the Day: Warner Music Group Has Room To Run Barron's",
+  "source": "Barron's",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T15:16:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "40665dd0c64cf188",
+  "url": "https://www.billboard.com/pro/bandsintown-2026-report-fan-travel-stats-k-pop-up-bts-tour/",
+  "title": "Bandsintown Says Fans Traveled Nearly 1,000 Miles on Average for International Concerts in 2026",
+  "summary": "The platform's new High Notes report also found that K-pop ticket clicks increased by 210% — largely on the strength of BTS — while hip-hop clicks fell by 21.4%.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T15:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "35c2ab6ffcc38c95",
+  "url": "https://www.billboard.com/pro/hard-rock-formula-one-miami-grand-prix-expands-t-pain/",
+  "title": "Hard Rock Expands Formula One Miami Grand Prix Presence With T-Pain, New Beach Club: ‘The Music Industry Is Paying Attention’",
+  "summary": "As F1 and the music industry continue to move closer together, Hard Rock's president of entertainment Keith Sheldon explains what will be new in Miami.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:41:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "a4df2ed3ce6abe33",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXpLTDhWZEFmM3pubDhSZXkyTDVRdm15U1I1SjRVVlV1UmNBM0NITjhVbV93aVAyZ19aem5pdXVkSng4SDB2MXh6Z0Vsb0dFZFhHVlRVNl9xb2U0dUpSME5MY1BaR0RvemRfVkJXY2M0QURqU3RVM1hRamRHTTQ0b0tSRWc2QQ?oc=5",
+  "title": "YouTube AI Music Payouts: A Forecast Rule for Independent Labels",
+  "summary": "YouTube AI Music Payouts: A Forecast Rule for Independent Labels InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:37:23.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "62fc669bc7c8ff97",
+  "url": "https://www.digitalmusicnews.com/2026/12/08/colombia-vat-event-tickets/",
+  "title": "Colombian Lawmakers Weigh 19% VAT for Concert Tickets — Live Nation/Ticketmaster Says the Measure ‘Puts the Viability of Events in the Country At Risk’",
+  "summary": "Much to the dismay of Live Nation and Ticketmaster, Colombian lawmakers could soon impose a 19% value-added tax (VAT) impacting all crowd-based entertainment tickets priced at $60 and up. That legislation and the resulting live-sector pushback recently surfaced in reports from r…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:34:37.000Z",
+  "entities": [
+   "live-nation",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "policy"
+  ],
+  "score": 49,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "f9c70c33d710b2e8",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHlWTDBhRlFPRXhCUkpUaFRTRl9fVUdWSjd0X3k5TTZiYmRpV1N6cUtoQ2FJcURnVnM4aHFnRFJNaGlqNV9mT3pYZDlIa2o1MmpFVkR6U0ZmdDI3dFZSWHNFQzBIeElEeUs5UThSY20xOVkxQ25aZlJTQWIwdDdaa0RZWG8wNHhrYlE?oc=5",
+  "title": "Warner acquires Ant Wan’s complete recording and publishing catalogue",
+  "summary": "Warner acquires Ant Wan’s complete recording and publishing catalogue Popzine",
+  "source": "Popzine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:26:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal",
+   "m&a"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "d5aebbda83347320",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fcE9nUzMwTm5jNC1NZks3Yi1JU1ZRWWcwTXRkSHBMWmtWM3h5ZjZGcGFURnhiVDZYMmt5aE9ZMFAwcmc1anNNbTNmN1loakYwM1FiYlJLQnUxUlB0eDlkYjF2cTk1SnZjeW9fX2kybVNOU2ROazV5N0pvcUI?oc=5",
+  "title": "Global Music Copyright Value Hits $51.1 Billion",
+  "summary": "Global Music Copyright Value Hits $51.1 Billion Wisevoter",
+  "source": "Wisevoter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:18:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "9d108e265336a7d2",
+  "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
+  "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
+  "summary": "Twitch unveils its annual Recap with some exciting trends for musicians in 2026, alongside paid sponsorships for monetized DJs in Twitch’s DJ Program. On Tuesday, Twitch launched its annual Recap, the livestreaming platform’s version of the year-end round-up craze sparked by Spo…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:00:55.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "6a2c79968161382e",
+  "url": "https://www.digitalmusicnews.com/2026/12/08/killian-company-launches-music-licensing-services/",
+  "title": "Killian + Company Launches Music Licensing Services",
+  "summary": "Formalizing years of work for major brands, the new practice provides end-to-end licensing, supervision and original music. The following comes from SUBJECT, a partner of DMN. Killian + Company, the New York-based brand consultancy and talent procurement agency founded by two-ti…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:00:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "1f554a3a56696856",
+  "url": "https://musically.com/2026/12/08/will-page-global-value-music-copyright-2025/",
+  "title": "Global value of music copyright grew 7.6% to $51.1bn in 2025",
+  "summary": "Every year, economist Will Page publishes his ‘Global Value of Music Copyright’ report. This year's is out today, covering 2025. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b64bf7db34ce3597",
+  "url": "https://news.pollstar.com/2026/12/08/in-de-groot-entertainment-expands-team-promotes-alison-shepard-to-president-gm/",
+  "title": "In De Groot Entertainment Expands Team, Promotes Alison Shepard To President & GM",
+  "summary": "Independent artist management company In De Groot Entertainment (IDG) has promoted one of its own to an executive role and added two new team members. Alison Shepard was elevated to president and general manager, and the company hired Ed Brennan as senior vice president of artis…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "d2a25dcc95b3a10f",
+  "url": "https://www.billboard.com/pro/will-page-study-values-global-music-copyright-51-billion/",
+  "title": "New Study Values Global Music Copyrights at $51.1 Billion — But Fears ‘Bubble Trouble’ for Music Catalogs",
+  "summary": "A study from music economist Will Page claims Sweden is now the biggest global music exporter and that an interest rate hike could drive a catalog sell-off.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 27,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "3b3af3528fd45410",
+  "url": "https://musically.com/2026/12/08/the-ivors-songwriting-awards-toughen-up-rules-on-use-of-ai/",
+  "title": "The Ivors songwriting awards toughen up rules on use of AI",
+  "summary": "Songwriters and composers body The Ivors Academy has opened entries for the 2027 edition of its awards ceremony The Ivors. The big news is that the rules on use of generative AI technology have been toughened up.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "60244a8ca6a1d441",
+  "url": "https://musically.com/2026/12/08/music-streaming-services-wont-be-included-in-uks-under-16s-social-media-ban/",
+  "title": "Music-streaming services WON’T be included in UK’s under-16s social-media ban",
+  "summary": "After months of hints, the UK government has finally announced its plans to ban social media for under-16s. However, it seems that music-streaming services have escaped being included in the ban.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "a6a4bb45e1e59790",
+  "url": "https://musically.com/2026/12/08/newjeans-update-haerin-and-hyein-continue-as-duo-hanni-goes-solo/",
+  "title": "NewJeans update: Haerin and Hyein continue as duo, Hanni goes solo",
+  "summary": "In 2025, K-Pop group NewJeans were at the centre of a huge controversy when they tried to terminate their contracts with their agency Ador, a subsidiary of Hybe. The company prevailed in a court battle, and one of the group's five members, Danielle, was let go. Since then, it's…",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [
+   "hybe"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 37,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b5a6511ddf43cb1e",
+  "url": "https://musically.com/2026/12/08/elton-john-set-for-spotify-billions-club-live-london-concert/",
+  "title": "Elton John set for Spotify ‘Billions Club Live’ London concert",
+  "summary": "Elton John is spreading the love when it comes to partnerships with music-streaming services. Long associated with Apple Music through his 'Rocket Hour' radio show, he played the opening night of its Apple Music Hall venue in London this September, then re-recorded his 'Step Int…",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [
+   "amazon-music",
+   "apple-music",
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 64,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b9e99467c9ef7e00",
+  "url": "https://musically.com/2026/12/08/americans-music-views-are-good-news-for-uk-mexico-and-canada/",
+  "title": "Americans’ music views are good news for UK, Mexico and Canada",
+  "summary": "The Pew Research Center has been asking more than 5,000 Americans what they think about the food, athletes, music and politics of other countries in the 'G20' group. Naturally, we scrolled straight to the music findings.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "be733076a9561348",
+  "url": "https://musically.com/2026/12/08/startups-watch-vandall-launch-revo-music-artist-subs-songwarden/",
+  "title": "Startups Watch: Vandall launch, Revo Music artist subs, Songwarden",
+  "summary": "2026 isn't easing off just yet when it comes to launches for music-tech startups. We've got three more to tell you about today: Vandall, Revo and Songwarden.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "dd4563d24d452312",
+  "url": "https://musically.com/2026/12/08/change-the-beat-aims-to-raise-50k-in-end-of-year-fundraiser/",
+  "title": "Change the Beat aims to raise $50k in end-of-year fundraiser",
+  "summary": "Change the Beat is one of the non-profit organisations working on equity for women and gender-expansive artists in electronic music. It has just launched an end-of-year fundraising campaign with the goal of raising $50k by mid-January 2027.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "c0aeafef5b7cf5cb",
+  "url": "https://musically.com/2026/12/08/country-profile-sweden-2026/",
+  "title": "Country Profile – Sweden 2026",
+  "summary": "Sweden’s music market is marked by maturity and steady growth. But what impact will price rises in streaming bring? With the global success of Spotify and songwriters like Max Martin, Sweden’s influence on the music industry is undeniable. Yet the country itself was only the 17t…",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T13:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "415753b3f9b36274",
+  "url": "https://musically.com/2026/12/08/global-independent-music-publishing-revenue-neared-e3bn-in-2025/",
+  "title": "Global independent music-publishing revenue neared €3bn in 2025",
+  "summary": "Publishing body the IMPF has released its latest 'Global Market View' report, including figures for how much money independent music publishers made globally in 2025. Those revenues were €2.98bn – $3.23bn at current exchange rates – up 10.4% year-on-year.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T12:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "5abef1a59fd9351b",
+  "url": "https://www.billboard.com/pro/jackie-hyde-mbe-sony-group-departure/",
+  "title": "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
+  "summary": "Hyde worked with artists such as Michael Jackson, Bruce Springsteen and Harry Styles during her lengthy run with the company.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T12:18:50.000Z",
+  "entities": [
+   "sony-music-entertainment"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "67e2fdd01964d036",
+  "url": "https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/",
+  "title": "UK’s Ivors songwriter awards bar works containing AI-generated material, replacing 90% human-authorship rule",
+  "summary": "Entries are now open for The Ivors 2027, which drops its composition categories and adds Best Song for Screen. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T12:03:29.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "a56ce9e6e13752fe",
+  "url": "https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/",
+  "title": "Mariah Carey and co-defendants awarded $596,000 in legal fees after defeating $20M ‘All I Want for Christmas Is You’ lawsuit",
+  "summary": "Songwriters Andy Stone and Troy Powers face over $700,000 in fees after the judge called their claims \"at least objectively unreasonable, if not frivolous.\" Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T11:56:39.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "da66056aa8d8ac2c",
+  "url": "https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/",
+  "title": "After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027. Minji turns to acting, Hanni goes solo and Danielle is out",
+  "summary": "ADOR says all four remaining members are open to reuniting as NewJeans. Danielle, whom it is suing, isn't mentioned. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T11:44:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "4bae9fcfa7c366dd",
+  "url": "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/",
+  "title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
+  "summary": "Migu says the model outperforms Google's Lyria. An independent leaderboard ranks it fifth for vocal music. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T11:37:04.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "668a888ae44d4b89",
+  "url": "https://www.musicbusinessworldwide.com/michael-harrison-named-president-of-asia-touring-at-aeg-presents-as-it-expands-in-japan-and-korea/",
+  "title": "Michael Harrison named President of Asia Touring at AEG Presents as it expands in Japan and Korea",
+  "summary": "Harrison will remain based in Los Angeles and will continue to report to Rich Schaefer, AEG Presents' President of Global Touring. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T11:07:30.000Z",
+  "entities": [
+   "aeg",
+   "aeg-presents"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 38,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "62f07dd5997b93a8",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQejRIalRWRmpHb0pJRHNuYVpIYThVWEhQUEJZOFJhcU1NQ2NUTjc4eHB2Z1lRdElZc1lkWExjRWM5OEsxU09NNDg3S2EzTW1PLW9iN01CZ2RtRy1DWE5vbXpDeGRwb1NaNFZNX1c1RElrZEZybnM2QUxwYUhkRTUybHhIZEtUWldrZzBITlBXMkduRElKUjZIZmI3Q2hxTF9pa3F2cS1SRGpNQkxxNHlaV3JMX2F5Nklkei03STlKaUZSdS1NSUpIYlFQQ09BZmpZeERLNGV0NnR6SkN6dXc?oc=5",
+  "title": "After fighting for independent music careers, they face another obstacle: AI copycats",
+  "summary": "After fighting for independent music careers, they face another obstacle: AI copycats Public Radio Tulsa",
+  "source": "Public Radio Tulsa",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T11:00:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "61fef10970181b42",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0x6NHRGZUhDOEtITjBwUm5ZNTVmNEpTS1pDMl9Kb3FCUllUZGtKNHJTUVE1RDVmY21wYVZ5Zk5id0NVTmJvN1J6ZV9yTW5SRVg1cm85U0diZDFzRGVjMm9TUEpDRjZZSEJKdjVwTEhSRlhoOUNVNGxaWlhFSGVibzEwVEI?oc=5",
+  "title": "Detroit Techno Pioneer Carl Craig Joins Suno Suit",
+  "summary": "Detroit Techno Pioneer Carl Craig Joins Suno Suit Wisevoter",
+  "source": "Wisevoter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T10:45:00.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "9d6f8969677a5226",
+  "url": "https://news.pollstar.com/2026/12/08/shambala-festival-appoints-steph-dodd-as-managing-director/",
+  "title": "Shambala Festival Appoints Steph Dodd As Managing Director",
+  "summary": "Kambe Events, the independent events company behind Shambala Festival, has announced the appointment of Steph Dodd as its new Managing Director. Dodd joins the business following a landmark year for Shambala, which became the UK’s first employee-owned festival in April 2026 and…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T10:28:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "464dc87a609794ab",
+  "url": "https://news.pollstar.com/2026/12/08/european-festival-awards-2026-shortlist-unveiled/",
+  "title": "European Festival Awards: 2026 Shortlist Unveiled",
+  "summary": "The 16th edition of the European Festival Awards returns to Groningen, The Netherlands, Jan. 13, the opening night of ESNS. The shortlists for 13 of the ceremony’s categories have now been unveiled. Festivals from over 30 countries participated and 300,000 single votes have been…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T10:22:51.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "cf9f3afe973db914",
+  "url": "https://news.pollstar.com/2026/12/08/eu-conference-on-music-to-develop-sector-wide-policies/",
+  "title": "EU Conference On Music To Develop Sector-Wide Policies",
+  "summary": "European policymakers and music industry leaders are gathering in Brussels, Belgium today, Dec. 8, for the European Commission’s EU Conference on Music. The conference marks the culmination of a structured dialogue by Music Moves Europe, the EU’s music program. Since 2023, ten s…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T10:00:24.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live",
+   "policy"
+  ],
+  "score": 21,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "af9e273401945ced",
+  "url": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/",
+  "title": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
+  "summary": "K-pop girl group NewJeans will return with a new album in the first half of 2027 featuring only two of its members, Haerin and Hyein, while Minji moves into acting and Hanni goes solo, the group’s label Ador said Tuesday. The announcement sets up the group’s first release under…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T06:44:18.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "0592025c26f15fcb",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
+  "title": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
+  "summary": "Des Moines-based indie artist Zanther (real name Zachary Bishop) has slapped Udio with a DMCA and copyright infringement lawsuit for allegedly scraping his music and then incorporating the tracks into unauthorized soundalike outputs. Zanther recently submitted the straightforwar…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T06:00:20.000Z",
+  "entities": [
+   "udio"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 34,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "30f6711208dac02c",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU1Z2RVU1ck0xOFNLd0pzTVlZMFBTYktMT0FreUJLMHpqaGRKc1gtMVQwUkNId05YVzhOc3RSdzFEcWQ2ZUFDRW9UY3FSUG9iSFZtUk9lUW5GdS1WR2txdVQ2Mms3V0lvRzJuLUNUbGJucHVKTE9RRGo1MUhzb25QeEFDeWwtb09uSVRnNEtVSkpoeHI1eFlWMDhKeVUwaUtaLTRMS21TVUN6cDhuYjg3Rw?oc=5",
+  "title": "Vinyl Group (ASX:VNL) Brings Three Acquisitions Into One Publishing Portfolio",
+  "summary": "Vinyl Group (ASX:VNL) Brings Three Acquisitions Into One Publishing Portfolio Kalkine",
+  "source": "Kalkine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T03:39:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "607f59420076a44a",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/gill-v-umg-analysis/",
+  "title": "Will Gill v. UMG Cement the Fifth Circuit’s Landmark Copyright Termination Decision? A Closer Look At the High-Stakes Case",
+  "summary": "Last week, longtime New Edition member Johnny Gill slapped Universal Music with a copyright termination lawsuit centering on his self-titled 1990 album. Here’s a closer look at the high-stakes complaint, which could mark the first serious test of international copyright recaptur…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T03:09:08.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 32,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "81aeef5ed3080021",
+  "url": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+  "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
+  "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California. The announcement was made during Monday Night Football and marks a return to the Super Bowl field for Carey, who sang “The Star-Spangled…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T02:57:50.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "c868897cfd8f7d7e",
+  "url": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+  "title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+  "summary": "A newly unsealed warrant details the Houston rapper's federal charges.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-08T01:39:09.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "f9fd48a24bf23e41",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUF8wdUhFMkpBcGFiQ0FUNEE3dWpQM2hOTGljS3FwRUdyZ2dna3JINk9PMm5IeGtZbndmd2pEYUwtT2Q1aUxodm9Rd2xuenY5QThJUllzSTVCZEZRNDl5a01PMm03d1NkLVB2ZjVBeEhzOHllY0dHX0MzbkxyaVBBREVJUnhBRFcxRVVGaWNtdGVrU2x2Vnc?oc=5",
+  "title": "Independent Music Publishers Reach Record Revenue in 2025",
+  "summary": "Independent Music Publishers Reach Record Revenue in 2025 InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T01:38:48.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "8998c1bcf2e964b6",
+  "url": "https://news.pollstar.com/2026/12/07/latin-music-icon-luis-miguel-unveils-dates-for-2027-tour/",
+  "title": "Latin Music Icon Luis Miguel Unveils Dates For 2027 Tour",
+  "summary": "After teasing a new tour in September, Latin music icon Luis Miguel made it official Monday, unveiling the first 36 dates of his global tour. The “Luis Miguel Tour 2027” kicks off June 3 at Mexico City’s Estadio GNP Seguros, and the dates include stops at Walmart Park in Monterr…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-08T01:20:29.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "645fd6d722ed33ea",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/where-are-we-supposed-to-play/",
+  "title": "Where Are We Supposed to Play?",
+  "summary": "Finding places to perform are getting tougher and tougher and tougher… I played at Rockwood Music Hall several times. It was one of my favorite venues to see (big and little) artists and I loved the few times I got to play there. Starting in 2005, it was a community. The sound w…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T23:45:06.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "ea0a568912a4b2bd",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/stumptown-music-hall-openers-2027/",
+  "title": "Portland’s Stumptown Music Hall Is the Latest In a String of Mid-Sized Music Venues Popping Up Across America",
+  "summary": "A new mid-sized music venue is opening in Portland, Oregon, at the site of the former Lloyd Center, with performances scheduled to begin in April 2027. Let the mid-sized music venue blitz begin! Stumptown Music Hall, named for Portland’s Stumptown Coffee Roasters, is set to open…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T23:34:33.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "563ed8f6091d9560",
+  "url": "https://news.pollstar.com/2026/12/07/pollstars-holly-gleason-wins-3-awards-at-national-arts-entertainment-journalism-awards/",
+  "title": "Pollstar’s Holly Gleason Wins 3 Awards At National Arts & Entertainment Journalism Awards",
+  "summary": "Long-time Pollstar Sr. Contributing Editor Holly Gleason picked up three awards at Sunday’s National Arts & Entertainment Journalism Awards, hosted at the historic Biltmore Hotel by the Los Angeles Press Club. In addition to taking a Second Place finish – alongside co-author Ken…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-07T23:26:38.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "eab9e1b07011fe52",
+  "url": "https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150/",
+  "title": "EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’",
+  "summary": "Award-winning songwriter EJAE has a confession: she never really understood the word “magical” until the serendipitous moment she performed at the Rockefeller Center Christmas tree lighting ceremony. EJAE sang “Christmas in New York,” her latest holiday single, along with “Have…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T23:09:39.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "63861dcbc06b6224",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/ocvibe-opening-acts-2027/",
+  "title": "Mid-Sized Venue Mania Continues: Newly-Hatched OCVibe Taps Gwen Stefani, Young the Giant, and Jerry Seinfeld to Kick Things Off In ’27",
+  "summary": "OCVibe is rolling out a legendary lineup at the 5,000-capacity venue in Anaheim starting March 17, with Gwen Stefani, Jerry Seinfeld, and Young the Giant. All there are being showcased as prime examples of what this mid-sized, mid-city venue can offer. OCVibe has announced a lin…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T22:30:24.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "f586a3d2630de0dc",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/spotify-wrapped-gimmicks-audio-twins/",
+  "title": "Spotify Wrapped Year-End Blitz Ramps Up with ‘Audio Twins’ and ‘Listening Age’ Gimmicks",
+  "summary": "Spotify Wrapped ramps up its highly anticipated yearly recap with some fun gimmicks, including the viral Audio Twin and the return of discovering your Listening Age. Spotify unveiled its annual Wrapped recap on Wednesday, the highly anticipated annual snapshot of its users’ list…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T22:29:24.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 22,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "96fecf7f9676106c",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/amuse-distribution-partner-api-chaos/",
+  "title": "Amuse Debuts Distribution Partner API with CHAOS, London-Based Music Collaboration App",
+  "summary": "Amuse announces its distribution partner API solution, debuting with the launch of music collaboration platform CHAOS, which launches today with a waitlist of over 15,000 artists and producers. CHAOS, the music creation and collaboration platform founded by 19-year-old producer…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T22:22:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "ccac7b4830fc4bf9",
+  "url": "https://www.billboard.com/pro/rap-trial-court-upholds-murder-conviction-rap-music-video/",
+  "title": "Court Says Rap Video Should Have Been Banned From Murder Trial — But Upholds Guilty Verdict Anyway",
+  "summary": "The ruling, the latest on the controversial subject, overruled objections that prosecutors had invoked a \"malignant racial stereotype\" to win a conviction.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T22:21:53.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "9f0d1f7c4fed8dbf",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/drake-fortnite-concert-viewership-2026/",
+  "title": "More Than 19 Million Players Experienced Drake’s One-Time-Only Performance in Fortnite’s Live Event, the Largest in Fortnite History",
+  "summary": "Epic Games reveals that over 19 million players joined Fortnite’s Out of Time event for a one-time-only concert by Drake, the largest live event in the game’s history. Over 19 million concurrent players jumped into Fortnite’s “Out of Time” event for an exclusive concert by Drake…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T22:00:10.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "903639e900c8ff01",
+  "url": "https://www.billboard.com/pro/songwriters-streaming-earnings-on-the-line-phono-v-op-ed/",
+  "title": "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
+  "summary": "The CRB’s Phonorecords V proceeding isn’t just another rate negotiation — it’s a fight over the value of songwriting.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T21:40:25.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "pro-reform"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "fa77715a8f6f61de",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3h5dnZ6SXBDb2RzNDc0VTdEV3NUdTc4WlpxRXY5ZlRIbi1xOHVXTHFVejI3aUowYXpSUXRIdjB5UVFwc1dCSE16VXVQYWl6YjlERVBLUThYeDFnUW1Td1VLenRnaTZ2Nm9aUFpwTUN5WDRBR0dDMnBfZTJCc2RJTmlCRHJlMjA?oc=5",
+  "title": "Suno faces Oasis and Coldplay hits as PRS joins Danish lawsuit",
+  "summary": "Suno faces Oasis and Coldplay hits as PRS joins Danish lawsuit PPC Land",
+  "source": "PPC Land",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T21:35:18.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 34,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "44a928547f3d2eea",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/",
+  "title": "Mariah Carey Scores $600,000 in Legal Fees After Defeating ‘All I Want for Christmas Is You’ Copyright Infringement Lawsuit",
+  "summary": "Mariah Carey secures another big win in her “All I Want for Christmas Is You” legal battle, with a judge ordering the songwriters who sued her to pay her legal fees. Court documents reveal that a federal judge has ordered the songwriters who sued Mariah Carey over her holiday hi…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T21:06:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "18fe63ba0a161fe2",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/don-toliver-tiktok-live-experience/",
+  "title": "TikTok’s Album Release Parade Continues, This Time With Don Toliver’s ‘Nitrous’",
+  "summary": "Don Toliver and TikTok team up to celebrate the release of his new album, NITROUS, with an exclusive in-app fan experience, merch drop, and more. It’s another album release turned in-app fan experience for TikTok. This time, the platform has teamed up with Don Toliver to celebra…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T20:28:24.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 22,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "94f676a34a1a582c",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/",
+  "title": "Look Out, Suno: China Mobile’s Migu Music Officially Launches AI Music App MGC — Complete With Voice-Cloning Tools, ‘Watermark-Free Downloads,’ and More",
+  "summary": "China Mobile’s Migu Music has launched an AI music app called MGC Music, and unlike Suno, the newly minted platform offers “watermark-free downloads.” Migu Music (formerly China Mobile Wireless Music Base) officially debuted MGC at the 2026 China AI Conference in Chengdu over th…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T20:25:35.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "3a5c2f85d544409e",
+  "url": "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/",
+  "title": "Suno to add ‘Liner Notes’ and ‘Human-Authored’ badges in coming weeks",
+  "summary": "Suno says it's fully behind YouTube's move to demonetise fully AI-generated music. Related: it has some new features to announce. The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T20:00:00.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
+  "id": "b8af3b035a33385c",
+  "url": "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
+  "title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
+  "summary": "Suno, the AI music generator that’s rankled many recording artists, said in a blog post Monday that the company supports YouTube’s decision to demonetize fully AI-generated music and believes the music industry should prioritize a system that “centers human artistry” in the maki…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T20:00:00.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "6509face101ed00b",
   "url": "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/",
   "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Returns to Top of Singles Chart With 23rd Week at No. 1",
@@ -172,6 +1545,26 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "6ddfa755ce1fdb81",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbW8zM1ZTQlNrWkNiUW14amlxMXItWTVpNGJkd2otR1IyV3B6eG9EMXo3QXc5V0hVdkpNUHE5SkotTDFjUDk1TmtJSHFzN0ZXbDA2VDVreGQ0YWJ6TzJ2UUQxUW1FTHNfQnNaU0FMM0NmVjlzUnJlNUdEWmxCdWVOajgyT1ZlQkR1SWtyTkw1S3F4NW9XU284?oc=5",
+  "title": "Warner Music Group Corp. (WMG) Is Up 2.44% in One Week: What You Should Know",
+  "summary": "Warner Music Group Corp. (WMG) Is Up 2.44% in One Week: What You Should Know Yahoo Finance",
+  "source": "Yahoo Finance",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T16:00:13.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
   "id": "47e29c1c5fd967d6",
@@ -491,6 +1884,28 @@
   "firstSeen": "2026-12-07T19:08:30.309Z"
  },
  {
+  "id": "9cd12e2ea3822fb1",
+  "url": "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/",
+  "title": "Suno CEO Issues a Surprising Response to YouTube’s AI Demonetization",
+  "summary": "Suno’s CEO Mikey Shulman issues a statement in support of YouTube’s move to demonetize fully AI-generated songs from its subscription payouts. In a surprising move, Suno CEO Mikey Shulman has released a statement voicing the company’s support for YouTube’s recent move to demonet…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-07T13:06:50.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 21,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "2a040a722e565c17",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTN6TlV0YTNjNGJpeWk5bW16bnMwXzM3QmNyOUFTOHdpcTkwV0dNWFBtNzBiZDlhNVJNb0pGNms4dDM5dWlUaWthbUpfRlUwcndpaXNjeXhVZXdFSUt6b1c5ZFc5c0xNemVqbWpiY1lZVDktSmFoeEhNM1Q2cUh0Y01KWVNBaVZPR0FBVGhraVJOUHc?oc=5",
   "title": "What Every Music Company Made in Q2 2026 (Updating)",
@@ -707,6 +2122,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-07T19:08:30.309Z"
+ },
+ {
+  "id": "a6bacfce0978262a",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2lwRE1udFRodldNVnZVd2FGUUFZT1YwV19CSm4yV0tGbGZJODlOZWNqR1Rud3AwYnpLLVNUNGxmU1hNNTQ0TzVlczJiZkF3eHR2UEYxdjVSRjBGeVZGQjg1MG1NU0ZDYUV0Q1JYY0pwRXNpSEFQRV9JZ1FhUW5FVlBPNWFlTG02S3VaQzQ4SGdEekFWOHlZbENYcWFUUQ?oc=5",
+  "title": "Is TikTok losing its dominance over music discovery as views fall 48%?",
+  "summary": "Is TikTok losing its dominance over music discovery as views fall 48%? RouteNote",
+  "source": "RouteNote",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-06T20:09:01.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 17,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
   "id": "1e183a359b65b862",
@@ -1064,6 +2499,24 @@
   "firstSeen": "2026-12-05T15:32:40.219Z"
  },
  {
+  "id": "31a05c049107bddc",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjS3JCQk1WMjl0MWNaWmJkLTN4bUtkeVdXc2VJWWJFTlBpaTlISjRvTmxGVzN0c2hjQUJoVldVN3lDNERkSUtRTWNDWUVwVmVHS1p1ZnBLVHNPNXRpRVZ5VU42TnduTHVxNXZvOEtNVEtfemRk?oc=5",
+  "title": "What does Sony’s purchase of Shakira's music catalog imply?",
+  "summary": "What does Sony’s purchase of Shakira's music catalog imply? https://latination.com/",
+  "source": "https://latination.com/",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-05T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 14,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "67e2db71c814658f",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VSG5LVlk0LUhaa0tyQ3l5dzJxNWpLSTM4NXI2bU9ENDR2TjJVazNVa1hSRVV1b1ZkaEdWZ21vNFRrX21kQjBhbC1lTG81aUtucERPekZjREpLdlIzbjdWckxB?oc=5",
   "title": "McDowell-Williams Music Lawsuit 2026: Payouts & Deadlines",
@@ -1246,6 +2699,26 @@
   ],
   "score": 28,
   "firstSeen": "2026-12-05T15:32:40.219Z"
+ },
+ {
+  "id": "9fd6d90495737da8",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ3daVnZoMjNpLWdPYTNUcXBNOURUNk4zeUQ3QWRmTE9neG1KbDNpZXBPZW52RlZfeFBBVXNKNi14bmI4R2hpcHJuRkFpbEU3ZmNyTVFWMkFZcUFzV1Q5RHlUVkpUTTZvRkhxTFYyN2IwSGRzeVdPcXBUczJ2X2J4T19B?oc=5",
+  "title": "Latest Music Industry Hires: iHeartRadio, Sony Music Italy, Tixel...",
+  "summary": "Latest Music Industry Hires: iHeartRadio, Sony Music Italy, Tixel... Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-04T23:54:29.000Z",
+  "entities": [
+   "sony-music-entertainment"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
   "id": "dbe4be5100666b65",
@@ -2444,6 +3917,22 @@
   "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
+  "id": "7b97c5dc4c4f99db",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2drNW02dmtERXZGd3JLTFdjczJQTncxYWxnY2R3VHhSMV82MmNLalpWX29mNGxDLWdzS0hrdUxMMFZLLXVwaUtEYUNYYWVIOFFUSHhJMjNKeldjTHgzX2hlUFNVbE9mWlpoeG94NV8wSXpHeXZsVm96UFIyem1WSzVJWjVrZw?oc=5",
+  "title": "Changes to Youth Music's funding programmes in 2027",
+  "summary": "Changes to Youth Music's funding programmes in 2027 Youth Music",
+  "source": "Youth Music",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-04T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "e30decae9fabb1f7",
   "url": "https://www.digitalmusicnews.com/2026/12/03/best-music-promotion-services/",
   "title": "12 Music Promotion Services Worth Your Money (And What Each One Really Does)",
@@ -3325,6 +4814,22 @@
   "firstSeen": "2026-12-04T14:44:46.271Z"
  },
  {
+  "id": "3942fdd0773e4559",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSkZrVWpEaERtZFhOczkzVDNyRjFQOXlxWW90dzNUR3d4V0loVUFXc2xHRTZrNmtNVFZkUm1odGV3OW1qb3ljV19DcVpsTnM4MkRCSll4UDEtcU1UZXFXQ1FpS0lYZlhwbDhLUFczVERWRmp3ZGlDU3NIdGNYYkZhNkFmbG4wb0VVVEFwNDlVS3NUc1V6QWtER0NhRjV6VHhiSTZkMWlpdUxmZkVNOW9heGdmQXlHcFpLemd1Yi13LWV0emc?oc=5",
+  "title": "Former Def Jam CEO Tunji Balogun Joins Warner Records as President of Urban Music",
+  "summary": "Former Def Jam CEO Tunji Balogun Joins Warner Records as President of Urban Music The Hollywood Reporter",
+  "source": "The Hollywood Reporter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-03T15:52:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
+ },
+ {
   "id": "b55f28a2dbb6ee23",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVTQ0TzItTzNDLWdmZDU0cnBtbFBnQ3JUZWhmVGVzOXdhTkRwV0FyM3pwbWRoLUthbmx6X3BOeVZMTHFaTWVBOWt4SXpOOS1tRDlSVnRXQkxYRG0yQy12OGFkNlN1S2hmREJybWR0OGRHU1lzMUZSWkdnQjZpTnhHZjBPWUZFZ1ctQlRGdm9YZzhwVGhySlExWDFwRnpxbGF1dXpoU2Z6SENPNkZtUVpFbUtIWklyRy0tYi1IWjFqekl4cEZwZ3FfNkxJQzNsck9HbXpn?oc=5",
   "title": "AEG Presents Europe CEO Adam Wilkes: 'There's an artificial ceiling on where the industry can be'",
@@ -3823,6 +5328,24 @@
   "topics": [],
   "score": 38,
   "firstSeen": "2026-12-06T15:35:41.979Z"
+ },
+ {
+  "id": "19fc18391648f2a9",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPczlmNVBnaW4zRGxLZXFkMjVRVEtaUU80OWFUNXVfWjRUM0dxcXpWdHlXcHh4RE9GaUNvN0twQl9KeUFOUkVMdkRoR3E1a2x5bFk0MDMtZVlRN2VnaExZMURlcTV2bWNOSDl3bkltVktoeDFoNUhrRlVlb3RsTHpZaHQ3dFhqTnZadjFuQjZGSUhNM2dRa3c?oc=5",
+  "title": "Price the Rights a MENA Catalogue Deal Actually Transfers",
+  "summary": "Price the Rights a MENA Catalogue Deal Actually Transfers InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-03T07:07:34.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 14,
+  "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
   "id": "24ee8497b95ec1db",
