@@ -1,5 +1,110 @@
 [
  {
+  "id": "b08aefecf8bb08b3",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREZGWEJPMVFMdzRwU2FRV0V3MkpfNjNHNXA4Z2dhNXBWbWxvRHZKMjYtUVphZW9naFI2cHlVQzNaMWtoRW5FX042eENIVlhudFlvQWU4ZTQybnBrYXFFWnB4TlEzWjdIdnYydHR0STcyOEtqZ1ZibVFxOVpiYXA4cUxqdk5xZzdrdGVfWjhHNmphU25LTVF6alZKbk1SOVNUbmd0aGRRbw?oc=5",
+  "title": "Belgian artist sues American rapper over viral TikTok hit",
+  "summary": "Belgian artist sues American rapper over viral TikTok hit The Brussels Times",
+  "source": "The Brussels Times",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T19:06:16.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
+  "id": "c5f3a0aa53e19f46",
+  "url": "https://variety.com/2026/music/news/azealia-banks-concert-postponed-racist-comments-jack-liang-1236973136/",
+  "title": "Azealia Banks Concert ‘Postponed’ Following Outrage Over Racist Remarks About Murdered Chinese Chef Jack Liang",
+  "summary": "Azealia Banks’ Sony Hall concert has been “postponed,” according to the rapper, after she ignited outrage with a number of racist comments and social media posts about the recent murder of Chinese chef Jacky Liang. Banks’ concert was originally slated for Monday at the venue, bu…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-12T18:01:36.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
+  "id": "0b4629442951cba7",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCX0xTdVVPS1JLVm5yN2ZZNHNoa05MTndJcWc4eWtXaDZiTk9ZWmhBd0NpdnlmUHdpbVlWQUlQM2FvdzRQb2FvTnZsVHFnZw?oc=5",
+  "title": "Warner Chappell Music Signs Global Publishing Deal With Singer/Songwriter Dominic Fike",
+  "summary": "Warner Chappell Music Signs Global Publishing Deal With Singer/Songwriter Dominic Fike CelebrityAccess",
+  "source": "CelebrityAccess",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T17:46:48.000Z",
+  "entities": [
+   "warner-chappell"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
+  "id": "45c3cf47fa8fd54a",
+  "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/",
+  "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
+  "summary": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization. Gotye (real name Wouter De Backer) today submitted the clear-cut suit – in his own words, the action is “a…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-12T01:10:13.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 32,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
+  "id": "101bfba7f0cc2bdd",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON01kOGF5ZEZpcDd2MkFDVGR2RERXcW16WXpZallVcldpT0pKa2xSQ0hZWUdWLVNWM3RqNmtaUnFmcU5KWHpjOTE3T3BHOERsTDBZRG9XV25LLVZybXZ6NUM2TzBBcWcyZHdjZWFEMUFMWEtuLXllaVZMNy1FaUljY0k0cXhWQQ?oc=5",
+  "title": "AEG Explores $20 Billion IPO as Live Nation Faces Antitrust Pressure",
+  "summary": "AEG Explores $20 Billion IPO as Live Nation Faces Antitrust Pressure TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T01:08:55.000Z",
+  "entities": [
+   "aeg",
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 46,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
   "id": "2ca0f508380e8219",
   "url": "https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/",
   "title": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
@@ -639,6 +744,24 @@
   "topics": [],
   "score": 24,
   "firstSeen": "2026-12-11T23:21:37.314Z"
+ },
+ {
+  "id": "3782c095dfeae80d",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nR1FPT2NpYTl4UFFoLWZCMGVZZTJMRnpScGN4Z1YtXzNkV0NrNGVsMU54WjNSdmpyTWxZb21nNElCTnhYUFBMSGI3M3g3bDFQWU5MUHpaRnpRWmJ1WEE?oc=5",
+  "title": "Music Lawsuit Allen and Sons: 2026 Settlement Guide",
+  "summary": "Music Lawsuit Allen and Sons: 2026 Settlement Guide LawFold.com",
+  "source": "LawFold.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-11T14:36:18.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
  },
  {
   "id": "dca1a553efa65b70",
@@ -2102,6 +2225,29 @@
   "firstSeen": "2026-12-10T22:32:00.643Z"
  },
  {
+  "id": "1b205ad0231eb2ef",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3E3cW5KQklub1J3d3pHeExmWC01X3JqMmNtS2Q3MEw3NnJoZXhoT1RFUV8tbGlDeUxxYWp1S2VtSFJUalBCTnloNjlqNlVyMnNiZlNWdGpkNTcxUkdUNm1iZVN5eXd0MlczRjQ0Um5jNFREMmRHMU9ZRHlFNkpfV2FUVWRoVUUwZHZWWkVSNUtkN2dtTmtjRlRiZ2VaaEQ1WmFJ?oc=5",
+  "title": "Carl Craig joins class action lawsuit against AI software Suno",
+  "summary": "Carl Craig joins class action lawsuit against AI software Suno NME",
+  "source": "NME",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-10T10:08:22.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 29,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
   "id": "49bd2c33237b225a",
   "url": "https://www.digitalmusicnews.com/2026/12/10/music-festival-tycoon-2-roblox-jyt/",
   "title": "Music Festival Tycoon Returns to Roblox With a Sequel Featuring Wexler/Republic’s JYT",
@@ -3188,6 +3334,26 @@
   "firstSeen": "2026-12-09T20:47:37.452Z"
  },
  {
+  "id": "41160294df62773d",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3hFbWZGUUFQZDhpYWRzQmpGVzNvaS10X1ZvV0taTzFza0NNaFkyTUV3cFREd0NOc3RBdi1faWQxRFMyNlU5cVBzTGpWQ2xQYlczTzVOR2N1T0dVdS1IMWZXZGxIZWYzcFV5THc0OGoyYmI5c3Z5UGhNNjU5Q3g0aA?oc=5",
+  "title": "The Secret License Behind TikTok's American Facade",
+  "summary": "The Secret License Behind TikTok's American Facade LEVEL Man",
+  "source": "LEVEL Man",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-09T12:00:28.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
   "id": "ca75a901dbca880e",
   "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
   "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
@@ -3260,6 +3426,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-09T20:47:37.452Z"
+ },
+ {
+  "id": "ff472ea28ee5cd03",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbV9qcGkwdWNTcmpfRlpzelFFZzZKdzAwWTItY0JjaHRwWXZwQnNtUmYtcFFsWHhIWDFfZEF3S2pwU205Y2RVZGtaZEhzVm1QVWZ3ZGxqMDlKY1YtX3pOSUpkU2twOTIzVzd6TFQzZ1l6aUtDMEs1OW9VOEpmWUZSSHFkNEl5T25pOUQ0?oc=5",
+  "title": "The MLC Named to Inc.’s 2026 Best in Business List",
+  "summary": "The MLC Named to Inc.’s 2026 Best in Business List InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-09T08:00:00.000Z",
+  "entities": [
+   "the-mlc"
+  ],
+  "types": [
+   "pro"
+  ],
+  "topics": [],
+  "score": 18,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
  },
  {
   "id": "8330d6ac1e52e793",
@@ -4877,6 +5063,30 @@
   "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
+  "id": "bf717c65f17cdc88",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2lQaDNTdlA0T2FXaUs3Y3lMWlBpNTdTcGo3UXgwVlhBQzgxWnhCNGdrWTdURC0yNE5WOS1DZk9lSy0wM2lNbEdFNUxlYkhsRG4ybXBSdThpbzhVenFSR2FRSjNuczBWRHZpeFBvMmJIVDVRTm11bkh0RjI5T2NtNWxtNHZobGk0dkNYMEtyU1psSWJWNGVKMzk0Z2ptU2VBdnFVak1Gems?oc=5",
+  "title": "Suno wants a new AI music label as YouTube and Tidal stop paying for AI songs",
+  "summary": "Suno wants a new AI music label as YouTube and Tidal stop paying for AI songs Startup Fortune",
+  "source": "Startup Fortune",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-07T23:13:40.000Z",
+  "entities": [
+   "suno",
+   "tidal"
+  ],
+  "types": [
+   "dsp",
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 38,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
   "id": "eab9e1b07011fe52",
   "url": "https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150/",
   "title": "EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’",
@@ -6007,6 +6217,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-06T15:35:41.979Z"
+ },
+ {
+  "id": "2ad27d2906a3829c",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMlJHSHdwc1dUS2dLanNaLUplekFGTjhfaDAzTnFNUHl3MUtDUXRwR3J4bFUtRWtndkJQa09JRzljcktSRklMV1BOOUpwRDVFNEtHY0dYZFJ5MVlEUm9jb01rajNKY0g1REN5S1pzU2pCZjE5eWxPSGpHZUNBUm0tRkpTSDh5S09obDM1Z0RlcmswUXhJaGNIemlWVzlqQnk1Z2stYy10NlRSdmxqOTR2blp1c1NLWG5BNXRHdzlnYU1acEk?oc=5",
+  "title": "How Benjy Rostrum Sees Short-Form Video Licensing Changing the Way Labels Sign Artists",
+  "summary": "How Benjy Rostrum Sees Short-Form Video Licensing Changing the Way Labels Sign Artists BNO News",
+  "source": "BNO News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-06T02:20:47.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-12T22:01:43.398Z"
  },
  {
   "id": "9ad6e47bd3a1803f",
