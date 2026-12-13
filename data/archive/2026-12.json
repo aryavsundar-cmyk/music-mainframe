@@ -1,5 +1,69 @@
 [
  {
+  "id": "6b7436fab91c466a",
+  "url": "https://variety.com/2026/music/news/new-holiday-singles-christmas-album-olivia-rodrigo-ejae-1236973554/",
+  "title": "A-Caroling They Go: A Guide to 2026’s New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey",
+  "summary": "Pop stars and other musicians crafting new holiday music are often doing so in dedication to a higher power — whether that’s the Lord or the power of the almighty dollar, given where creating a new Christmas tune may sit in the Venn diagram of relative ease and profit. The capac…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-13T20:59:05.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
+  "id": "ef00eafa84ac6170",
+  "url": "https://news.pollstar.com/2026/12/13/api-test-article/",
+  "title": "API Test Article",
+  "summary": "This is a test article in the API category. It should not appear in the home page news grid.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-13T18:25:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
+  "id": "b584c6f13568a24e",
+  "url": "https://variety.com/2026/music/news/deen-castronovo-dead-journey-drummer-1236973416/",
+  "title": "Journey Drummer Deen Castronovo Dies at 62",
+  "summary": "Deen Castronovo, who had been the drummer for Journey off and on since 1998 before his retirement was announced in November, died Saturday at age 62. News reports out of Scottsdale, Arizona were confirmed by case records in Maricopa County, before the family issued a statement S…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-13T17:15:29.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
+  "id": "362378fc0689873d",
+  "url": "https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/",
+  "title": "Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith & Watt’s Star-Studded New York Show: Concert Review",
+  "summary": "On Saturday night, Mick Jagger, Bruce Springsteen, Patti Smith, R.E.M. singer Michael Stipe, Phish’s Trey Anastasio and other luminaries stunned a star-studded audience at New York’s 1,200-capacity Irving Plaza with a classic-rock-heaven concert worthy of a Rock and Roll Hall of…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-13T16:28:36.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
   "id": "b08aefecf8bb08b3",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREZGWEJPMVFMdzRwU2FRV0V3MkpfNjNHNXA4Z2dhNXBWbWxvRHZKMjYtUVphZW9naFI2cHlVQzNaMWtoRW5FX042eENIVlhudFlvQWU4ZTQybnBrYXFFWnB4TlEzWjdIdnYydHR0STcyOEtqZ1ZibVFxOVpiYXA4cUxqdk5xZzdrdGVfWjhHNmphU25LTVF6alZKbk1SOVNUbmd0aGRRbw?oc=5",
   "title": "Belgian artist sues American rapper over viral TikTok hit",
@@ -58,6 +122,44 @@
   "topics": [],
   "score": 29,
   "firstSeen": "2026-12-12T22:01:43.398Z"
+ },
+ {
+  "id": "fc410e1a12b4513d",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vd0I5cnFEbFFXak5rSUE0OExaNzRPeWpKWGlnU0xUOG1aWDhwLU5UaU1zTGZ5WXZQR2hzRmI5aEFuZF9IWERBM2ljV20wMHhEOWhHS0VXSjJTdw?oc=5",
+  "title": "Warner Chappell Music Signs Ant Wan To Publishing Deal",
+  "summary": "Warner Chappell Music Signs Ant Wan To Publishing Deal CelebrityAccess",
+  "source": "CelebrityAccess",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T16:49:22.000Z",
+  "entities": [
+   "warner-chappell"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
+  "id": "d7730861432a5cd6",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWx6ZXNnS0NPZXEtVUkxdFNOcWJjZ1J0d0YwSHE0UmZWMWhjTS1uLS1wRktKaGVnWF9aeUxEMlFGQXR0anQzcEk5NFVYMmVRSGRfY1p0Nk1nc3dNbUpiQmh2NHc3WkVUbGpUWHZwbEZzbFpJd1dCazRHRDdlWFlVVFE2c0N1NndpTFlXalhTVXg4c3hpamRaWWh0RkhTUmZpQVHSAacBQVVfeXFMTXZhNDkzaUtjQXAwVDUyNFJid0dzSmkwUXJjSzhvNnBoSUJpcHFmMGhleFdPMkVVaUJqNEhCNzh0aEwxOGlhcWpGVmEyOGlUWHFFM2tuWjRnYkpXdHJnYW9iUnRidGJxZGVQQ3hkR1EtbDFDYlFBZmFSVnc4SXFKTzZSSS16ZWdBYzVob21RRWFqRkNtTWhaLUMxd0pFYWlOSUdTNlduZ2s?oc=5",
+  "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety' - ABC News",
+  "summary": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety' ABC News - Breaking News, Latest News and Videos",
+  "source": "Breaking News, Latest News and Videos",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T02:59:33.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
  },
  {
   "id": "45c3cf47fa8fd54a",
@@ -1068,6 +1170,22 @@
   "firstSeen": "2026-12-11T23:21:37.314Z"
  },
  {
+  "id": "f5e99b3ecbb8ce84",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWZfNE4tdXFBbUFWY2VVQXVmaF85d1FZdXhVRThNamRZdjdlTUk2OWRRVzFON1p5RUZndUU0OERtNHRTQmVNTWlrMlNuREs2MlNGZkR3c1R5N0hRQ0N1azQ4d25qZlZBZE50X2RLNnJhdmZqQjMwX2N5enYxUHNDbWJQc3VHQ2JwVnJlM2FiUGdUSWhkUEV3M3NR?oc=5",
+  "title": "Proposed Strait Music to Invest US$800 Million Equity in Catalogues",
+  "summary": "Proposed Strait Music to Invest US$800 Million Equity in Catalogues Securities.io",
+  "source": "Securities.io",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-11T06:27:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
   "id": "f5ce5e07b1c47399",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWVMWXdwQWpYOW04ZzdlbXR2dHFMZTB5Z3hYTE5GX3RtczhJTDBxX1g3QXZMZGlGRmZmWjVBRTdpUXJWNzJBZ0xtM3luUXAzWU9leEMxVGQ3OXNlVmhjaDd6UElfbUhQZUpWNktueU42UXlydWRNN0hTMFRrQVAyOXRRa2RrZ3pJRDZ2aEMyNjE1Nlh3SGRfcFZaWFhIZ0tJdkNpdDVHZ2ctRUd5RDMzQzZuMFdveHU2VmE2bWpNNnU5TU9hd3d3?oc=5",
   "title": "Avex Hits a Post-Pandemic Revenue High as Brandon Silverstein Expands Its Global Music Business",
@@ -1098,6 +1216,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-11T23:21:37.314Z"
+ },
+ {
+  "id": "c0fd33c95b964bb0",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTFzMld2U0lmaU42eFdJS084UkZabzRrMjZ0djdGNko5QnVaeEtyNVRvdFc0UW04TjZ0Mi1NM0N6eENBODVIem1ZSUY2aExjZlJfSEpQLUsxQTllbU85UGZsMllQNkY3bjRPTU5yM0dBa0UteXpVeVYwcGgyTVRCalJoNk1MblVwLU1nWk5qVi00VjEzZGZoUkJHc1hZcEhhelA2elZ3YklPVEU?oc=5",
+  "title": "UNIVERSAL MUSIC GROUP AND TEMASEK TO ESTABLISH JOINT VENTURE",
+  "summary": "UNIVERSAL MUSIC GROUP AND TEMASEK TO ESTABLISH JOINT VENTURE Yahoo Finance",
+  "source": "Yahoo Finance",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-11T06:00:00.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
  },
  {
   "id": "c043e97e1e835077",
@@ -4832,6 +4970,22 @@
   "firstSeen": "2026-12-08T18:13:54.697Z"
  },
  {
+  "id": "e4fd58b7ce624028",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUJ4cURTOXJwUmdrWjE5cUpLU3JXajUzYlN6dUhhOTJVZG5wbHZVak9aWGQ1N1p6R0FOZTFLZXVQTkVhNTRfX2RhYTFOUnBGMG9fZEZRX3Y1SDhvUjhNNFU4bk9zRHVWcHYzQXNWVE9LOTlLRTdYaUNJZlNrRHN2cUh4eVpwZkNhNzVKUDR4VVdGdw?oc=5",
+  "title": "Fan-Commerce Platform Fave Adds Licensing Tools for Fan-Created Merch",
+  "summary": "Fan-Commerce Platform Fave Adds Licensing Tools for Fan-Created Merch InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-08T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
+ },
+ {
   "id": "af9e273401945ced",
   "url": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/",
   "title": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
@@ -7543,6 +7697,22 @@
   "topics": [],
   "score": 27,
   "firstSeen": "2026-12-04T14:44:46.271Z"
+ },
+ {
+  "id": "d944a2513d71a9be",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFlDNkx2U0ozRVYycEJCQVU4OHhqNW5PTS12ZWY3cGgzdjZMTTFTbVBaV1dXRUxVeWpCN1RWMHZvVkczWWtWemZ4ZkFPWDlPYTE0cDd0dVNwMVdoTFVMRDRZQXZ2VFFOenZCRU1KNjVjZmlYdUlPUXZXRUdha1dSQmhPWGk0YUZEek8yZlJ4NjVPM0RTVFlQMXJDWTNCSWw3aXZwVHJZRG1nbkVaekRz?oc=5",
+  "title": "Primordial raises seed round from Cyanhill Capital for music royalty finance",
+  "summary": "Primordial raises seed round from Cyanhill Capital for music royalty finance Dealroom",
+  "source": "Dealroom",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-04T14:35:29.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-13T21:25:12.613Z"
  },
  {
   "id": "95360c55f3d6ed74",
