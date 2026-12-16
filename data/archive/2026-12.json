@@ -1,5 +1,956 @@
 [
  {
+  "id": "2e00ece55e1d6c1b",
+  "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/",
+  "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
+  "summary": "Universal Music Group‘s Capitol Records says it is “committed to achieving an amicable resolution” to Gotye‘s copyright lawsuit over the sample in Doechii‘s Anxiety. Doechii’s label, Top Dawg Entertainment (TDE), also issued a statement on Wednesday (December 16), claiming that…",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:05:19.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 37,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "bbdc3b4940051f0a",
+  "url": "https://variety.com/2026/artisans/news/society-of-composers-lyricists-awards-nominations-2027-1236976555/",
+  "title": "Taylor Swift, Guitarricadelafuente and Ludwig Göransson Lead Society of Composers & Lyricists Awards Nominations",
+  "summary": "Taylor Swift, Guitarricadelafuente and Ludwig Göransson SCL Awards nominations. Swift was nominated in the outstanding original song for a comedy or musical category for “I Knew It, I Knew You” from “Toy Story 5.” Guitarricadelafuente was nominated alongside Raul Refree for “La…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:00:00.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 33,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "00c6816298d4a9f1",
+  "url": "https://www.billboard.com/pro/reservoir-investors-to-take-indie-publisher-private/",
+  "title": "Reservoir Investors Wesbild, Richmond Hill to Take Indie Publisher Private",
+  "summary": "The take-over offer would see the companies buying Reservoir's outstanding shares for $11.75 a piece, giving the company a $1.2 billion enterprise value.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T16:54:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "443fbdad9b7d5f71",
+  "url": "https://news.pollstar.com/2026/12/16/sphere-planned-for-universal-orlando-resort/",
+  "title": "Sphere Planned For Universal Orlando Resort",
+  "summary": "Sphere Entertainment and Universal Destinations & Experiences announced plans for a new Sphere at Universal Orlando Resort. The venue, which will be the same size as the original in Las Vegas, will be located at the resort’s newest theme park, Universal Epic Universe. “Our visio…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T16:39:20.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "7c5f57382675dd9e",
+  "url": "https://variety.com/2026/music/news/tinashe-breakthrough-year-popstar-first-grammy-nominations-1236975377/",
+  "title": "Tinashe Looks Back on Her Breakthrough Year, From ‘Popstar’ to Her First Grammy Nominations: ‘It Felt Like an It-Was-Written Thing’",
+  "summary": "Tinashe has a lot to celebrate just days after receiving her first-ever Grammy nominations, yet she can’t miss out on the biggest monocultural moment of the year. While chatting with Variety over Zoom, the singer turns around her camera phone to show that she brought her PlaySta…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T16:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "f7c348985fbfa613",
+  "url": "https://variety.com/2026/music/news/sex-pistols-cancel-concerts-steve-jones-rushed-to-hospital-1236976593/",
+  "title": "Sex Pistols Cancel Concerts After Guitarist Steve Jones Is Rushed to Hospital",
+  "summary": "The Sex Pistols suddenly cancelled a concert in Portsmouth, U.K. Tuesday after founding guitarist Steve Jones was rushed to the hospital. Jones, 71, was taken to a local hospital with heart trouble, according to the Portsmouth News. About 45 minutes after the show was scheduled…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:46:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "094e0d5130de5f34",
+  "url": "https://www.billboard.com/pro/doechii-managers-respond-gotye-anxiety-sample-lawsuit/",
+  "title": "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
+  "summary": "The star's reps say she believed the sample was fully cleared and that she is now \"urging all parties to resolve the matter promptly.\"",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:28:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "56ef8def6b877827",
+  "url": "https://www.billboard.com/pro/brian-penix-antelope-management/",
+  "title": "Industry Exec Brian Penix Opens Antelope Management With Clients Including AJ Lee & Blue Summit, Jerry Douglas",
+  "summary": "Brian Penix previously worked at Vector Management.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:22:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "e383f0923c2d3a77",
+  "url": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
+  "title": "Doechii and TDE Respond to Gotye’s $10 Million Lawsuit Over ‘Somebody That I Used to Know’ Sample Used in ‘Anxiety’",
+  "summary": "Doechii and her label, Top Dawg Entertainment, have responded to singer-songwriter Gotye’s $10 million copyright lawsuit filed last week in which he claims he hasn’t received a “single dollar” for the rapper sampling his 2011 hit “Somebody That I Used to Know” in her smash “Anxi…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:14:11.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "acddf831ff24e9d3",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmQtclp6blJCMW1EZmxtUzBLRzZkemxyM3paX0FzbF9TSExvdGEzVDVISHNMRFBoOWRlTk1aYVAtVThNV25uOGl0b1ZjQlE3ajQzLVNXSWtPVThkRE5kQUJORkZSRGN2UE1uVHlYRFJDLWZHTnVQNnRiRE5TZTA2NVNn?oc=5",
+  "title": "7 Live Music Business Stories That Will Define 2027",
+  "summary": "7 Live Music Business Stories That Will Define 2027 Hypebot",
+  "source": "Hypebot",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:10:25.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "9a55e7b69c406d15",
+  "url": "https://www.billboard.com/pro/music-industry-ai-asking-right-questions/",
+  "title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
+  "summary": "Recent moves by YouTube, TIDAL, Spotify and, yes, Suno suggest the industry is making a meaningful distinction between AI-assisted and AI-generated music.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T15:00:00.000Z",
+  "entities": [
+   "spotify",
+   "suno",
+   "tidal"
+  ],
+  "types": [
+   "dsp",
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 63,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "eea98265caf9fa3b",
+  "url": "https://news.pollstar.com/2026/12/16/2026-year-end-clubs-remain-most-popular-among-live-entertainment-venues/",
+  "title": "2026 Year End: Clubs Remain Most Popular Among Live Entertainment Venues",
+  "summary": "They may yield lower grosses and ticket sales, but clubs can and do punch way above their weight in terms of both fan experience and their importance to the live ecosystem. Based on events reported to Pollstar in the past year, clubs account for almost 40% of all shows, continui…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:56:39.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "336af88cae882a8a",
+  "url": "https://news.pollstar.com/2026/12/16/the-sweet-spot-mid-sized-indoor-venues-proliferate-across-u-s/",
+  "title": "THE SWEET SPOT: Mid-Sized Indoor Venues Proliferate Across U.S.",
+  "summary": "While arena tours and major amphitheater productions tend to dominate the headlines, some of the industry’s most meaningful development is happening much farther down the capacity ladder. Purpose-built venues accommodating 2,000 to 4,500 fans occupy an important middle ground be…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:55:40.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "ec81cb97b3967a1d",
+  "url": "https://news.pollstar.com/2026/12/16/soulection-rings-in-new-year-with-apple-music-livestream-12-dj-set/",
+  "title": "Soulection Rings In New Year With Apple Music Livestream, 12 DJ Set",
+  "summary": "Soulection and Apple Music are dancing into 2027 with a livestream special and the return of its annual New Year’s Eve DJ mix series. The 2026 iteration, dubbed “New Year’s Eve 2027: Soulection,” features 12 exclusive mixes, now available on Apple Music, and marks the collective…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:23:04.000Z",
+  "entities": [
+   "apple-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "47b3a87219cf0bb9",
+  "url": "https://www.musicbusinessworldwide.com/reservoir-to-be-taken-private-by-wesbild-and-richmond-hill-in-1-2b-deal/",
+  "title": "Reservoir to be taken private by Wesbild and Richmond Hill in $1.2B deal",
+  "summary": "Once the deal closes, Reservoir's shares will stop trading on the Nasdaq Global Market, and the company will become privately held. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:15:05.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "3ada9a6deb8b0440",
+  "url": "https://news.pollstar.com/2026/12/16/everton-partners-with-live-nation-to-bring-concerts-to-hill-dickinson-stadium/",
+  "title": "Everton Football Club Partners With Live Nation To Bring Concerts To Hill Dickinson Stadium In The UK",
+  "summary": "Everton Football Club has announced a multi-year partnership with Live Nation “to bring some of the biggest names in music to Hill Dickinson Stadium from 2027,” according to today’s press announcement. The exclusive agreement pairs Live Nation’s global reach, promoters, and arti…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:09:25.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 25,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "0cec2aea10e6a6f8",
+  "url": "https://news.pollstar.com/2026/12/16/a-global-venue-boom-stadiums-and-arenas-on-the-rise-abroad/",
+  "title": "A Global Venue Boom: Stadiums And Arenas On the Rise Abroad",
+  "summary": "Rampant venue development isn’t limited to the U.S. A surge in international stadium and arena construction and renovation reflects a shift in how countries and developers view sports and entertainment facilities abroad. Growth is being driven by demand for live experiences, the…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "20951cd4d0ce98c5",
+  "url": "https://variety.com/2026/music/news/celine-dion-documentary-prime-video-1236976346/",
+  "title": "Celine Dion Follow-Up Documentary to Premiere on Prime Video",
+  "summary": "Prime Video has set a second documentary centered on Celine Dion, titled “Celine Dion: I Will Go On,” following the successful release of “I Am: Celine Dion” in 2024. The new documentary will pick up where the first left off and follow Dion’s journey to her triumphant Paris retu…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "2f11d2d463fe1c71",
+  "url": "https://news.pollstar.com/2026/12/16/theatrical-events-are-top-draws-at-atlanta-and-las-vegas-venues/",
+  "title": "Theatrical Events Are Top Draws At Atlanta And Las Vegas Venues",
+  "summary": "Atlanta’s Fox Theatre and the Smith Center’s Reynolds Hall in Las Vegas both score top rankings on the Venue Pulse chart in their respective venue categories based largely on recent theatrical engagements. The Fox ranks highest among venues in the 2,501-5,000-capacity category b…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "51ec7b988f06cede",
+  "url": "https://news.pollstar.com/2026/12/16/karol-g-tour-earns-costa-rica-stadium-top-ranking/",
+  "title": "Karol G Tour Earns Costa Rica Stadium Top Ranking",
+  "summary": "Ticket sales on Karol G’s “Viajando Por El Mundo Tropitour” earns the No. 1 ranking on the Venue Pulse charts for Estadio Nacional in San José, Costa Rica, the best-attended stadium in the category for venues with capacities topping 30,000. The Colombian artist performed there o…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "a8d13b0a1b15e657",
+  "url": "https://news.pollstar.com/2026/12/16/built-to-last-pro-and-college-venues-go-big-on-renovations-in-2026/",
+  "title": "Built To Last: Pro And College Venues Go Big On Renovations In 2026",
+  "summary": "Renovation – not just new construction – has become one of the sports and live entertainment industry’s most important ways of extending the life of a venue and keeping it competitive. In 2026, projects ranged from wholesale fan-experience makeovers to premium-seat expansions, t…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "e5d8fb9ee8867607",
+  "url": "https://news.pollstar.com/2026/12/16/2026-new-venue-openings-less-stadium-boom-more-outdoor-stages/",
+  "title": "2026 New Venue Openings: Less Stadium Boom More Outdoor Stages",
+  "summary": "For new venue construction, 2026 was less a year of mass openings than a jumping-off point for future development.Stadium construction entered an expensive new cycle, while amphitheater development enjoyed a full-fledged boom. The industry has clearly decided that communities ne…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T14:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "adbf6df9737bc8e0",
+  "url": "https://musically.com/2026/12/16/ai-agents-now-substantially-outnumber-human-staff-at-anthropic/",
+  "title": "AI Agents now ‘substantially outnumber’ human staff at Anthropic",
+  "summary": "Wondering how AI agents might be playing their part in music-industry companies in the years to come? Anthropic has published a detailed look at how it’s using agents, although given the source, this is clearly a hyper-early-adopting case.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:42:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "945b824ec3faef43",
+  "url": "https://musically.com/2026/12/16/reports-explore-2026s-big-trends-with-roblox-and-ugc-gaming/",
+  "title": "Reports explore 2026’s big trends with Roblox and UGC gaming",
+  "summary": "Two new reports have dug into the key trends this year on Roblox, as well as ‘UGC’ gaming on other platforms like Fortnite. The studies come from Roblox itself and creative studio Gamefam.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:40:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "79e7d801b8296cb0",
+  "url": "https://musically.com/2026/12/16/youtube-says-2bn-hours-of-shorts-are-watched-on-tvs-every-month/",
+  "title": "YouTube says 2bn hours of Shorts are watched on TVs every month",
+  "summary": "YouTube Shorts are a format precision-engineered for mobile viewing – yet they are also finding a growing audience on bigger screens. More than 2bn hours of Shorts are now watched on TVs every month according to YouTube.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:33:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "131c98eec7770653",
+  "url": "https://musically.com/2026/12/16/universal-music-japan-and-joe-hisaishi-team-up-for-new-label/",
+  "title": "Universal Music Japan and Joe Hisaishi team up for new label",
+  "summary": "Universal Music Japan has launched a new label with Joe Hisaishi, the composer known in part for his Studio Ghibli soundtracks. The label is called Music Future, and was unveiled in Tokyo this week according to Otomo.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "4ed7b0875d567fca",
+  "url": "https://musically.com/2026/12/16/country-profile-france-2026/",
+  "title": "Country Profile – France 2026",
+  "summary": "France’s recorded music market continues to grow, with local artists dominating the charts. But how much room is there for further growth in streaming?",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "61704e9a70554eae",
+  "url": "https://musically.com/2026/12/16/fl-studio-maps-its-community-with-artist-directory-and-studio-globe/",
+  "title": "FL Studio maps its community with Artist Directory and ‘Studio Globe’",
+  "summary": "Popular DAW FL Studio now has two new ways for its users to find and connect with each other: an Artist Directory and an interactive map called the FL Studio Globe.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "b048ae7855d55f84",
+  "url": "https://musically.com/2026/12/16/trolley-study-examines-how-artists-and-creators-want-to-get-paid/",
+  "title": "Trolley study examines how artists and creators want to get paid",
+  "summary": "Payments firm Trolley has been surveying 450 artists, creators and freelancers about how they get paid, and how they’d like to get paid. No surprises for guessing those answers don’t match.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "dbf5f1475c59fadb",
+  "url": "https://musically.com/2026/12/16/absolute-opens-up-anthology-core-as-a-standalone-product/",
+  "title": "Absolute opens up Anthology Core as a standalone product",
+  "summary": "Absolute Label Services has launched Anthology Core, a standalone version of the catalogue and rights management tech at the heart of its Anthology 'music operating system'.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 27,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "fbd17cde3dcb5b10",
+  "url": "https://musically.com/2026/12/16/apple-music-rolls-out-selfie-sing-feature-and-tests-ai-search/",
+  "title": "Apple Music rolls out ‘Selfie Sing’ feature and tests AI search",
+  "summary": "Apple has added a new feature to Apple Music Sing, the karaoke mode it launched in December 2022. 'Selfie Sing' enables people to film themselves singing along to a song, and is now available to users.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "entities": [
+   "apple-music",
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund",
+   "dsp"
+  ],
+  "topics": [],
+  "score": 53,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "20119f6b30c33ab6",
+  "url": "https://www.musicbusinessworldwide.com/oak-view-group-promotes-stephen-collins-to-chief-development-officer-amid-global-expansion/",
+  "title": "Oak View Group promotes Stephen Collins to Chief Development Officer amid global expansion",
+  "summary": "Collins will be responsible for OVG's global venue development strategy Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:27:11.000Z",
+  "entities": [
+   "oak-view-group"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "1ce227d27d49b572",
+  "url": "https://www.billboard.com/lists/2026-10-biggest-uk-music-stories/",
+  "title": "The 10 Biggest U.K. Music Stories in 2026",
+  "summary": "2026 featured a record-breaking chart run, awards glory, and game-changing political decisions set to alter the U.K.’s music scene.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:15:44.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "7408da603c2f2027",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DUFRpUnRxcmZyVndsZm8zNHdnTzlSX2FGSHprd096aWpESENWakh3U3pTRm1ZZE5JS2Nfa2pUaktuQlNpWkNfQzRuMFZUQQ?oc=5",
+  "title": "Killian + Company Announces Launch Of Music Licensing Practice",
+  "summary": "Killian + Company Announces Launch Of Music Licensing Practice CelebrityAccess",
+  "source": "CelebrityAccess",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:03:54.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "178f944d98f24475",
+  "url": "https://www.billboard.com/pro/sphere-concert-venue-coming-orlando-florida/",
+  "title": "A New Sphere May Be Coming to Orlando",
+  "summary": "The proposed venue would be located at Universal Orlando Resort.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "c7b2390001a1b9cd",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaENxSFJoUWozZi1fcDk0cEYxekJMU3NNQ1ZWYndaMzV6enNNbURvYkNkTUo4TUdxbGpIbzJYenY2TkN4SnpWVzluZGljZk5URnQ0cG1Md1FxVUZndFRGQVpVMFprTVdtd2llSkdlNTlpNzdzV3hfX0YwaXcyNGY2blcwc25BVzJvRjktWU1wTEI3V0x6OFFiM29BZjBEWlRSdU9uN2xjNA?oc=5",
+  "title": "Chevy Nicolas of Regent Tax Advisors Shares Her 2027 Music Industry Predictions",
+  "summary": "Chevy Nicolas of Regent Tax Advisors Shares Her 2027 Music Industry Predictions Hypebot",
+  "source": "Hypebot",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T12:40:25.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "487c32f876a5dd65",
+  "url": "https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/",
+  "title": "Google’s Lyria 4 is pitched as a studio partner for musicians",
+  "summary": "Google has launched Lyria 4, the latest version of its AI music model, pitching it firmly as “a collaborator in the studio” for human musicians and producers.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T12:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "ada6943f397954b3",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1d1bFREWWdoSDRDS3ZMc0U2QjA3N1VtWGVob1ZzdHlnM0ZJSWwtTUJZeWJxdTVQNjhuSEN5YWs1UWFvRnl4TnVVX2JKbzl4RzNqZGNYZFBlMkpKR1MyOXVCM21NS1NkQVoxQnVYSmdnRnJNaDBxT3pYUFlsOGFmNUozWHRoU2M5Y1E?oc=5",
+  "title": "Raskin Introduces Antitrust Reform Bill Citing Live Nation-Trump Settlement Controversy",
+  "summary": "Raskin Introduces Antitrust Reform Bill Citing Live Nation-Trump Settlement Controversy TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T12:22:27.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation",
+   "policy"
+  ],
+  "score": 39,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "8704a95d5398a425",
+  "url": "https://www.musicbusinessworldwide.com/taylor-swift-sued-for-second-time-as-las-vegas-performer-in-showgirl-trademark-fight-asks-court-to-rule-her-tiktok-and-instagram-posts-using-swifts-songs-dont-infringe-copyright/",
+  "title": "Performer suing Taylor Swift over ‘Showgirl’ trademark files second lawsuit, claiming copyright threat against her is about ‘litigation leverage’",
+  "summary": "Maren Flagg says one of the posts Swift's side has called infringement was made with a TikTok effect released by Taylor Nation, Swift's own social team. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T12:15:48.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "6fdcf7d6ee133667",
+  "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
+  "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
+  "summary": "Suno says v6.1 keeps quality steadier through longer songs and follows prompts more closely, at no extra cost to subscribers. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:43:08.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "dsp-economics"
+  ],
+  "score": 39,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "026d1000e0abeb05",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjczbUJZbUp4cmhha3pzTkQwUnN5UG96eDV1SkRva2ZfaEs0R3ZmNVdmamo0UGhZQ2tYX3Z6STNDOGRKWTJPQ2dxVGQxLW1vTDUxVkVDVzNBaDZ0NzVCLU5SR1BZRWtVTVdobXZVdWljeDlFcG1DMmE0TjBja3FVTUFCclhlQUVmVzVJcjREZThEQlNTczR6M050cmljeWxvVEVr?oc=5",
+  "title": "Warner Music Group: Turning AI From A Threat Into A Royalty (NASDAQ:WMG)",
+  "summary": "Warner Music Group: Turning AI From A Threat Into A Royalty (NASDAQ:WMG) Seeking Alpha",
+  "source": "Seeking Alpha",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:37:17.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "b08a35f4e44ca30c",
+  "url": "https://www.musicbusinessworldwide.com/live-nation-to-build-20000-capacity-arena-in-south-koreas-k-culture-valley-with-2032-opening-target/",
+  "title": "Live Nation to build 20,000-capacity arena in South Korea’s K-Culture Valley, with 2032 opening target",
+  "summary": "Live Nation is taking over the half-built arena that AEG and CJ LiveCity planned in 2019, and expects it to bring in more than 1.6 million visitors a year. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:32:51.000Z",
+  "entities": [
+   "aeg",
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 48,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "213165197bbd83eb",
+  "url": "https://www.musicbusinessworldwide.com/apple-music-launches-selfie-sing-letting-subscribers-record-and-share-karaoke-videos/",
+  "title": "Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos",
+  "summary": "The feature switches on the iPhone's front camera and displays the track's lyrics on screen. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:20:58.000Z",
+  "entities": [
+   "apple-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "dsp-economics"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "ae309bd03eb8d2cf",
+  "url": "https://www.musicbusinessworldwide.com/live-nations-mid-sized-venue-push-reaches-chile-with-4800-capacity-bci-music-hall/",
+  "title": "Live Nation’s mid-sized venue push reaches Chile with 4,800-capacity Bci Music Hall",
+  "summary": "Developed with DG Medios above Metro de Santiago's Ñuñoa station, the venue is expected to open in the second half of 2028. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:14:10.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "a1c89b43823e6e76",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUW05Vk5PSXFfYnRDSkJ1VFBvbEJudld6YVlXcmlfRmVLTzRjM3dKNEEyZFplaWNBM0E0WXJjRXJ2dFFKOWVKaWJROHVoQTF3ZXBlN0pZbkQteW82akdvaklrUjdKUEY2N2ZJLWQxWW9hZlQ5Zy12eXQ5WXdPSjhxUTNNZnBUcm0wTkQ1dVdCTDhib0FlRkJjMkJtV1AwVzVMZ2lJOV9GMDRXQlN3RlZFWGxETlQ5VWlx?oc=5",
+  "title": "Music Publishing Market to Reach USD 20.9B by 2036 at 5.4% CAGR | FMI Analysis",
+  "summary": "Music Publishing Market to Reach USD 20.9B by 2036 at 5.4% CAGR | FMI Analysis EIN News",
+  "source": "EIN News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T11:01:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "4aaa2b745507a899",
+  "url": "https://www.digitalmusicnews.com/2026/12/15/live-nation-bots-act-lawsuit-interlocutory-appeal/",
+  "title": "Live Nation and Ticketmaster Seek BOTS Act Lawsuit Interlocutory Appeal and Stay Following Dismissal Motion Setback",
+  "summary": "Back in September, a federal judge rejected Live Nation’s motion to dismiss the BOTS Act lawsuit filed against it by the FTC and seven states. Now, the Ticketmaster parent has formally moved to appeal the decision. Live Nation and Ticketmaster made their interlocutory appeal cer…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T06:09:40.000Z",
+  "entities": [
+   "live-nation",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation",
+   "policy"
+  ],
+  "score": 52,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "ddd92c91f21501a7",
+  "url": "https://www.digitalmusicnews.com/2026/12/15/musician-lawsuit-riaa-a2im-suno-youtube/",
+  "title": "Musicians Complain That AI-Assisted Tracks Are Getting Banned—Now One Musician is Suing the RIAA, A2IM, Suno, YouTube, and Other Industry Heavyweights",
+  "summary": "Songwriter Mark Grissom is suing major trade bodies like the RIAA, streaming giants, and Suno with allegations of a market-wide “exclusion scheme” and conspiracy to demonetize and ban AI-assisted music. He’s David picking up a rock to fight Goliath in this uphill battle. An Alab…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T05:43:12.000Z",
+  "entities": [
+   "riaa",
+   "suno"
+  ],
+  "types": [
+   "music-tech",
+   "trade"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 48,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "607891b75325227f",
+  "url": "https://www.digitalmusicnews.com/2026/12/15/taylor-swift-showgirl-lawsuit-part-two/",
+  "title": "Taylor Swift ‘Showgirl’ Showdown Continues Over Social Media Posts",
+  "summary": "A former Las Vegas showgirl expands her lawsuit against Taylor Swift, this time asserting that her social media posts don’t violate copyright law. The Las Vegas performer who made headlines over her IP battle with Taylor Swift is now expanding her complaint. On Tuesday, she aske…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T05:09:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "17fd3939a0e1cf1f",
+  "url": "https://www.digitalmusicnews.com/2026/12/15/zee-entertainment-controlling-stake-white-fox/",
+  "title": "India’s Zee Entertainment Acquires a Controlling Stake in White Fox for $2.3M",
+  "summary": "Zee Entertainment Enterprises will buy a 51% stake in event production company White Fox for $2.93 million, expanding its live entertainment reach. Zee Entertainment Enterprises (ZEE) has announced its intention to acquire a 51% stake in event production company White Fox for ₹2…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T05:02:54.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "m&a"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "fd08da35aa308aa6",
+  "url": "https://www.digitalmusicnews.com/2026/12/15/kerry-king-gta-vi-radio-station-comments/",
+  "title": "Slayer Co-Founder Reveals He Vetoed Bands He Didn’t Like On GTA VI Radio Station; Avenged Sevenfold Frontman Responds",
+  "summary": "Slayer’s Kerry King reveals that he vetoed bands he didn’t like from the radio station he co-hosts in Grand Theft Auto VI. Avenged Sevenfold’s M. Shadows responds. Rockstar Games’ Grand Theft Auto VI has a soundtrack full of licensed hits across numerous genres, and most of thes…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T04:59:32.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "21db54eaeb156099",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZQk1jVlRTQjdlRzBuYjJEZmlrUG1ZT09ZNXVOTXNzcVc3RzhLUHU5bndpQjdVSUpVMWNFQm1Dc2FhMEtuZE5ocDNiU3JJbklNR3RBNjRXbU5SZlZJbEtmNWktNlpsY1I4SUxBVWxZaHJtbFdQb3JJdA?oc=5",
+  "title": "How to Test a Catalogue Sale Against Future Income",
+  "summary": "How to Test a Catalogue Sale Against Future Income InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T04:42:31.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 22,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
   "id": "7dc8db59c05b00d6",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcHYxZjczcU9lYklxcDR3R2xtcTVBb3c0aVRGU3NYM0ZUd2tLMGtsanVWdjVINk5BZDZJNGZHNV9rSmhoQVE1OThyMGlFRzRxdm9rUjRfNDd4VHhNdGNkM3FQZUxGS0IxU0xMOF9GMUk2Y3Q5MHRjbXhqcXVzTmlXTlA5NDlRWjdDN29oZ25PWjNQc1pROGY5ak56OGdyRF9PN1NrZUl1NGp0NWhBZEtPOVhsMEZTVGFwZTRKcDVRNU5wYzRaVThnOWdR?oc=5",
   "title": "Brandon Silverstein’s Avex Music Group Enters an Increasingly Competitive Music Catalog Market",
@@ -405,6 +1356,24 @@
   "firstSeen": "2026-12-16T02:15:26.914Z"
  },
  {
+  "id": "61a84ae4ada88614",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1YdXJmQjJfSGR5Yzhab3VSTjJfZjlsb2V1ZGFxTjlsV3FFNkVnNnlxV2lMUWdGYmgxSTdhNjh4WEpQU0UyNVNVMEJrRzdwLWUxc2pVWC0tX0d4NFhSLUhQOVpyT3FEdFhMVms4OUp6TG1XSUc3S09JU21ZUXlDNzRGZGZFUXRKU1F3VFJkSFcybThOTzlyT0U5akV2b3ZxM3FQOWc0aTl2QVc5TmhfVzJB?oc=5",
+  "title": "Sound Royalties CEO Alex Heiche Predicts More Catalog Owners Will Hold in 2027",
+  "summary": "Sound Royalties CEO Alex Heiche Predicts More Catalog Owners Will Hold in 2027 InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-15T17:22:20.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 22,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
   "id": "afe84cdec4c7e4e7",
   "url": "https://www.digitalmusicnews.com/2026/12/15/spotify-stock-sales-execs-2026/",
   "title": "Despite Hundreds of Layoffs, Spotify Co-CEO Gustav Söderström Bags a Cool $10.3 Million Christmas Cashout While Other Top Execs Sell Millions In Company Stock",
@@ -489,6 +1458,31 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-16T02:15:26.914Z"
+ },
+ {
+  "id": "d645b40992dfed20",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR25tTEVJeVc2SWZkNEVIZ2tZazl5MUdhbksxUU5XU1RZcG1BdmgxR09GRXdlaHdvNkJ4cjVVSk45SWljWURzMmYxSzR3a1RCS21SUURjVE91aDh0RE1nTFZLTWI3N1Q2LXduUXlyVzRoY2p3bGpsTlBJU3prODR0R2ViZGtaeV9TNXhXMnVTN2RjYkQtUlY1V2pOM3VWRk1iOXhR?oc=5",
+  "title": "Sony Music Publishing Acquires Geto Gold Catalog of 1,500 Copyrights",
+  "summary": "Sony Music Publishing Acquires Geto Gold Catalog of 1,500 Copyrights InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-15T16:39:31.000Z",
+  "entities": [
+   "sony-music-entertainment",
+   "sony-music-publishing"
+  ],
+  "types": [
+   "label",
+   "publisher"
+  ],
+  "topics": [
+   "catalog-deal",
+   "m&a"
+  ],
+  "score": 61,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
  },
  {
   "id": "ec16d5a910fc5c31",
@@ -3042,6 +4036,29 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-11T23:21:37.314Z"
+ },
+ {
+  "id": "9aff7915d5f9219d",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rT3cxSFJ6and2T2VtZVZ4WE16ejNEa3lmcnlmRE5WTW5kTkFkWWg2ZGVPTVdPQXZvNjdkZVlMelc5UnVMR0o2emFTMU9pSHBhVXFxSGZaak9QeDJIbE5YR3BYSmVfMTViSERoOWxDVVgtaVd4YXNXM1NwZlNuSE0?oc=5",
+  "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+  "summary": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights MusicTech",
+  "source": "MusicTech",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-11T16:05:48.000Z",
+  "entities": [
+   "elevenlabs",
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 34,
+  "firstSeen": "2026-12-16T17:08:29.561Z"
  },
  {
   "id": "e3dcf53cb8f77389",
