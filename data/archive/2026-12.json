@@ -1,5 +1,808 @@
 [
  {
+  "id": "78693a243f623c34",
+  "url": "https://musically.com/2026/12/17/reservoir-media-to-be-taken-private-in-1-2bn-acquisition-deal/",
+  "title": "Reservoir Media to be taken private in $1.2bn acquisition deal",
+  "summary": "Reservoir Media’s time as a publicly-listed company is drawing to a close. The company has agreed to be taken private by two off its biggest shareholders, Wesbild and Richmond Hill, in a deal valuing it at $1.2bn including debt.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T12:30:00.000Z",
+  "entities": [
+   "reservoir"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [
+   "m&a"
+  ],
+  "score": 37,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "61d10037e5587a16",
+  "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
+  "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
+  "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T12:16:46.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "0f56c4d863a5a5d3",
+  "url": "https://musically.com/2026/12/17/26-stats-that-explain-the-indian-music-industry-in-2026/",
+  "title": "26 stats that explain the Indian music industry in 2026",
+  "summary": "How was 2026 for India’s music industry? The answer might vary, depending on who you ask. It was a good year for pop and catalogue Bollywood music, a bad run […] The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T11:55:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 27,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "35804dc1e6e39e45",
+  "url": "https://musically.com/2026/12/17/warner-music-india-has-signed-haryanvi-hip-hop-star-dhanda-nyoliwala/",
+  "title": "Warner Music India has signed Haryanvi hip-hop star Dhanda Nyoliwala",
+  "summary": "Rapper Dhanda Nyoliwala is one of the breakout stars of India’s Haryanvi music scene. Since 2024, he’s scored over a dozen hits on Spotify’s Top Songs chart for the country. […] The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T11:00:22.000Z",
+  "entities": [
+   "spotify",
+   "wmg"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [],
+  "score": 49,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "20f4a5ad938de553",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0tfc1F0Q0VoVVJldjJBVk1ZM0c3czVtT2dGUmFqUXFPS2wzRDAySWVhVHBHWTJzQUdPWDFfMmxkM2U0SElFN3NBR3FESDNXRVFTZlJMeXJudEVyblRFRGVjX183V01OV29ManBLM082OXRpRW5WYjFCVmZLSDFmc2RsSDEta2VHNzBYcTlqV1FnUzl6MzIyMUVDOFFaQTU4WV8tUGJaYlZVZDVRZW1rMHIzbVBPVUJHaHV0eG1tcm93Z3dQTmxZdDk5YzNtUdIB0wFBVV95cUxNazN6VS1jdlhDTVluLWY0VVRpRWJRME40UUNzUmlkQUJ4c1VlWkkxMUY1SUNtVlFpZTdlWGlZT1p0N1FOQVJ2bERKNnBRa0VhZ3RFTlhyVmhsdXNySDlBNk5uQWNMdm04TnBNQ0pWTHVYVXI2VmRJcjJHN1M5MkplcF9qSGZwbVlDczJIVzhKMlZPXzBQLWRXckxLbnNma3JaZEFmay1tWk1oMmtScERsdlRxb2YyQ1p6RTBHLVBZcjFFMDVRcTFrTVBnUVluWVl2WDVN?oc=5",
+  "title": "One of Germany’s Christmas markets is playing AI music to skirt licensing fees this year",
+  "summary": "One of Germany’s Christmas markets is playing AI music to skirt licensing fees this year WGN Radio 720",
+  "source": "WGN Radio 720",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-17T10:55:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "14ff6cb67188c866",
+  "url": "https://musically.com/2026/12/17/indian-acts-gini-king-and-ranj-x-clifr-join-hybes-superfan-platform-weverse/",
+  "title": "Indian acts Gini, King and Ranj x Clifr join Hybe’s superfan platform WeVerse",
+  "summary": "Three of the domestic acts performing at the inaugural edition of Hybe’s WeVerse Con Festival India — which is scheduled to take place in New Delhi in March 2027 —have […] The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T10:48:30.000Z",
+  "entities": [
+   "hybe",
+   "weverse"
+  ],
+  "types": [
+   "label",
+   "music-tech"
+  ],
+  "topics": [
+   "dsp-economics",
+   "live"
+  ],
+  "score": 58,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "9925ce64ec2a3dd3",
+  "url": "https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
+  "title": "Larissa Lambert Lands Global Publishing Deal With BMG",
+  "summary": "The Billboard R&B Rookie of the Month honoree caught the attention of SZA, Justin Bieber and many others.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T10:40:20.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 29,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "b821b190a75f8113",
+  "url": "https://musically.com/2026/12/17/these-were-the-most-exported-indian-songs-on-spotify-during-2026/",
+  "title": "These were the most exported Indian songs on Spotify during 2026",
+  "summary": "There’s good news and not-so-good news in Spotify’s reveal of the Indian songs that generated the most streams outside of the country in 2026. The good news is that plays […] The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T10:35:25.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "5c487d3c7a956fd7",
+  "url": "https://musically.com/2026/12/17/zee-acquires-majority-stake-in-events-company-white-fox/",
+  "title": "Zee acquires majority stake in events company White Fox",
+  "summary": "Indian media conglomerate Zee Entertainment Enterprises has acquired a majority stake of 51% in concert promoter White Fox for Rs27 crore (approx. $2.9m). Under the terms of the “strategic investment”, […] The post is from Music Ally.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T10:30:11.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live",
+   "m&a",
+   "pe-capital"
+  ],
+  "score": 38,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "ab1677c1d1f85373",
+  "url": "https://news.pollstar.com/2026/12/17/the-team-that-makes-the-dream-work-how-marshall-arts-is-really-a-family-business/",
+  "title": "The Team That Makes The Dream Work: How Marshall Arts Is Really A Family Business",
+  "summary": "When speaking with the three Marshall Arts Directors, Barrie and Jenny Marshall and Doris Dixon for this 50th Anniversary Special, all three repeatedly emphasized the importance of their entire team. Its founder and chairman said, “What is important for us as Marshall Arts isn’t…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-17T09:14:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "35937be415f40890",
+  "url": "https://news.pollstar.com/2026/12/16/selling-out-is-not-luck-a-chat-with-nyba-founder-markus-hetzenegger/",
+  "title": "Selling Out Is Not Luck: A Chat With NYBA Founder Markus Hetzenegger",
+  "summary": "What do Aunt May’s flower shop on the corner, Miguel’s taco truck pulling up to your office at lunch break, and virtually every pop-up store in any given city these days have in common? Their owners usually have a better handle on their marketing, ad spend, return on investment,…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-17T07:42:40.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "24816768713b9c05",
+  "url": "https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/",
+  "title": "Ixaras Signs Global Deal With Wise Music Australia",
+  "summary": "Wise Music will work closely with ixaras to support the development of her songwriting career and create new opportunities for her catalogue.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T06:56:30.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 27,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "86179b52f2f821be",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/looking-ahead-2027/",
+  "title": "Looking Ahead: 2027",
+  "summary": "The music business is booming, artificial intelligence is changing the economics of creativity, and musicians are being asked to do more for less. Maybe it’s time we stopped asking where the industry is going and started deciding where we want to go. Once Upon a Time, it was Dec…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T05:59:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "364fd8fb4701a44d",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/gotye-anxiety-lawsuit-statements/",
+  "title": "Top Dawg Throws UMG/Capitol Under the Bus Amid ‘Anxiety’ Sample Lawsuit, Says the Major ‘Was Solely Responsible for Making the Required Payments to Gotye’",
+  "summary": "Universal Music’s Capitol Records “was solely responsible” for paying to sample Gotye’s “Somebody That I Used to Know” in Doechii’s “Anxiety” – at least according to Top Dawg Entertainment and Doechii herself, who’ve seemingly pinned the blame on the major label. Top Dawg attrib…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T05:30:22.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 32,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "aafb6783c6246677",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/michael-jackson-super-bowl-airing/",
+  "title": "Michael Jackson Super Bowl Doc Gets Streaming and Broadcast Dates as Daughter’s Legal Battle with Estate Rages On",
+  "summary": "The legal battle between Paris Jackson and the Jackson estate intensifies as Disney announces a release date for its documentary about Michael’s iconic 1993 Super Bowl halftime show. As Jay-Z prepares to headline the Super Bowl halftime show on February 14, Disney prepares to re…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T05:22:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "cfc57fccb1d468b5",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/state-of-music-metadata-2027-music-story/",
+  "title": "The State of Music Metadata in 2027: Music Story’s Breakdown of What’s Working, What Needs Work, and How AI Is Changing Everything",
+  "summary": "The music industry talks about music metadata a lot… really a lot. But what specific challenges confront metadata as we head into 2027 (and, for that matter, what are the biggest blue-sky opportunities)? To answer those questions, Digital Music News asked a company with nearly 2…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T05:15:44.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "789e23237563e2d9",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/samsung-dua-lipa-samsung-lawsuit/",
+  "title": "Samsung Just Can’t Shake Dua Lipa’s Infringement and False Endorsement Lawsuit",
+  "summary": "A judge has denied Samsung’s motion to dismiss Dua Lipa’s infringement case against the company for plastering her image on their TV packaging. Dua Lipa’s infringement lawsuit against Samsung over their use of her image on their TV packages will likely be moving forward after a…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T05:00:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "55a360c2d877923b",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlNaVDFzazNOTmhPYUZPVzNVVlNhMU1uZGY1dXdFdzZ4cnBsRWlJdHU1dkpJVllRRm1jT2V1WkJBbGxvU1I4T1ZVOVV1VmExUENGZGE1OTdueTNZT1hNU0x6UHg1d0JLczc3M0lEemZGS1FHR05lXzRibGNacDJWMzl1bUV1dTlJUEhUcVVrdFNLUlNtREtJVHphamZXVVJHRGNPZW4tR3hJd1J2dHZIdFBaaWg?oc=5",
+  "title": "Spotify’s AI remix tool wants to pay artists, but songwriters might have to email to say no",
+  "summary": "Spotify’s AI remix tool wants to pay artists, but songwriters might have to email to say no Digital Trends",
+  "source": "Digital Trends",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-17T04:55:01.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 22,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "82e43274d7147d97",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/us-copyright-register-lawsuit-vs-trump-paused/",
+  "title": "Exclusive: Federal Judge Pauses US Copyright Register’s Lawsuit Against the Trump Administration",
+  "summary": "Register of Copyrights Shira Perlmutter’s case against the Trump administration over her abrupt firing last year remains stayed amid the president’s new authority over the US Copyright Office, according to directions filed by the presiding judge. After President Trump signed a b…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T04:45:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation",
+   "policy"
+  ],
+  "score": 24,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "75ef8e760010d07d",
+  "url": "https://news.pollstar.com/2026/12/16/creative-artists-agency-promotes-5-to-agent/",
+  "title": "Creative Artists Agency Promotes 5 To Agent",
+  "summary": "Creative Artists Agency has announced a round of promotions, with Helen Cho, Julianna Coyle, Alex Lennartz and Seamus Masterson promoted to Music Agent and Julie Cohen upped to Comedy Touring Agent. Cho – who is based in New York and graduated from Vanderbilt University with a d…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-17T02:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "ef633d4211bff25b",
+  "url": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
+  "title": "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
+  "summary": "Two of Prince's half-siblings are trying to wrest control from L. Londell McMillan and Charles Spicer. McMillan tells Billboard the claims are \"meritless.\"",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T01:55:09.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "6350806c35e98b4b",
+  "url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
+  "title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
+  "summary": "The event returns to Los Angeles on April 13.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T01:11:59.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "00610d4d71b235ea",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/live-nation-lobbying-ties-ma-resale-act/",
+  "title": "Live Nation $50,0000 Lobbying Payment Surfaces as CEO Michael Rapino Backs Massachusetts’ ‘Artist-Led’ Resale Cap",
+  "summary": "Live Nation CEO Michael Rapino publicly endorses Massachusetts’ artist-led campaign to push ticket resale restrictions as state disclosures reveal that Live Nation spent $50,000 on lobbying efforts during the first half of 2026. As an artist-led campaign for a Massachusetts tick…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T01:01:53.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "f41b718cd5941a07",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/reservoir-media-take-private-deal/",
+  "title": "Reservoir Media Confirms $1.2 Billion Take-Private Deal Following Months-Long Review Process",
+  "summary": "10 months later, the Reservoir Media (NASDAQ: RSVR) takeover battle has drawn to a close, and the company is officially going private in a $1.2 billion deal. Reservoir confirmed the transaction and the resulting public-market exit in a brief release this morning. Admittedly, the…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T00:39:26.000Z",
+  "entities": [
+   "reservoir"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [
+   "pe-capital"
+  ],
+  "score": 34,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "da3d756f7f2441b4",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/live-music-society-grants-record/",
+  "title": "Live Music Society Awards Record $1.1M+ in Grants in 2026, Bringing Total Grant Funding to $6.2M",
+  "summary": "Live Music Society marks its largest annual funding total to date with over $1.1 million in grants in 2026, bringing its total funding to more than $6.2 million. Live Music Society (LMS), the nonprofit supporting small performance venues and listening rooms across the U.S., has…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T00:05:26.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "679188029d480bf9",
+  "url": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
+  "title": "CAA Promotes 29 to Agent and Executive Roles",
+  "summary": "Creative Artists Agency has promoted 29 Elevate trainees to agent or executive roles. CAA Elevate is the agency’s next-generation training and practical development curriculum. Those making the jump are Matthew Bevan, Noah Bryles, Mackenzie Capetillo, Oscar Chalmers, Helen Cho,…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-17T00:00:36.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "2a4c5056fd840031",
+  "url": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
+  "title": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
+  "summary": "The estate of late publishing executive Caroline Bienstock claims the producer breached the terms of a $900,000 royalty deal.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T23:28:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal",
+   "litigation"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "0f3256807b58a8cb",
+  "url": "https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/",
+  "title": "David Byrne, Clairo, Trey Anastasio and More Light Up Jack Antonoff’s Annual Ally Coalition Concert",
+  "summary": "David Byrne, Clairo, Jason Isbell, Trey Anastasio, Rachel Zegler and more were the leading attractions at the Ally Coalition’s 12th Annual Talent Show, created by Jack Antonoff and his TAC foundation to benefit organizations across the U.S. to support unhoused LGBTQ+ youths. The…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T22:43:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "e03e87b10fa5116c",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action/",
+  "title": "Longtime Music Industry Nemesis Anna’s Archive Faces Imminent Shutdown: “This Will Likely Be the End”",
+  "summary": "Anna’s Archive announces it will be ceasing operations after losing access to its servers in what administrators believe is an enforcement action. Popular shadow library Anna’s Archive has announced that it will be ceasing operations after losing access to its servers in what it…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T22:23:50.000Z",
+  "entities": [
+   "believe"
+  ],
+  "types": [
+   "artist-services"
+  ],
+  "topics": [],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "f156bd3280571c47",
+  "url": "https://www.billboard.com/pro/big-loud-kevin-lipson-coo/",
+  "title": "Big Loud Names Kevin Lipson COO",
+  "summary": "Lipson previously held posts at Def Jam, Universal and REPUBLIC.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T22:14:40.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "d93698f632b5c91b",
+  "url": "https://news.pollstar.com/2026/12/16/tait-hires-keith-carr-as-chief-executive-destinations-experience/",
+  "title": "TAIT Hires Keith Carr As Chief Executive, Destinations & Experience",
+  "summary": "TAIT has appointed Keith Carr as Chief Executive, Destinations & Experiences, with an announcement noting that Carr will lead the next chapter of growth for the department, covering “business across attractions, theme parks, entertainment destinations, cruise, venues, and immers…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T21:54:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "a090dd76ea0ad84b",
+  "url": "https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/",
+  "title": "Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge.",
+  "summary": "Tim's Take: A recap of MBW's exclusive public interview with the Chairman and CEO of Universal Music Group Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T20:51:13.000Z",
+  "entities": [
+   "spotify",
+   "umg"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [],
+  "score": 44,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "c170530d0d1b080a",
+  "url": "https://news.pollstar.com/2026/12/16/duplicate-events-removed/",
+  "title": "Duplicate Events Removed",
+  "summary": "We have identified a number of duplicate events within the database that have now been removed. If necessary, these events can still be retrieved via the API by setting the inludeDeleted option in the request URL for supported endpoints such as Get Updated Events By default thes…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T20:07:55.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "286ecd1573a78dc0",
+  "url": "https://www.billboard.com/pro/dua-lipa-samsung-lawsuit-star-sue-face-tv-boxes/",
+  "title": "Dua Lipa Can Sue Samsung for Putting Her Face on Millions of TV Boxes, Judge Rules",
+  "summary": "The decision rejected Samsung's bid to dismiss the lawsuit, which claims the tech giant put her image on packaging without payment or permission.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T20:07:38.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "6b1cc7579a9b5565",
+  "url": "https://news.pollstar.com/2026/12/16/theyre-the-absolute-best-artists-friends-partners-on-what-makes-marshall-arts-magic/",
+  "title": "‘They’re The Absolute Best:’ Artists, Friends & Partners On What Makes Marshall Arts Magic",
+  "summary": "One is hard-pressed to come across a business that enjoys the reputation Marshall Arts does among clients, partners and colleagues – let alone a business that’s managed to maintain and build on that reputation over more than half a century, operating at the highest of levels in…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T19:47:05.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "80eefbf7c6537709",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/vault-fm-shutdown-2026/",
+  "title": "This Is the Year Superfan Startups Collapsed: Vault.fm and SWSH to Shut Down; OpenWav Targets AI-Powered Promotion Under Morpheus Rebrand",
+  "summary": "Direct-to-fan startup Vault is preparing to shut down at 2026’s end, and six months after raising $4 million, SWSH will wind down on the 18th. Meanwhile, OpenWav is shelving its own superfan app to roll out an AI-powered promotion platform called Morpheus. Beginning with Vault.f…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T19:27:23.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "dsp-economics"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "55afd2b9aa3ecd61",
+  "url": "https://www.billboard.com/pro/billboard-on-the-record-midia-how-teens-think-about-music/",
+  "title": "How Teenagers Think About Music & Where They Stand on AI",
+  "summary": "On the latest episode of Billboard On the Record, MIDiA Research's Tatiana Cirisano comes on to break down her report on Gen Z and Alpha listening habits.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T19:12:44.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "a1d8ef662d2b6b45",
+  "url": "https://variety.com/2026/film/news/gersh-signs-saturn-risin9-club-kid-1236976935/",
+  "title": "Gersh Signs ‘Club Kid’ Breakout Saturn Risin9 (EXCLUSIVE)",
+  "summary": "Gersh has signed musician and “Club Kid” breakout star Saturn Risin9 for representation in all areas, Variety can exclusively reveal. The agency will also represent Risin9’s newly formed production banner SR9 Productions, through which she will develop scripted and unscripted pr…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T19:09:30.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "37cf5297e8dfae74",
+  "url": "https://variety.com/lists/best-songs-of-2026/",
+  "title": "The Best Songs of 2026",
+  "summary": "Not for the first or last time, music was the cure for what ailed us in 2026 — and we’ve compiled 70 songs that aren’t even all called “The Cure” that fit the bill. Following the publishing of Variety’s critics’ list of the best albums of the year, we follow that here with our w…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T18:34:11.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "policy"
+  ],
+  "score": 16,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "a89b24912ce6486a",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GY1d0TGFjaDRPTEhRSTY3UGh5eDU4S3dIQUlNNFE2dGpJaWRKekZHVmZEQ1ZHM3hrTkprNmxNc2dVN3FWZHlNUnU4S2N1M3ZaaWdHcElYUzgwN3V6?oc=5",
+  "title": "WHO OWNS THE SONG? - www.daily-sun.com",
+  "summary": "WHO OWNS THE SONG? www.daily-sun.com",
+  "source": "Google News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T18:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "ef00ad2b79511adf",
+  "url": "https://www.billboard.com/pro/michael-jackson-estate-rips-paris-jackson-for-trust-demand/",
+  "title": "Michael Jackson Estate Rips Paris for $600M Demand: ‘Less Legal Pleading Than Press Release’",
+  "summary": "MJ executor John Branca says the huge demand from the late star's daughter is \"full of blatant falsehoods and embarrassing mistakes.\"",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:51:25.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "2795c602839a7554",
+  "url": "https://news.pollstar.com/2026/12/16/the-gold-standard-how-marshall-arts-has-thrived-for-50-years-in-the-live-business/",
+  "title": "The Gold Standard: Marshall Arts Celebrates 50 Years In The Business",
+  "summary": "As you walk into the offices of Marshall Arts Ltd. in London, you’re engulfed by warmth. It has little to do with temperature. It’s a palpable energy, a welcoming air that makes you feel right at home. After speaking at length with company directors Barrie Marshall, Jenny Marsha…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:37:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "e5d7be35e63a0e1b",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFpvLVdpd0NvVWljV1FwRnQtMG02cWZuc0pUel9od1ZSZi1Qb1RyV0RycEF1NUY4ZTZGWVRPR0kxY00weDdfMGliMHBYSFkzNXljTUhjWTBnMFZQYTRLVGVMWnFTRDBGSFVRU1JHaDhYU0l1b1g1Y29yNHlTZTczM3ZtU0U?oc=5",
+  "title": "How Payments From Spotify’s AI Music Remix Product Will Work",
+  "summary": "How Payments From Spotify’s AI Music Remix Product Will Work Billboard",
+  "source": "Billboard",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:21:10.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
+  "id": "8ffd3706d3b7d1be",
+  "url": "https://news.pollstar.com/2026/12/16/brian-penix-launches-antelope-management-with-music-clients-including-jerry-douglas-the-earls-of-leicester-tommy-emmanuel-little-feat-more/",
+  "title": "Brian Penix Launches Antelope Management, With Music Clients Including Jerry Douglas, The Earls of Leicester, Tommy Emmanuel, Little Feat, More",
+  "summary": "Music industry veteran Brian Penix has launched Antelope Management, a new artist management company whose clients includes AJ Lee & Blue Summit, Jerry Douglas, The Earls of Leicester, Tommy Emmanuel, Trey Hensley, Andy McKee, Little Feat, and Nitty Gritty Dirt Band. “After nine…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-16T17:13:48.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
   "id": "2e00ece55e1d6c1b",
   "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/",
   "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
@@ -445,6 +1248,24 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "886327136205a4e2",
+  "url": "https://www.digitalmusicnews.com/2026/12/16/sphere-orlando-first-renditions-circulate/",
+  "title": "Sphere Orlando is Officially a Go; First ‘Artist’s Renditions’ Start Circulating",
+  "summary": "Sphere Entertainment has officially announced plans to develop a new Sphere venue located at Universal Orlando Resort’s new theme park, Universal Epic Universe. Sphere Entertainment and Universal Destinations & Experiences, a unit of Comcast NBCUniversal, announced their plan to…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-16T13:32:22.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
  },
  {
   "id": "131c98eec7770653",
@@ -1543,6 +2364,29 @@
   ],
   "score": 30,
   "firstSeen": "2026-12-16T02:15:26.914Z"
+ },
+ {
+  "id": "8720d465d4d7f298",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUxOdGR0NnlaSGdqd1pmR0pFN3ZNXzBsR1NPUFN0Z1FkRF9qbUtKdHZmdktqcEJlaWU1S2hsZ0ctZkw5cHA3ZGhtdGJzWUFpUUxKdUI1TTRfZ0Q1RC0tNmhwS1Zfb3B2LV9tOG9CUExfOFlUcTB5ZXNGSXRFODFDQVdFcXNteERiMXA0NTJUclhfN3pabTdFazZPa2FCLXFiWFVKbw?oc=5",
+  "title": "Live Nation’s Ticket Arbitration Battles Head to Second Circuit, Nevada Supreme Court",
+  "summary": "Live Nation’s Ticket Arbitration Battles Head to Second Circuit, Nevada Supreme Court TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-15T15:21:01.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation",
+   "live"
+  ],
+  "score": 28,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
  },
  {
   "id": "e0aab18aa3b1bd6e",
@@ -3106,6 +3950,24 @@
   "firstSeen": "2026-12-15T01:28:51.941Z"
  },
  {
+  "id": "d59a7a1ab8cdb1e5",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU1FLaTIwNFRCT1JPdk1OaVc4bm0tUC1uV0E4ek4weE1MZWVMaVoxY3JmV25FbXhCaVd4VXQwUHhQLWtHUTdSTkgzUm5DNkFDaVN5WUVld29UcWhhQVc0dEJqN3QxcWtSdlVaQnlPUGJEbkJwTHFnVGpydlNmQW4xWlNB?oc=5",
+  "title": "YouTube's New AI Music Royalty Policy and the Human Impact",
+  "summary": "YouTube's New AI Music Royalty Policy and the Human Impact Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-14T05:49:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 10,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
+ },
+ {
   "id": "c1100ed448b878f4",
   "url": "https://www.digitalmusicnews.com/2026/12/13/youtube-ai-music-royalty-policy/",
   "title": "YouTube’s New AI Music Royalty Policy Leaves Questions for Human Songwriters",
@@ -4059,6 +4921,22 @@
   ],
   "score": 34,
   "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "ca673d88044bf201",
+  "url": "https://completemusicupdate.com/cmu-selects-week-88-2026/",
+  "title": "CMU Selects: our final five of 2026, plus all 188 tracks of the year in one playlist",
+  "summary": "It’s our final Selects of 2026, and we’ve spared you the Christmas music, and that work-do “must work for everyone” playlist. Instead, here’s our selection of five releases that cut through the noise this week, from kaeto, Pa Salieu, Orbital & Anna B Savage, Serebii + RADA",
+  "source": "Complete Music Update",
+  "sourceId": "cmu",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-11T16:02:42.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-17T12:56:06.537Z"
  },
  {
   "id": "e3dcf53cb8f77389",

@@ -1,8 +1,8 @@
 {
  "coverageSince": "2026-09-21",
  "oldestItem": "2026-08-10",
- "newestItem": "2026-12-16",
- "count": 4693,
+ "newestItem": "2026-12-17",
+ "count": 4741,
  "months": [
   {
    "month": "2026-08",
@@ -22,8 +22,8 @@
   },
   {
    "month": "2026-12",
-   "count": 853
+   "count": 901
   }
  ],
- "updatedAt": "2026-12-16T17:08:29.639Z"
+ "updatedAt": "2026-12-17T12:56:06.602Z"
 }
