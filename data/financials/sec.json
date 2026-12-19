@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-24T18:23:35.774Z",
+ "updatedAt": "2026-12-19T12:49:31.288Z",
  "source": "SEC EDGAR XBRL (data.sec.gov/api/xbrl/companyfacts)",
  "companies": {
   "alphabet": {
@@ -5712,7 +5712,7 @@
   },
   "kkr": {
    "entityId": "kkr",
-   "name": "KKR & CO. INC.",
+   "name": "KKR & Co. Inc.",
    "ticker": "KKR",
    "cik": 1404912,
    "metrics": {
