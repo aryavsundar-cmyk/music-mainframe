@@ -1,5 +1,823 @@
 [
  {
+  "id": "6d4cafb4d5aa3bf0",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xaFhfaER2LXZlLThUcWcxRU1uTEt0aHQ3U3p2SlU5bFpxWHhmRlcxTTRDRU5ieU03RmlEYjFMZUhsTl9QNXczeS02TjBJck5neFhCMXlTYWZ3Zzg?oc=5",
+  "title": "Oxford grassroots music grants for venues, musicians and promoters",
+  "summary": "Oxford grassroots music grants for venues, musicians and promoters BBC",
+  "source": "BBC",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T09:03:39.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "5ae034138b8528ad",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/empire-create-lawsuit-rapper-lucki-recordings/",
+  "title": "EMPIRE Sues Create Music Group Over Lucki’s Early Catalog, Claiming Exclusive Rights to Four Releases",
+  "summary": "The legal tangle around Lucki just picked up a second front. EMPIRE Distribution filed a federal complaint on December 17 against Create Music Group, Inc. and Create Capital Holdings, LLC in the Central District of California. That lawsuit claims the rival distributor has been s…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-19T03:08:05.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal",
+   "litigation"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "eb9bedaf67c0baba",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/",
+  "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+  "summary": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization. UMG submitted the straightforward suit to…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-19T02:02:22.000Z",
+  "entities": [
+   "tiktok",
+   "umg"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 52,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "f9f91a19b2ae39b3",
+  "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+  "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+  "summary": "Also this week: an Avril Lavigne \"I'm With You\" trend and brisk sales for Angine de Poitrine's Vol. II.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-19T01:49:24.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "e1c63fe8786acb5e",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEpZR29PVXVYT2MyLVQ1eENseFBYVlRJWkthaVlhbC1nT2tjaERBSVc1RlNYeURBaW5ZU3NLUlgwZDBKRVBhTlJQU1FkRUJWTHpnS2I0ZW43WVN5VGcwRDJUQnlFT0o5OUw1cXlrZlhtRTNEQ3dDTFFxb0tTcnVSVkRnMEFfRmRDRjlfZTRYZ3h5NWlxc0dVcW1PTUswQS1I?oc=5",
+  "title": "Warner Music Group Corp. Enters Into Employment Agreements with Key Executives",
+  "summary": "Warner Music Group Corp. Enters Into Employment Agreements with Key Executives Nasdaq",
+  "source": "Nasdaq",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T01:20:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "ef081d85659afb08",
+  "url": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
+  "title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
+  "summary": "The New Orleans bounce music artist alleges Lizzo did not get a license to copy her 2003 song “Gin in My System.”",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-19T00:35:46.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 36,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "2ae03f8dc395a0be",
+  "url": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
+  "title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
+  "summary": "Over the last two years, the veteran executive — who also worked at Interscope — has built a roster of 19 artists at ALTA and launched a publishing division.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-19T00:04:14.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 22,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "4a863a853f51eb8c",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/music-industry-hires-dec-18-2026/",
+  "title": "Latest Music Industry Hires: FBMM, Vydia/gamma, BMG, Big Loud, Breakaway, See Tickets, The Team, Hekta Music Group, More",
+  "summary": "Here’s a recap of recent music industry hires and in-house promotions as of December 18th, 2026. If you have a job shuffle to share, we’re all ears. Send us a note to news@digitalmusicnews.com. If you’d like to post a job on our Job Board, just send us a request to noah@digitalm…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T23:38:33.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "5fe3d1aa125d77a9",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/chuck-schumer-statement-stubhub-arbitration-changes/",
+  "title": "Chuck Schumer Presses StubHub to Reverse Arbitration Changes While Threatening FTC Probe",
+  "summary": "Senate Democratic Leader Chuck Schumer (D-NY) has demanded that StubHub reverse new terms of service that he says make it harder and costlier for customers to seek relief. He warned that he will ask the Federal Trade Commission (FTC) to investigate if the company refuses. In a l…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T22:52:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "policy"
+  ],
+  "score": 16,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "a3ae46491a047d35",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/ncl-vs-niva-audrey-schaefer-arguments-transparency/",
+  "title": "Who’s Really Behind the Ticket Pricing War? After Live Nation Ties Surface, I.M.P. Calls Out the National Consumer League’s Calls for Transparency",
+  "summary": "Washington DC-based independent promoter I.M.P.’s Audrey Schaefer has hit back at the National Consumers League after it questioned the ties between ticket-reform advocates and Live Nation. Schaefer retorts that the NCL has long been funded by the resale industry it claims to po…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T22:05:06.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "49a3b4723453592b",
+  "url": "https://variety.com/2026/music/news/grammy-pe-wing-to-honor-jimmy-jam-terry-lewis-1236979340/",
+  "title": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team",
+  "summary": "Ahead of the 2027 Grammys, the Recording Academy Producers & Engineers Wing will salute the legendary songwriting-production duo Jimmy Jam & Terry Lewis at its annual Grammy Week Celebration, taking place Wednesday, Feb. 3. With a discography that includes smashes with Beyoncé,…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T21:52:06.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "72a0f303943609f9",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGFrWUpJZVRRbG42LVVPdTVHeDFVYzRvbjhvaXdoYkdtbWRiSXd4NFNzcTExUVZ0UjhHSlRXd2hIejdtcXJGbllRRDZnMUZmVlpuSmxwMExVZUd4VEN6cjlJQXZGV2VZOWhMN1AyWDFlSlpVNk04ZXhJUWZXbllsMHdDT2MxYUZRRnc?oc=5",
+  "title": "Song Biz With Pink Floyd, Fela Kuti, Diplo, and More",
+  "summary": "Song Biz With Pink Floyd, Fela Kuti, Diplo, and More Music Connection Magazine",
+  "source": "Music Connection Magazine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T21:42:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "3948c9df960ddd41",
+  "url": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
+  "title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
+  "summary": "In a battle of indie distributors, EMPIRE says Create is infringing its copyrights. Create \"categorically rejects\" this and vows to “vigorously defend” itself.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T21:35:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal",
+   "litigation"
+  ],
+  "score": 30,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "ec657c7619d7b1b2",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjRUcHZSR3lKN2NMVGNJQkxoMS1wN3QxMXkwaFQzRWdVMy1QZFN2Uk5JNE5JcHdXdUFZNExVa05ic3RXVlFhTnNEaktncHR5WENOQi1WYmhQNWpKVENrbkFOUkp4UjBwQktwTHl6bEJSaFJBdmVwSUpDU2VPMEQ0SjBZY0dSUUpEcHp5WW1qcnc4X29KMkRSVQ?oc=5",
+  "title": "Empire Accuses Create Music Group of Profiting From Unauthorized Lucki Songs",
+  "summary": "Empire Accuses Create Music Group of Profiting From Unauthorized Lucki Songs Complex",
+  "source": "Complex",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T21:01:01.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "b62118609a3b0f52",
+  "url": "https://news.pollstar.com/2026/12/18/music-sustainability-alliance-announces-first-sessions-for-2027-summit/",
+  "title": "Music Sustainability Alliance Announces First Sessions For 2027 Summit",
+  "summary": "As the Music Sustainability Alliance gears up for its fourth annual Music Sustainability Summit, the nonprofit has unveiled a first look at its 2027 programming. The Summit (MSS27) takes place Tuesday, April 13 at Solotech Studios in Hollywood, with a theme of “From the Inside O…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T20:38:19.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "07f8e5ed5aa77712",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2ItQUM3NFpsdGF0MFpjZnFHY1lHMnctdHJBTXVzRk1nZjMtYTNXa0xLMElEeWJVaVZKOVh4MXNfT2tsSG1ldWdpQ3FPTmpwVmt4Zy1vNkZONTR3aHJhYXQ3WWx5NTJ3anVjWEdPdk5YeUlFS1U4RGFwODM2VXNpMjJrNTZrOVE?oc=5",
+  "title": "French Music Publishing Revenue Rose 2% to $707.6M in 2025",
+  "summary": "French Music Publishing Revenue Rose 2% to $707.6M in 2025 Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T20:23:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "earnings"
+  ],
+  "score": 16,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "6ad133f3bc0c0f31",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTjQzWUhPLUhBbXloMVVoMlV2MWVKeXVod1EtdWFmdENRVHpHT25kcXlUVW1OSkNGNVd5RG5fSW9Zc1dIZE1TMjE1QmhobmtKMElfZ2U2X25xZ2lJWWF6eVZKVmVSUFU2azlVT1VJZFRYTk5icWxidkdDRmVDWkRTekNsa3I2ZzRRbTVlOA?oc=5",
+  "title": "AFM Looks to Expand Its AI Lawsuit Against UMG and WMG",
+  "summary": "AFM Looks to Expand Its AI Lawsuit Against UMG and WMG Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T20:23:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "7ca7cc649cfc6c21",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/afm-warner-music-lawsuit-leave-to-amend/",
+  "title": "Exclusive: AFM Moves to Expand Its AI-Focused Labor Lawsuit Against Universal Music and Warner Music — Both Major Labels Promptly Fire Back",
+  "summary": "The American Federation of Musicians (AFM) has moved to update its AI-focused labor lawsuit against Universal Music Group (UMG) and Warner Music Group (WMG), which are vehemently opposing the request. The AFM just recently requested a pre-motion conference in connection with an…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T20:18:18.000Z",
+  "entities": [
+   "umg",
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 54,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "f285b93a104c6d89",
+  "url": "https://www.digitalmusicnews.com/2026/12/18/french-music-publishing-report-2025/",
+  "title": "French Music Publishing Revenue Rose 2% to $707.6 Million (€610 Million) in 2025, With SACEM Payouts Offsetting the First-Ever Sync Decline",
+  "summary": "French music publishers brought in $707.6M (€610M) in 2025, up 2% from the previous year. That’s according to the annual “Focus on Music Publishing 2025” report from CSDEM (Chambre Syndicale de l’Edition Musicale), released December 14 in partnership with CEMF and ULM. The figur…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T19:50:35.000Z",
+  "entities": [
+   "sacem"
+  ],
+  "types": [
+   "pro"
+  ],
+  "topics": [
+   "earnings"
+  ],
+  "score": 32,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "3f708ef65d644a83",
+  "url": "https://news.pollstar.com/2026/12/18/kappa-futurfestival-unveils-phase-one-lineup-for-2027-edition/",
+  "title": "Kappa FuturFestival Unveils Phase One Lineup For 2027 Edition",
+  "summary": "On the heels of its international debut in Mexico, Kappa FuturFestival announced Phase One of its lineup for the 2027 edition of the popular three-day electronic music festival. The highly anticipated postindustrial-themed festival takes place in Torino, Italy’s Parco Dora July…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T19:34:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "5c3a815822b48c19",
+  "url": "https://www.billboard.com/pro/john-summit-ctrl-escape-arena-tour-holt-harmon-manager/",
+  "title": "How John Summit Became One of the Few Artists in History to Play Two Or More Nights at the L.A. Memorial Coliseum",
+  "summary": "The Dec. 11-12 L.A. weekender ended a 25 date North American arena run that altogether grossed $54 million, according to Billboard Boxscore. Summit's manager Holt Harmon talks about the success.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T19:05:30.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "ef317a8dfed7bd03",
+  "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
+  "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
+  "summary": "The lawsuit is the latest in a series of cases brought by music companies against brands over music used in social media marketing. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T18:53:59.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "1adc3f234a82f158",
+  "url": "https://variety.com/2026/tv/news/the-masked-singer-season-15-reveals-baywatch-night-costumes-1236978169/",
+  "title": "‘The Masked Singer’ Reveals ‘Baywatch’ Night, New Season 15 Costumes and First Celebrity Clue (EXCLUSIVE)",
+  "summary": "A move to the East Coast won’t stop “The Masked Singer” from a little bit of Fox synergy, even if you can’t get more West Coast than “Baywatch.” As the network gets ready to premiere its long-teased “Baywatch” revival, Fox’s “The Masked Singer” is adding a “Baywatch Night” to it…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T17:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "f59c5879fa57dbe0",
+  "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
+  "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
+  "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T17:33:20.000Z",
+  "entities": [
+   "spotify",
+   "umg"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [],
+  "score": 44,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "6ad7908a46b55783",
+  "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
+  "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+  "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T17:20:45.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation",
+   "pe-capital"
+  ],
+  "score": 28,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "decea024dcd55629",
+  "url": "https://www.billboard.com/lists/executive-turntable-vivian-xu-warner-music-china/",
+  "title": "Executive Turntable: Warner Music China Names Vivian Xu President, Nicolas Pinault Promoted to Virgin France GM",
+  "summary": "Plus, Laura Beth Hendricks and Ben Huddleston at FBMM, THE•TEAM hires two and more music industry hires and promotions.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T17:14:01.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "0931f041ffa2a84a",
+  "url": "https://news.pollstar.com/2026/12/18/shawmut-design-and-construction-helps-keep-the-lights-on-at-barclays-center-during-five-year-renovation/",
+  "title": "Shawmut Design and Construction Helps Keep The Lights On At Barclays Center During Five Year Renovation",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T16:39:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "bd76ee59f6022364",
+  "url": "https://news.pollstar.com/2026/12/18/one-last-look-sweet-judy-blue-eyes-says-goodbye-to-the-road/",
+  "title": "One Last Look: Sweet Judy Blue Eyes Says Goodbye To The Road",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T16:37:07.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "54f10c564642fc6f",
+  "url": "https://news.pollstar.com/2026/12/18/merkur-spiel-arena-celebrates-year-end-results-qs-with-d-live-ceo-michael-brill/",
+  "title": "Merkur Spiel-Arena Celebrates Year-End Results: Q’s With D.LIVE CEO Michael Brill",
+  "summary": "Merkur Spiel-Arena in Düsseldorf, Germany, is one of the ten most successful stadiums in the world, according to Pollstar’s year-end worldwide stadiums chart, where it takes ninth place by gross, joining an elite of international stadiums alongside Mexico City (Estadio GNP Segur…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T16:25:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "earnings",
+   "live"
+  ],
+  "score": 21,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "47f327200692ae95",
+  "url": "https://news.pollstar.com/2026/12/18/jules-belkin-built-this-city-photos-and-tributes-following-the-passing-of-cleveland-promoter-titan-jules-belkin/",
+  "title": "Jules Belkin: Photos And Tributes Following The Passing Of Cleveland Promoter Titan",
+  "summary": "Following the loss of Cleveland concert promoter Jules Belkin on Dec. 7, Pollstar has unearthed some photos and gathered some tributes paying respects to the co-founder of Belkin Productions, which, dating back to 1966, helped launch the touring careers of many artists and was a…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "b1cd3da0dabe878a",
+  "url": "https://news.pollstar.com/2026/12/18/concerted-founder-sarah-murray-on-how-fans-can-give-back-get-tickets-the-whole-goal-is-joy-and-connection/",
+  "title": "Concerted Founder Sarah Murray On How Fans Can Give Back & Get Tickets: ‘The Whole Goal Is Joy And Connection’",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "ed5c82c383b652b1",
+  "url": "https://news.pollstar.com/2026/12/18/beyonce-reportedly-set-to-join-jay-z-for-super-bowl-performance/",
+  "title": "Beyoncé Reportedly Set To Join JAŸ-Z For Super Bowl Performance",
+  "summary": "With hits like “Drunk in Love,” “’03 Bonnie & Clyde,” and “Crazy in Love,” it makes sense that one of music’s most celebrated power couples would be interested in making it a date to perform together at the Super Bowl for Valentine’s Day. Beyoncé is reportedly set to join her hu…",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:40:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "9f3ca2d3740337b6",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQjJNVTdJRmxKcE9yNmFxTklFOUh0VEFIQ25XZXZna2NOYjFaVHJzSUprNkxoRkdmMU9SWUpWU3RLSGpUWVhldElwYk5OQ2w4VmhfZ1IyQm5zX1NIcnQzUWFOZURmMkd2MnZKaWZsTzZxWjdSczRYdFhLcXNma2xjaE1LUV9OT1pkRUl6VERLY3Y2bkZYX3RaYl8xTGFtc3RLOU4wQl9reU1hb1o4cFhIYzZrSDFyaXotek9ja3MzN3FteWFqeThDZHpMUDEyU0ZJSElRdnpkVEZSRDcxVGNYZ3lvTkN5MXhLbTBPSElrRE0?oc=5",
+  "title": "Jay-Z's Halftime Show, U2's 'The Greatest Show on Earth' Tour and a Live Nation Showdown: 25 Music Stories to Watch in 2027",
+  "summary": "Jay-Z's Halftime Show, U2's 'The Greatest Show on Earth' Tour and a Live Nation Showdown: 25 Music Stories to Watch in 2027 That Eric Alper",
+  "source": "That Eric Alper",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:26:49.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "b507d227c0e49e7a",
+  "url": "https://news.pollstar.com/2026/12/18/the-biz-what-an-aeg-ipo-could-mean/",
+  "title": "The Biz: What An AEG IPO Could Mean; Could Massachusetts Be The Tipping Point For Ticketing Reform?",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:19:00.000Z",
+  "entities": [
+   "aeg"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "live"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "2954410410c4c332",
+  "url": "https://news.pollstar.com/2026/12/18/refuge-nyc-bets-on-marathon-format-for-eternia-its-63-hour-new-years-celebration/",
+  "title": "Refuge NYC Bets On Marathon Format For “Eternia,” Its 63-Hour New Year’s Celebration",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:10:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "4865235968286287",
+  "url": "https://www.billboard.com/pro/universal-music-korea-develop-new-k-pop-group-jellyfish-ent/",
+  "title": "Universal Music Korea to Develop New K-Pop Group With VIXX, Evnne Label Jellyfish Entertainment",
+  "summary": "The group is set to be introduced in January.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T15:00:00.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "6c000b577d3bb4e5",
+  "url": "https://musically.com/2026/12/18/downtown-music-founder-justin-kalifowitz-returns-with-volume-1/",
+  "title": "Downtown Music founder Justin Kalifowitz returns with Volume 1",
+  "summary": "Downtown Music founder Justin Kalifowitz has revealed his new venture: Volume 1, a partnership with private-equity firm Warburg Pincus and investment firm Iconiq.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T13:00:00.000Z",
+  "entities": [
+   "downtown"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [
+   "pe-capital"
+  ],
+  "score": 34,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "f67bcd47c665129f",
+  "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+  "title": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+  "summary": "The service has just launched a new interface for generating music in its mobile app. It’s called ‘Spin’.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T13:00:00.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "bd0b763bf10bdb08",
+  "url": "https://musically.com/2026/12/18/prs-for-music-and-ppl-reveal-their-final-distributions-of-2026/",
+  "title": "PRS for Music and PPL reveal their final distributions of 2026",
+  "summary": "UK societies PRS for Music and PPL have announced their final royalty payouts of 2026, with the former reporting a record December distribution of £294.9m – up 7% year-on-year. That takes in more than 56,000 royalty payments, including more than 880 songwriters and composers who…",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T12:59:00.000Z",
+  "entities": [
+   "ppl",
+   "prs"
+  ],
+  "types": [
+   "pro"
+  ],
+  "topics": [
+   "pro-reform"
+  ],
+  "score": 60,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "f43e493e05223648",
+  "url": "https://musically.com/2026/12/18/study-four-uk-festivals-generated-69-5m-for-local-economies/",
+  "title": "Study: Four UK festivals generated £69.5m for local economies",
+  "summary": "Research commissioned by Super Entertainment UK on four of its festivals found that they had a combined economic impact of £69.5m on their local areas this year.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T12:58:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "fa9832d44ee8062b",
+  "url": "https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/",
+  "title": "The latest Christmas song comes from… the Kansas City Chiefs?!",
+  "summary": "‘Santa Confessions’ is part of the Chiefs’ holiday campaign, complete with a short film featuring Santa Claus confessing his love for the team",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T12:57:00.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 28,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "8f4b8213ad66dc29",
+  "url": "https://musically.com/2026/12/18/hybe-says-stana-shows-potential-of-video-podcasts-in-k-pop/",
+  "title": "Hybe says ‘Stan:A’ shows ‘potential of video podcasts in K-Pop’",
+  "summary": "Hybe has revealed stats for ‘Stan:A’, the video-podcast brand it launched earlier this year. The show has racked up nearly 40m views across YouTube and Spotify so far",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T12:56:00.000Z",
+  "entities": [
+   "hybe",
+   "spotify"
+  ],
+  "types": [
+   "dsp",
+   "label"
+  ],
+  "topics": [],
+  "score": 44,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "afc56f1abcf9a38a",
+  "url": "https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/",
+  "title": "R&B/Soul leads SIQA’s analysis of top AI-music genres of 2026",
+  "summary": "R&B / Soul was the most popular category this year among AI-music creators submitting their work to SIQA, the organisation that compiles charts and runs awards for the sector.",
+  "source": "Music Ally",
+  "sourceId": "musically",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-18T12:50:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
   "id": "94b2beeaefc9d44c",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWo2bEl5XzVwNmJURVk1cnJQOXNRRU9HbUpObG5aSWk0clFhRFlZQV9oNVVGNjJGMFRzQllOVUhVcmNQRGR1VUJma0c1WTB1Z185eDVBd0FzQUdaVFhKMHN5WndiMTRTdDFsMXk3cFFIU1VHeDdmb1hHdnlKOWtaSTVUZTlMRzY3V0pmVFZmRXhCNTBBVFVSMHhmdVFYN2R4aWg3dnl3?oc=5",
   "title": "Can artists really afford to take their music off Spotify?",
@@ -311,6 +1129,26 @@
   ],
   "score": 18,
   "firstSeen": "2026-12-18T12:36:41.014Z"
+ },
+ {
+  "id": "56b7f61b93101413",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM05kS2pVdmlfLWJZbXRTNXhzby0tSHVsVGdKanhEeHVOUEE1azIxU1l6emhJcVJqakFtRGM4U0k3Wkk1QnlJa095S3ZDOVNPWDZrWHQzYm4wb0Y3WVcwVnhDZEpndXBna195T0pKNmpIMEpLZXh2dTA2aXZTYU1LOHhpYm0xbVozN2w2bWdCVkdYVE0?oc=5",
+  "title": "BMG Names U.S. and Latin America Music Publishing A&R Leadership Team",
+  "summary": "BMG Names U.S. and Latin America Music Publishing A&R Leadership Team Hits Daily Double",
+  "source": "Hits Daily Double",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T00:45:45.000Z",
+  "entities": [
+   "bmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
  },
  {
   "id": "2c2a5144c749fd63",
@@ -5366,6 +6204,28 @@
   "topics": [],
   "score": 5,
   "firstSeen": "2026-12-15T01:28:51.941Z"
+ },
+ {
+  "id": "9425e55c5221c3eb",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU09SQngtemZRQ252U0Y5UEZWRjJwZTM0NTl4X3o3SGU4eFFraU5nMUVBWkN1SXFaYTdZZ0VOOFlTM1hWYU96TjZGbW9Ud1diZlE0dm95d0E4Qmc0UUJubVFvaGVMWVZabHFhNWI3YTFmWjNmbWZNY093WTY3bkJDVmlOWmVydFNsdWFhdXo4bW9FcEZYS0M4Rg?oc=5",
+  "title": "Apple Music Pays $0.01 Per Stream",
+  "summary": "Apple Music Pays $0.01 Per Stream Rolling Stone Australia",
+  "source": "Rolling Stone Australia",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-13T08:00:00.000Z",
+  "entities": [
+   "apple-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "dsp-economics"
+  ],
+  "score": 22,
+  "firstSeen": "2026-12-19T11:57:04.474Z"
  },
  {
   "id": "b08aefecf8bb08b3",
