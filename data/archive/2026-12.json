@@ -1,5 +1,435 @@
 [
  {
+  "id": "c6be5f6b0a409cbb",
+  "url": "https://www.musicbusinessworldwide.com/lizzo-sued-by-big-freedia-over-unlicensed-interpolation-and-voice-sample-on-my-face-hurts-from-smiling-mixtape/",
+  "title": "Lizzo sued by Big Freedia over ‘unlicensed’ interpolation and voice sample on ‘My Face Hurts From Smiling’ mixtape",
+  "summary": "Freedia wants both tracks off streaming services unless she signs off, and says Lizzo's lawyers never answered her settlement offer. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T09:49:31.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "e00362505e1d9063",
+  "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+  "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
+  "summary": "Universal says the union is rewriting its complaint to avoid a ruling on the labels' pending motions to dismiss. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T09:49:14.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 35,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "208d8c210a1ce78b",
+  "url": "https://www.musicbusinessworldwide.com/chuck-schumer-warns-stubhub-hell-call-in-the-ftc-unless-it-drops-new-arbitration-terms/",
+  "title": "Chuck Schumer warns StubHub he’ll call in the FTC unless it drops new arbitration terms",
+  "summary": "Schumer says the new terms, which take effect January 8, appear \"designed to price consumers out of justice.\" Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T09:48:55.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "policy"
+  ],
+  "score": 21,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "e951d4b6740543a7",
+  "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+  "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+  "summary": "The deal ends the second of two copyright suits over \"Flowers,\" which sampled Marshall Jefferson's 1986 house anthem \"Move Your Body.\" Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T09:48:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 23,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "a7ed76fb1c00c80f",
+  "url": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/",
+  "title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
+  "summary": "Spin plays new songs one after another as users change its \"ingredients,\" and a song already on Suno can serve as loose inspiration or the basis for a cover. Source",
+  "source": "Music Business Worldwide",
+  "sourceId": "mbw",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T09:47:56.000Z",
+  "entities": [
+   "hipgnosis-songs-fund",
+   "suno"
+  ],
+  "types": [
+   "catalog-fund",
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 57,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "eae2c1d715f1c2dc",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/lionsgate-michael-film-used-ai/",
+  "title": "Lionsgate Used AI to Fix ‘Michael’ After Third Act Had to Be Scrapped, Leaked Details Reveal",
+  "summary": "Lionsgate used AI dubbing on Michael after the third act had to be retooled, according to a report now surfacing. Lionsgate’s $1 billion Michael Jackson biopic utilized AI dubbing to restructure the narrative after the third act needed to be rewritten after referencing child abu…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T04:46:01.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "ce5296b0ca99feb7",
+  "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+  "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+  "summary": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights” soundtrack, with each party laying claim to the song “Chains of Love.” The dispute originated in April 2026 when Ferreira commented on an X post that inc…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T03:57:59.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 28,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "57c0ab8f0a9824f0",
+  "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
+  "title": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+  "summary": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network” and “Inside Llewyn Davis” and was impressed by his acting skills, but that’s about as far as it went. “I was not a fan of his music, not a fan of…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T03:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "5d9991e9c1b5064d",
+  "url": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
+  "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+  "summary": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about his struggles with alcohol that led to cheating allegations and his DUI arrest in 2024, speaking about his expe…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T02:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "8f76c3a76e21637b",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm5rd0I0TzVqRmhLME11RjlUS3JDbXc0bUxDb0FyUDdVdmZKalUyZU5UYXRaZGdXT2ZlUWRrejJYc21UNFNsdUZZZmZMbmVaYTk5dUZOMzkzUGxTWm5TRlFrS0lDUEVZc3dQdTYxNUZKZm5KSVZISHhxa3FKaGsyV204Tk16aldoaS1zRmYtSVF2UQ?oc=5",
+  "title": "Copyright Board Pauses Royalty Reforms for Session Musicians",
+  "summary": "Copyright Board Pauses Royalty Reforms for Session Musicians Law Commentary",
+  "source": "Law Commentary",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-23T00:28:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "ad16e926eaef8c31",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/wise-music-suno-lawsuit/",
+  "title": "Exclusive: Wise Music’s Suno and Anthropic Lawsuits Quickly Move Forward; Publisher Lists Thousands of Allegedly Infringed Works With Damages Surpassing $1 Billion",
+  "summary": "Wise Music Group’s massive copyright lawsuits against Suno and Anthropic are quickly moving forward: Now, exhibits identifying the thousands of allegedly infringed works are officially live. DMN exclusively broke down those high-stakes complaints – the latest in a series of aggr…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-23T00:25:57.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "a8a7d0f32c88648d",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16TjVnUmVqWGUtSmJjYjV3M1NkcHJ0UkVGOFR0N0tNWF9NMnFReG9BcXNqa3NhWlZ0VFdTLXg1SWdVMkUtMndYbHNKTTdRbTN6NXZrWC1TZlNRY0hxaVJQR3pack55NVVhRDdTdXJkMUZqUHA2ODg0a2I1dFJfUQ?oc=5",
+  "title": "RIAA, NMPA, & Others Weigh in Amid USCO Streaming Inquiry",
+  "summary": "RIAA, NMPA, & Others Weigh in Amid USCO Streaming Inquiry Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-22T22:23:06.000Z",
+  "entities": [
+   "riaa"
+  ],
+  "types": [
+   "trade"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "b92ee97b833c836a",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/",
+  "title": "RIAA, NMPA, MLC, DistroKid, Suno, and Others Weigh in Amid USCO Streaming Fraud Inquiry — Here’s a Look At Some of the Many In-Depth Comments",
+  "summary": "Two months and change after the U.S. Copyright Office (USCO) kicked off a music streaming fraud inquiry, hundreds of in-depth responses – from the RIAA, activist songwriter George Johnson, attorneys, entire law firms, tech startups, and many others yet – have officially hit the…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T22:20:14.000Z",
+  "entities": [
+   "distrokid",
+   "riaa",
+   "suno"
+  ],
+  "types": [
+   "distributor",
+   "music-tech",
+   "trade"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 50,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "9d29423307552fe6",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/beyond-wonderland-midwest-headliners/",
+  "title": "Kaskade, Alison Wonderland, Boyz Noize Slated to Headline Insomniac’s Inaugural Beyond Wonderland Midwest",
+  "summary": "Insomniac announces the headliners and first wave of artists for its inaugural edition of Beyond Wonderland Midwest, taking place June 11-13, 2027. On Tuesday, global dance music experience curator Insomniac has just announced the first wave of artists for the inaugural edition…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T21:11:19.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "312b9c588a46f539",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/lou-bega-lifts-copyright-takedown-on-parody-track/",
+  "title": "Lou Bega Makes Ron Gallo’s Christmas Bright, Lifting Copyright Takedown on Parody Track ‘Yellow 5’",
+  "summary": "Amid a year of copyright strikes and contentious litigation, Lou Bega has lifted his copyright takedown of Ron Gallo’s “Mambo #5” parody, “Yellow 5.” It’s been a year dominated by copyright strikes, contentious lawsuits, and online drama, but Lou Bega is feeling the holiday spir…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T21:05:40.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "dc91d06511063375",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/bernie-taupin-ai-music-comments/",
+  "title": "Bernie Taupin Says ‘AI Has No Business in the Arts’ As Disinterest in GenAI Music Grows",
+  "summary": "Elton John’s creative partner and legendary lyricist Bernie Taupin weighs in on artificial intelligence and its place in the creative industry. Bernie Taupin, iconic songwriter and longtime creative partner of Elton John, sat down for an interview with CNN’s Anderson Cooper, whe…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T21:01:43.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "7184c32553577dce",
+  "url": "https://variety.com/lists/best-concerts-of-2026/",
+  "title": "The Best Concerts of 2026",
+  "summary": "The only thing soaring higher than ticket prices this year: everyone’s hearts, once they got inside the building. The joy of seeing a favorite brilliant performer in the flesh is still arguably your best entertainment value, at (almost) any cost… not to mention, obviously, the u…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T19:50:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "feb410e473a4e2f1",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/j-cole-fall-off-world-tour-top-grossing-hip-hop/",
+  "title": "J. Cole’s ‘The Fall-Off World Tour’ Wraps As One of the Highest-Grossing Hip-Hop Tours of the Year",
+  "summary": "J. Cole’s The Fall-Off World Tour has officially wrapped as one of the highest-grossing hip-hop tours of 2026, selling 1.038 million tickets and grossing $140 million across 72 global dates. After 72 dates, J. Cole’s The Fall-Off World Tour has officially wrapped, becoming one o…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T19:15:54.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "58530db20252e9d4",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/fcc-appeals-early-review-rule-in-abc-fight/",
+  "title": "FCC vs. ABC War Intensifies: FCC Appeals Ruling Blocking Early Review of Broadcast Licenses",
+  "summary": "The FCC appeals a decision that nullified its demand for ABC’s premature licensing renewals after a judge shut the demands down. The FCC is appealing a ruling that nullified a demand for an early review of ABC’s broadcast licenses after a judge found the request to be likely ret…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T19:15:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 18,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "840ce1ccc85fa433",
+  "url": "https://www.digitalmusicnews.com/2026/12/22/the-o2-donation-music-venue-trust/",
+  "title": "The O2 Tosses Another Six-Figure Donation to Music Venue Trust",
+  "summary": "The Music Venue Trust announces that The O2 has contributed funds for 56 first-time headliners in the second year of its three-year agreement. The Music Venue Trust (MVT), a UK charity representing more than 800 grassroots music venues, announced that The O2 has made a second si…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T19:11:53.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "666827ad90b0d771",
+  "url": "https://www.billboard.com/pro/indie-venue-of-the-month-babys-all-right-brooklyn/",
+  "title": "How Brooklyn Venue Baby’s All Right Became a Cultural Institution: ‘It’s Magic, Frankly’",
+  "summary": "The independent venue hosted the first New York shows for some of the biggest musicians including Billie Eilish, Charli xcx and Dua Lipa.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T18:44:37.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "c6853d5bd2d3a5f6",
+  "url": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
+  "title": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
+  "summary": "Rosalía’s fourth album, “Lux,” is one of the most ambitious albums to arise in the realm of popular music in decades, if not ever. A challenging, symphonic album with lyrics based on the lives of female saints — and sung in 14 different languages — it’s a beautiful and stunning…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T16:51:19.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "d9d5b2732a1559a4",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVN0T3F3OTdBeGZWLUZwS1ptcTdXY1c5Z3lYQnhYU3BuY0Q3NmlHV042S0x0V3MzdzNHVHZXVDN1M0t2TndRdW9TQzU1eDk3LWROOFJqNVp4d3JGTUtJR3pXMDF6ZlZaRUY0TWVIWmQ0VGI3dGREWnpYc0pjNkwxUTdtQUd4REpuNm93N1dlYjVhVGtKTlFLaA?oc=5",
+  "title": "Universal Music Sues Ryze and Jovani Over Songs in Social Media Ads",
+  "summary": "Universal Music Sues Ryze and Jovani Over Songs in Social Media Ads Law Commentary",
+  "source": "Law Commentary",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-22T14:54:00.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 32,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "1b4756078ca76604",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDVQaVowOW5DY0o4M09PWURhdXhMQTJPaEgxdkQzNk1qalZXRDdnejhtSGo0bHJueXBlb2F1cUpsZGxhcmdTZmNQZTdXUl9UT0UyZkduXzVvM3hPN3NrVUJvSl80ekY3Wkg3TjhEcC1seTlvOGl3S21LQjkyZGhiY3paSVJjZEE?oc=5",
   "title": "Hachette UK buys music publisher Omnibus Press",
@@ -14,6 +444,22 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-12-22T13:55:16.091Z"
+ },
+ {
+  "id": "df5ba4b866b804df",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/top-10-new-age-classical-crossover-recordings-2026/",
+  "title": "The Top 10 New Age & Classical Crossover Recordings of 2026",
+  "summary": "I have never done a “Top 10” list before. So, let’s get a couple of things out of the way. I am NOT reviewing music and I am certainly not looking to ingratiate myself with my fellow recording artists. I do know the New Age and classical crossover genres pretty well. In addition…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T07:07:42.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "a7d77f839999014d",
@@ -50,6 +496,28 @@
   "firstSeen": "2026-12-22T13:55:16.091Z"
  },
  {
+  "id": "275a9512104d9033",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/tencent-music-yg-entertainment-deal/",
+  "title": "Tencent Music Takes 4.3% Stake in YG Entertainment, Reportedly Targets ‘Larger’ Collaborations During 2027",
+  "summary": "Tencent Music’s K-pop expansion isn’t finished yet: The QQ, Kugou, and Kuwo operator has acquired a more than 4% interest in YG Entertainment, the professional home of Blackpink and Babymonster. Technically, that acquisition refers to an ownership transfer from Tencent Mobility,…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-22T00:35:33.000Z",
+  "entities": [
+   "tencent-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "m&a"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "dc40067f415f8c8d",
   "url": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
   "title": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
@@ -64,6 +532,24 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-22T13:55:16.091Z"
+ },
+ {
+  "id": "c0ddff9b35c55a5e",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/cohort-refuse-ai-engagement-study/",
+  "title": "A Growing Number of 18 to 24-Year-Old Americans Refuse to Engage with GenAI Content, Bain Study Finds",
+  "summary": "New findings show that while the share of people that are open to AI increased in the past year, so has anti-AI sentiment, especially in the US. Evidence from Bain’s annual Media Consumption Survey of US and UK media consumers found that feelings about AI-generated content are i…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-21T22:30:04.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "e261cb72c1cc60ea",
@@ -88,6 +574,86 @@
   "firstSeen": "2026-12-22T13:55:16.091Z"
  },
  {
+  "id": "0618398ddb6cd50b",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY4aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaE1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5",
+  "title": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit",
+  "summary": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit Law Commentary",
+  "source": "Law Commentary",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-21T22:25:00.000Z",
+  "entities": [
+   "udio"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai",
+   "litigation"
+  ],
+  "score": 29,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "af5137ecea061a60",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/music-industry-artists-executives-remembrance-2026/",
+  "title": "Remembering the Artists and Executives We Lost in 2026",
+  "summary": "It’s been a year of major loss for the music industry, with numerous artists and executives passing away in 2026. We’ve compiled a list in remembrance. While 2026 has been a year full of change for the music industry, not all of it has been positive (and no, we’re not talking ab…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-21T22:23:07.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "97a1e41e0d7cc852",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/warner-music-dsw-designer-shoe-warehouse-lawsuit-amended/",
+  "title": "Exclusive: Warner Music Expands Its Designer Shoe Warehouse Social Media Copyright Suit, Says Further Amendments ‘Likely’ As Allegedly Infringed Recordings and Compositions Top 300",
+  "summary": "20 months later, Warner Music Group (WMG) has officially supersized its social media copyright lawsuit against Designer Shoe Warehouse (DSW) parent Designer Brands. We highlighted the major label’s plans to fire off a second amended complaint last month, when DSW settled a diffe…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-21T21:32:51.000Z",
+  "entities": [
+   "sony-music-entertainment",
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 49,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "4839f637564a1cd7",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/the-chainsmokers-drone-incident-on-stage/",
+  "title": "This Is Getting Seriously Out of Control: The Chainsmokers’ Drew Taggart Hit by a Drone On Stage",
+  "summary": "A small drone crashed into the back of The Chainsmokers’ Drew Taggart’s head as they performed at the Indian Sneaker Festival in Delhi. The Chainsmokers were joined on stage by an uninvited guest at the Indian Sneaker Festival on Saturday when a small drone crashed into the back…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-21T21:30:27.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 10,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "967b48dd8684e847",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRWJTaTFqbUY1ZnhHeFkzUEhIR2lidm9aeVVDOENCYlhkdG1RcEl4ZGJ6RmhEWUJXdmswaEtvVFhGY3p1b0lDc3RvSHBuU2NlRV9EbWp3eTVFVHJTakNmbE5fMEtSeGJOV05WWWt6WnZGVmpvdndmNXZCbG9na09LTUpxVEFnYzhLY3NCdmFuZzRwOG9DNldjRjZhNEtQOGF3TkV6ZDJ2dFowSnJhTU5RY0l4em9mbjl2WXdmQk4yVFc2X3ZEVTZxNXM5UUcwdjlGdGcwbmhPYTFqa1JsN1VF?oc=5",
   "title": "Sweet Relief Musicians Fund Announces The Natalie Cole Foundation Will Match Donations Through December 31",
@@ -102,6 +668,28 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-22T13:55:16.091Z"
+ },
+ {
+  "id": "f992e54452c48b89",
+  "url": "https://www.digitalmusicnews.com/2026/12/21/deezer-activates-ai-music-filter/",
+  "title": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
+  "summary": "Deezer launches its previously announced and highly requested AI music filter, letting users exclude AI music completely from their experience. Global music streaming platform Deezer has announced the activation of its highly requested and previously announced AI music filter, l…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-21T20:37:48.000Z",
+  "entities": [
+   "deezer"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 25,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "ee17d2b4737be43f",
@@ -493,6 +1081,42 @@
   "firstSeen": "2026-12-20T12:04:43.561Z"
  },
  {
+  "id": "c3e4f73b6a203ad6",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONU85eG5YWlJPWDJCMU1LRnlfUXpnZEl3NzB2MlFycUI4ZERhczRLQU05bzhrSHVRaTVURzRyR2RKZ2RKWHlmTXh2OGNhMU1zeWFuRFkzNDRKR0s0MnFRQmhobkJzemlXdlZ3NG1QLXY2anM0VHJCRUhxQmp0QkJCcXJHaTZsTHppcklQR2d3?oc=5",
+  "title": "Why Free Music Registration Does Not Set Streaming Royalties",
+  "summary": "Why Free Music Registration Does Not Set Streaming Royalties InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-20T01:13:34.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
+  "id": "6c0f718d2921541d",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUHJ3ZEM3U1FLblpkZkpvbElUWTVfY3AzOVl3N2xYV1daZUZFQ1h3eHhaV0xPMVB5UlJhSnFSZFpHUlo5ZnVpd2NCOVFqZGlMVV9rLXRFdkNVMUYwSl9pSkhQNEc4VUR1?oc=5",
+  "title": "Spotify Makes Local Files Easier to Import and Share",
+  "summary": "Spotify Makes Local Files Easier to Import and Share WeRSM",
+  "source": "WeRSM",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T23:08:44.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "9dd5ac67344a300d",
   "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
   "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
@@ -525,6 +1149,24 @@
   "firstSeen": "2026-12-20T12:04:43.561Z"
  },
  {
+  "id": "7a449335cd6b87da",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemI2V0RLa1ZYcG1CS3ZHLWdiYnRONUh1Nk5xcFVzRUNMRGdTcU90NmphU2EyaHFhNkZGNE5TUWZ1VHZRUDQ1Ulhmb04xZEVVTEs3Z290THVvQlhwRHByZF9ISVRVVmt0VU9EOE1nY3YxUWN5ekhhQnYyWmVmRFhUMmRNLW9GQm13Z200cDUtMmRBeF95UjFN?oc=5",
+  "title": "Canadian Mechanical Royalties: Find Unclaimed Songs by ISRC",
+  "summary": "Canadian Mechanical Royalties: Find Unclaimed Songs by ISRC InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T14:13:49.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "pro-reform"
+  ],
+  "score": 12,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "2f63c743069bb7da",
   "url": "https://news.pollstar.com/2026/12/19/marshall-arts-ltd-50th-anniversary-hub/",
   "title": "Marshall Arts Ltd. 50th Anniversary Hub",
@@ -541,6 +1183,24 @@
   "firstSeen": "2026-12-21T15:03:04.194Z"
  },
  {
+  "id": "b2bfec8dfb52b33a",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb05xQ2s5NXRPUmd6OTUwd3otQkprQzRtc09WY3N4b1BsYnVVRlRIQ0lseWNHZWxmWGlkakNLTWp0b0RxSE9fLWlsLVEyeW02STNMTElacFdEZ2FHSm1TVmlNQ0w3UGFQZU5pQnFJNUlHTjg2UWpheVUtVGtXemRkSG9GZ0tIYjZiYVJvaUVMckhyMUFsZjJJUGJGRTVSWjlnMHlBdXNLOVZNeVB0N0RrZ01TMEctbGJTTWc?oc=5",
+  "title": "Sony Group stock: Music publisher buys Geto Gold catalog",
+  "summary": "Sony Group stock: Music publisher buys Geto Gold catalog AD HOC NEWS",
+  "source": "AD HOC NEWS",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T09:21:27.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 14,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "6d4cafb4d5aa3bf0",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xaFhfaER2LXZlLThUcWcxRU1uTEt0aHQ3U3p2SlU5bFpxWHhmRlcxTTRDRU5ieU03RmlEYjFMZUhsTl9QNXczeS02TjBJck5neFhCMXlTYWZ3Zzg?oc=5",
   "title": "Oxford grassroots music grants for venues, musicians and promoters",
@@ -555,6 +1215,28 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "30142dfd28dfecf4",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclV2R2dDMnQ2WGhaQzdSbWFmdk1ZVXdVc21oelBfc3V5bWZHdXBoZXpQYUVqYnFyclFjVDV6SzNyVWI0RlpSMHY5Y0x1XzFEQllpQ1NtY0pOMW9ReWFxZ21HMU5WLVpVb0xDR1JmZXpXUzh3Q254Tkl4b2NnWVpKZ1FENjNhQQ?oc=5",
+  "title": "‘Why Not Just Let It See Its Course?’: Kid Rock Shocked at DOJ, Live Nation Settlement",
+  "summary": "‘Why Not Just Let It See Its Course?’: Kid Rock Shocked at DOJ, Live Nation Settlement TicketNews",
+  "source": "TicketNews",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T04:49:57.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "5ae034138b8528ad",
@@ -1836,6 +2518,22 @@
   "firstSeen": "2026-12-18T12:36:41.014Z"
  },
  {
+  "id": "75ed90a08d6ad1f5",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObm1VVTRFbklmMDRTWENzYzZtZXhuMDg4VDFnY3lIUW9XTFkxZ3YxendwMC01dmN5Z0NlbzhaMWxYT0ZQdG9oaGRqVDQ1Z1V6MjEwU1RGYVlkbmNhQ25GUEZjZ3N1ZmFIY21OaTZENnN3bmFNMTM1R3BscHMwOGVUVllaSF92aGo0Rmk4eVVjVVZmbzVZd1E?oc=5",
+  "title": "Miles Davis Archive Acquired by NY Public Library & More Music Deals",
+  "summary": "Miles Davis Archive Acquired by NY Public Library & More Music Deals Billboard",
+  "source": "Billboard",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-17T21:28:54.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
+ },
+ {
   "id": "b4cfa0c364e0225e",
   "url": "https://www.billboard.com/lists/miles-davis-archive-acquired-ny-public-library-music-deals/",
   "title": "The Deals: Miles Davis Archive Acquired by NY Performing Arts Library; Make Wake Launches Sports Management Division",
@@ -2299,6 +2997,26 @@
   ],
   "score": 15,
   "firstSeen": "2026-12-18T12:36:41.014Z"
+ },
+ {
+  "id": "805982498fa7cd2b",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlhDWkRpUkxSd05VeFZkME9MVnEwVjhEWnF2MklUWnFxU1FLQUhlcUhLQ09GZk5NdndzSmU2RjNCOU5lT1Qyd3B6U2hybi1ZdkdybEtMb3RxTk5YUFRocndCTGZHT1NZVzdUNmNZZjYzNTg0ejdIMkZRNkdYeVRsTmp0SWJrR0RBSFBHcTR3Y1c4ZjNET0pibk45REwwZk05VmgzZVhfLTJOX09QTVo5QkVHLXdKYm9WeGo0bEt2ZWNjdw?oc=5",
+  "title": "Spotify’s AI Remix Plan Could Pay Writers Before Anyone Streams a Track",
+  "summary": "Spotify’s AI Remix Plan Could Pay Writers Before Anyone Streams a Track Music Times",
+  "source": "Music Times",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-17T15:34:27.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "31aceba855cb1089",
@@ -4347,6 +5065,28 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "7ca5a003d0073774",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT0pHTnRyYmh5anpvTjQ3dUkwNjd5dlFTRU15TFZKd3M0cno3TVdZTHdBV3hwc3F0Mk9kS1V4WlJmVVVCcFFma2tZUnBYNnN4UXhNRzl2SHJzN0Y2UDJfZFZYYkJjU0I1NlFsNG5KTFJBQVdPY05nUWk0MU81bWg2UlVVU1UtdFQ4?oc=5",
+  "title": "Could Posting a Taylor Swift Song on TikTok Get You Sued? New Federal Lawsuit Raises the Question",
+  "summary": "Could Posting a Taylor Swift Song on TikTok Get You Sued? New Federal Lawsuit Raises the Question USA Herald",
+  "source": "USA Herald",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T04:57:58.000Z",
+  "entities": [
+   "tiktok"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 20,
+  "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
   "id": "21db54eaeb156099",
