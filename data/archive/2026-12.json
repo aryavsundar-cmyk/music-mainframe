@@ -1,5 +1,79 @@
 [
  {
+  "id": "b923321db030fa3b",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXZPMGNMbmU5UkFneDEwU2w5U0c3Qmdvem1UcWVDR19XLWZIeDBfeU1jQkpHaXB0MDJ2MGVFd0FkZWE2bVFjTFB5SUV5NUJiWGxGU1Rha2FfbVZhOVZ5NXZoM012LW9sTkRuWUI5Z0M5ZTVYbFJjRExHQ0RYTlFZSmp3MkZJZVlIa3hZN1V6Qm9RcWlIVlZJLWt0QjdqQUVZc0xyT1pEUERLYkFw?oc=5",
+  "title": "Hachette buys a music backlist with more than 300 books in print",
+  "summary": "Hachette buys a music backlist with more than 300 books in print Tomorrow's Publisher",
+  "source": "Tomorrow's Publisher",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-25T05:41:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
+  "id": "330738685723e4ac",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2NndUdxMkNFc3VfMDlSVUxOTlVzQzc4S1JYUFdZZGUxdXVqUDdPaG1jZkFHLU1YUWdJcTRNYWRZUnhTWlJ3eWpjb1BFcHVobzN4SlZjclNCZGk4VGo5TGJ2Z3JtMWhIaWdWM2lINmVsVlZNdHVPdHhfdlFYdVJCWnVjY2ROT0hEVExqZW5rei1MaEhpSmhJWk16WjgzNnFIeVliZTdBazJMVW1TbW9pUGRKVkNQWlk?oc=5",
+  "title": "Hotels may rethink in-room TV services over music licensing costs after SC order",
+  "summary": "Hotels may rethink in-room TV services over music licensing costs after SC order Storyboard18",
+  "source": "Storyboard18",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-25T03:01:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
+  "id": "9d4238ffd80b0828",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcDE0RUo0cy1FRVBBcllwRDJjNjNHdmJ2VzZpc3Y4cW1wZVJXNjRvMHZ0RzZ3QWFIWWVncW1ubVRYd0haRGxtcmVwbTZwX2ZqNEhBQzY3MjBRQ3l5YkxULTkxUWMwVHIwY2hTd0wwLU1MZHJtNldJMzg1dUVlZw?oc=5",
+  "title": "Live Nation Ticketmaster Settlement: Congress Now Probes 6 Notices",
+  "summary": "Live Nation Ticketmaster Settlement: Congress Now Probes 6 Notices Respect My Region",
+  "source": "Respect My Region",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-24T23:17:07.000Z",
+  "entities": [
+   "live-nation",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation",
+   "policy"
+  ],
+  "score": 52,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
+  "id": "c6454164a5f62845",
+  "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+  "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+  "summary": "Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get a special airing on NBC next month, while the upcoming Seas…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-24T18:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "live"
+  ],
+  "score": 15,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
   "id": "249e4eaf31433aa4",
   "url": "https://www.digitalmusicnews.com/2026/12/23/shein-selena-lawsuit-dismissal-motion-denied/",
   "title": "Exclusive: Federal Judge Rejects Shein Dismissal Motion in Selena Estate Trademark Suit — While Describing the Ecommerce Platform’s Arguments as ‘Persuasive’",
@@ -1650,6 +1724,24 @@
   "firstSeen": "2026-12-19T11:57:04.474Z"
  },
  {
+  "id": "ce87fc7d4e0bd755",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGxnLU4yWUMySnRxQXZ3cXU2TEU0WFROdzlKdDZ3REtoLW44UXVPSkwxUjNjdHlxczl4U0dVWkUtZldkb2p6b0dtSF85c043TGdxSDdURUNheUNIOEZGYjZNaXhQcTRoTDEzc0dUaTJIaGJrZjJSUFBGa1A0bWEtenUzdVgxYnJOOXpVOEhKTk5aaHZzSkNz?oc=5",
+  "title": "The Infrastructure Test for an AI Music Licensing Forecast",
+  "summary": "The Infrastructure Test for an AI Music Licensing Forecast InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T01:39:15.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "ai"
+  ],
+  "score": 10,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
   "id": "e1c63fe8786acb5e",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEpZR29PVXVYT2MyLVQ1eENseFBYVlRJWkthaVlhbC1nT2tjaERBSVc1RlNYeURBaW5ZU3NLUlgwZDBKRVBhTlJQU1FkRUJWTHpnS2I0ZW43WVN5VGcwRDJUQnlFT0o5OUw1cXlrZlhtRTNEQ3dDTFFxb0tTcnVSVkRnMEFfRmRDRjlfZTRYZ3h5NWlxc0dVcW1PTUswQS1I?oc=5",
   "title": "Warner Music Group Corp. Enters Into Employment Agreements with Key Executives",
@@ -2591,6 +2683,22 @@
   ],
   "score": 25,
   "firstSeen": "2026-12-18T12:36:41.014Z"
+ },
+ {
+  "id": "d50072cd47abf001",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VeGZGeTVtbXhIT3ZiejVyb2F4NjV4Q1JDQzljYzB3TDRKWXVMdXRscGppbC1xeEJQWVB0OHN5SVNWVzVDU1pKVjdaZVVOelBkVVM3MUNPRFpnX2J2Y1ZRZnVwTHRhYXFlQXlFQ3V1d3h5V0oxLVFZLQ?oc=5",
+  "title": "Major Labels to Cover Grande Legal Bills Following Cox v. Sony",
+  "summary": "Major Labels to Cover Grande Legal Bills Following Cox v. Sony Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T04:07:25.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
   "id": "78f2082f8f6c7176",
@@ -5336,6 +5444,22 @@
   "firstSeen": "2026-12-16T17:08:29.561Z"
  },
  {
+  "id": "9a8478d7375835f7",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qT1JpWnA0VHNITDFZbXd1REM1STlyWUxlSUpIazFpTUU2MmV2R0dZRzByaFFQS3E1c1JtMFRMQTQ3eGpOQWUzMmwzaHVfeExDUGFSNU5Kd01uVF84WWVEbG4zWTJPeG03cnNzOEp4SktaV3V5YmFj?oc=5",
+  "title": "U.K. Government Sets Out Future BBC Funding Model, Hints at ‘Expanded’ Live Music Coverage",
+  "summary": "U.K. Government Sets Out Future BBC Funding Model, Hints at ‘Expanded’ Live Music Coverage Billboard",
+  "source": "Billboard",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
   "id": "bd290ccc0910f40e",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xRFJZWnprcWFhYkkydWd2MW9xa0s2WGRUUjNNVlREeHdYTl90dUVOc2JyN0VNbDF3WEFISUJ2eFZHdndFUTcwZ0xkcndGOE5YcFE4ZVhiMF9ZQ0xMZkNNa2VUMFU?oc=5",
   "title": "Spotify AI Remix Payments: Three Ways Songwriters Get Paid",
@@ -5378,6 +5502,24 @@
   ],
   "score": 52,
   "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "fd2cc74e449115da",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaE9yamhMdUNSSlNHa0RLbVRyb2gyYkl1SVpfNHR1NmNSMEZJdWNCRnJ3TTVNVXA2c1o4VHBOZnIxXzJ0MW13aFQtdlpSc2xWVHF1Q0I5aU8wbTNGT2JpTUhOTXhDMjZtdkI5MWowZzdHTHFuRlExTTZMVHI3MDBQREV0QzFfOGZKMF9kZ3BZdTJramlt?oc=5",
+  "title": "India’s Zee Entertainment Acquires a Controlling Stake in White Fox for $2.3 Million",
+  "summary": "India’s Zee Entertainment Acquires a Controlling Stake in White Fox for $2.3 Million Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T05:53:33.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "m&a"
+  ],
+  "score": 8,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
   "id": "ddd92c91f21501a7",
@@ -5511,6 +5653,26 @@
   ],
   "score": 22,
   "firstSeen": "2026-12-16T17:08:29.561Z"
+ },
+ {
+  "id": "abf41c15cbde072f",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSTFFQVRUZUtmbFptQzJheWhKdVJ0dnAyMDBUUnhnTzB2NnQ5YjhONngzdHZMQ3g4VmVzSlJlQVNmMjBYbGJxVHJVN3h1Ny1FdWZpQjJDM2N0aHFQM0gwZTBSNEdxZWt3aFlKSUhlMTc3UF9HNDJvblhkSGo4U1Vxbw?oc=5",
+  "title": "Spotify Execs Cash in on Company Stock Amid Sweeping Layoffs",
+  "summary": "Spotify Execs Cash in on Company Stock Amid Sweeping Layoffs Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-16T04:39:34.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
   "id": "7dc8db59c05b00d6",
@@ -7965,6 +8127,26 @@
   "firstSeen": "2026-12-15T01:28:51.941Z"
  },
  {
+  "id": "23f413887eaa52dd",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGMtV2R4a1pJU09NWW5wSndGaW5lWGxlUTBkdjFNVHVHQmFFNzFlWXBBS20xeHY5SXg1RTdTRUNzMGNKV2tOUDY3b0NiVmRneGk0M1NKR1owVGRSYW1IaUlXT3ZrTU4xUE1NQk82V25sVGNicWd1THdWdHJQYVR2bFpOLVZNOFdUQjRHSjJVU1dNWU5EdTU2aVl3?oc=5",
+  "title": "Reservoir Media (RSVR) Surges 5.9%: Is This an Indication of Further Gains?",
+  "summary": "Reservoir Media (RSVR) Surges 5.9%: Is This an Indication of Further Gains? Yahoo Finance",
+  "source": "Yahoo Finance",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-13T08:00:00.000Z",
+  "entities": [
+   "reservoir"
+  ],
+  "types": [
+   "publisher"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
   "id": "9425e55c5221c3eb",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU09SQngtemZRQ252U0Y5UEZWRjJwZTM0NTl4X3o3SGU4eFFraU5nMUVBWkN1SXFaYTdZZ0VOOFlTM1hWYU96TjZGbW9Ud1diZlE0dm95d0E4Qmc0UUJubVFvaGVMWVZabHFhNWI3YTFmWjNmbWZNY093WTY3bkJDVmlOWmVydFNsdWFhdXo4bW9FcEZYS0M4Rg?oc=5",
   "title": "Apple Music Pays $0.01 Per Stream",
@@ -8121,6 +8303,22 @@
   "firstSeen": "2026-12-15T01:28:51.941Z"
  },
  {
+  "id": "81523c658859f2fc",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUczWW5vOGZtOGRQY2RzSFFMXzhpX25aY09YUUplM2xMUUdyczlUcXplMzRDMnMyZE41cWkwODlhbE1LdmFhN21aVEZRSExqdzVBd2JhOFJ6bW9Ua2RMRkZYM3dWV1ZMSW9YZUtuNl9UVmRIalRxQjdrZTBKNDh3YkoteW5lMmoyYW13TGZHeVJaVU1XczAyc1RiNUNVTVdPT0dUSXBMNWx5dkFrVjAxc3lMT3VyYnE2eUljSUJTNA?oc=5",
+  "title": "Sony Group stock: Music unit takes 22.9% GungHo stake",
+  "summary": "Sony Group stock: Music unit takes 22.9% GungHo stake AD HOC NEWS",
+  "source": "AD HOC NEWS",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T09:28:09.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
   "id": "39b052ec0475c26f",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlBBT3FPdkxMRlUtSXV5aXFmdGlVWlZIcVU2Tm90ZTZxQU0zalpkZDVkZi0xdjE0YXBCZUdVM2dEc3ZqV0VpZzMxRDRmVnlqWHNhTDhRdGVlczN3OXdkdE1sRzVUWFR1VHp4bWQxYzJGbURYZFJSeWhvTFM0Z2VieEsxTUllM3Q1X2E3YkdndTctTEpJWnQ3RHJxTXE0M1A5Q0lzVWxKR2t5UzR4dWJRTHR6dldBSGVjZEN1d3BOLUNEeTNWZXZxQQ?oc=5",
   "title": "Belgian artist Gotye sues American rapper Doechii over sample in 'Anxiety'",
@@ -8157,6 +8355,22 @@
   "topics": [],
   "score": 12,
   "firstSeen": "2026-12-24T13:45:14.396Z"
+ },
+ {
+  "id": "b980d719b733135e",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUZRM0x2RzFObTFwRnphUnZmQ2g1alkzdS1mYkZrUzlsOVN1d29VRTZsUFRyb2hVT2VlUDNEYzRlenNFcFZBdXE0eG0yd096cVp4WkhoN3VDTzNGOUFuWlhFSjd4V3lXM2J3UUR3b0dISTNhbzdZSTlnZDJJWFlrRlhjTENMTDFEVnhmcDJDU2tRamVCc1Njanctaw?oc=5",
+  "title": "LyricFind and Audio Network Strike Global Licensing Deal",
+  "summary": "LyricFind and Audio Network Strike Global Licensing Deal InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-12T03:36:33.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
   "id": "d7730861432a5cd6",
@@ -8633,6 +8847,26 @@
   ],
   "score": 35,
   "firstSeen": "2026-12-11T23:21:37.314Z"
+ },
+ {
+  "id": "f2e80e672dd89277",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX3p1bGFSTXRnT3UyaHJRemc1YUtnTkdoMjdZeDE1MUJPNERmTkdqeVZBUWl2ZWJ2eDA0NENoWlhvaWZTdFd5Z00wSjlpMktxNXpnN2xIUUhrazJPUEwtaHd3NkthclExY2ZCYmxDUy1YalNacU1kSGZTdXFUUThFNmNKODJTZmlkelBSTDh3b1I4VGYzV0c0R05JZFNKVENFbVowVVFpVmNkdVdhWFFHOVVjMmZhc1VsVzA0RGZoVzFMUGQteFljdW9qeGw?oc=5",
+  "title": "Following sync teams integration, Warner Music Group reveals key leadership appointments",
+  "summary": "Following sync teams integration, Warner Music Group reveals key leadership appointments Music Week",
+  "source": "Music Week",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-11T17:24:00.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
   "id": "60ba899cfc75897f",
