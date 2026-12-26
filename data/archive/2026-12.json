@@ -1,5 +1,25 @@
 [
  {
+  "id": "d2d17349bb15e860",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOejc5Z3BkMDlTTG5sNjRCYW9XVFp6S1RfZEtqMTJ3NEkxVWdVakZIYlA3WmxBcFoybm9mRDY5LUlGT2V1bWNMbjZMUkQzNUVFb2ltNFRKM0l3TU02WjFLcjVLOWs5RFl3aWhZRXpGTDU5REdzMUtPLWpVZng1ajZyNzhjakc?oc=5",
+  "title": "The evolution of music mogul Lyor Cohen",
+  "summary": "The evolution of music mogul Lyor Cohen Financial Times",
+  "source": "Financial Times",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-26T11:00:09.000Z",
+  "entities": [
+   "youtube-music"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 27,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
   "id": "b923321db030fa3b",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXZPMGNMbmU5UkFneDEwU2w5U0c3Qmdvem1UcWVDR19XLWZIeDBfeU1jQkpHaXB0MDJ2MGVFd0FkZWE2bVFjTFB5SUV5NUJiWGxGU1Rha2FfbVZhOVZ5NXZoM012LW9sTkRuWUI5Z0M5ZTVYbFJjRExHQ0RYTlFZSmp3MkZJZVlIa3hZN1V6Qm9RcWlIVlZJLWt0QjdqQUVZc0xyT1pEUERLYkFw?oc=5",
   "title": "Hachette buys a music backlist with more than 300 books in print",
@@ -32,6 +52,22 @@
   "firstSeen": "2026-12-25T13:38:53.255Z"
  },
  {
+  "id": "2dc14304d501012f",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelpCa2tvZnJ5X1lBcXI2UG42MVZqcTVMSDh3TkNSY0NfTTNaM3pqZ2c4c2I0dFBabTlWVTM5cnFIckJmTUVjQVJ6RF9GcUNmNGdIYVdvaGdXZGx5U1FUUUUtek9LWk1aVTlJTjJWODhScWdpRTdQdHh5MG45NDU1OHgzaTE3b2c?oc=5",
+  "title": "Music Publishers' Related Anthropic Suits Charge Ahead Into 2027",
+  "summary": "Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 Digital Music News",
+  "source": "Digital Music News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-25T02:59:51.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
   "id": "9d4238ffd80b0828",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcDE0RUo0cy1FRVBBcllwRDJjNjNHdmJ2VzZpc3Y4cW1wZVJXNjRvMHZ0RzZ3QWFIWWVncW1ubVRYd0haRGxtcmVwbTZwX2ZqNEhBQzY3MjBRQ3l5YkxULTkxUWMwVHIwY2hTd0wwLU1MZHJtNldJMzg1dUVlZw?oc=5",
   "title": "Live Nation Ticketmaster Settlement: Congress Now Probes 6 Notices",
@@ -54,6 +90,22 @@
   ],
   "score": 52,
   "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
+  "id": "551fc67c91f57b93",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQU5iUFhkOGlvOUhYZjdIR1dRQ2JaMnMwYTBvcDhod21WSjdxdXFMeVk5WFlrOXUydXN5bVh6YjhHTG1LLWFFcjBGTHl2UjlscUUwbS1SZnpiek80X3BvWHEyWGxaUzlyenVfMkVGUk42c29ZTTdQV2pSMWdTaTRpbkk1LXJsYUZFNHBpdGVIaE81VGd3SXBBSnpRbURfNjlaVWIzdGpyZXY3MGtPLVlLZm9sQTFYclU?oc=5",
+  "title": "Proposed $64B deal would bring music giant to Nevada - Las Vegas Review-Journal",
+  "summary": "Proposed $64B deal would bring music giant to Nevada Las Vegas Review-Journal",
+  "source": "Google News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-24T18:42:05.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "c6454164a5f62845",
@@ -113,6 +165,38 @@
   ],
   "score": 46,
   "firstSeen": "2026-12-24T13:45:14.396Z"
+ },
+ {
+  "id": "7bab1a6526c2544f",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1CM0NVS2JQdEhmZDY3bmk4MGp0OEZJUWJZTjhkMUhQS01FMTNDX3JrTWdqZEhGa0EzZmI2bk1JUQ?oc=5",
+  "title": "NEWS",
+  "summary": "NEWS MusicRow.com",
+  "source": "MusicRow.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-23T22:24:08.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
+  "id": "c5663a75629a2b54",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53S2RiNUpYR3JHRjJ6dVAzSUR4akxZcnRMSEpvS0RfZ2JsQXc4cGx0OUdIdGd4cUNkZjJ1MmJIdnZFREQ3ZkpMZzVRbUg3dGRHRHRoeW5SNER0b2lxWlhFLTRaNTdHbVhHd3BYcmhQN0FfaXpO?oc=5",
+  "title": "Rewind: MusicRow’s Top Stories Of 2026",
+  "summary": "Rewind: MusicRow’s Top Stories Of 2026 MusicRow.com",
+  "source": "MusicRow.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-23T22:23:42.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "1d1f83270c85d927",
@@ -276,6 +360,42 @@
   "topics": [],
   "score": 22,
   "firstSeen": "2026-12-24T13:45:14.396Z"
+ },
+ {
+  "id": "d14823838337e772",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2xfcXZVTG41MVN0VTZucU9rT05VWXZicVZ3RVdHTkxCNVAyQnBLU1oyeS1URUNqektaNG1kc1lsQWdLaWNSak5xU21sRnBWMms2TXBmOVVBQW9HR1ZaR01ySUdUcDBPV1ZMLVlXeURFVFJaVzNoSGN3U1hNWW5oUVhESVQ?oc=5",
+  "title": "Universal Music Stock (UMG): Why Net Profit Fell by 88%",
+  "summary": "Universal Music Stock (UMG): Why Net Profit Fell by 88% Admirals",
+  "source": "Admirals",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-23T17:01:03.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 19,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
+  "id": "71d535b33da7698a",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0FOZUhWLTJiUEZ1ZERUMWstbTZoZzg4V25TZTJjVlJxeEVYcHZsS2V4cDRTV2xPQk5rdkZhYi1jT29paGdvZ0lNZHAybTNPNFJjeXY3ZUR6cTVzaWZCM1FudExVYkhjUDdjOXl4dWRwa1VDTWR5ci1oM0FxVEQ5Rmxoaw?oc=5",
+  "title": "Tim McGraw Signs With BBR Music Group",
+  "summary": "Tim McGraw Signs With BBR Music Group CelebrityAccess",
+  "source": "CelebrityAccess",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-23T16:42:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "45b8984c072b5279",
@@ -836,6 +956,28 @@
   "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
+  "id": "f993500f7394ab33",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTzh0N0o5STFCNXduX2g2SEI0SzdsTFlZbDZkM0pLd2tTQkpuajZGN3RzenFkSmc4U1BiQ01JN3ZjcWVSNThJcS1zVjBRbW9MNlM4enFaRmk5OG0xR0NUNHJlVW5qdnJEaEtCUDV1ZkkwZGNOYVd0UXhQZTRQNGpxckYtWGotYUpTYmpWVS1MNUdKRGxFdG1IdENESEl0Y0U2RE51VkR5bDhjam9TZDVTTWtqcHN2LWZLaC1BMTBkZ21mT2N3Y3JvRFhvcU9kMlNEWWpNancyM1VPeV9WeFFOdmU1al9FZU0wbmlnQXA5Vzd1MVR4cVE?oc=5",
+  "title": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+  "summary": "Exclusive: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-22T04:57:30.000Z",
+  "entities": [
+   "umg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 24,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
   "id": "a7d77f839999014d",
   "url": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
   "title": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits L.A.’s Largo: Concert Review",
@@ -926,6 +1068,22 @@
   "topics": [],
   "score": 19,
   "firstSeen": "2026-12-24T13:45:14.396Z"
+ },
+ {
+  "id": "e835774ed6eed5c3",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVJQZVQ1YUZxSWotRU9WTVhIcjA0a0xXV21UaFg0UENVdkZHeTFkcFZoejU4eEJsT3VEdC00QXhETUxPVFNySTk1bkZLaEVxNDFxQW83T1o2Y0UxXzV2MDBXVXdkTjE0VnJIRmZZUmNWUjdtdXVFU0F0SEJtTzVBQXg4N2gxRHJ4MjhtTDBGTjhHQXRYUVl3dzNFcGtuNnUtNUtpU3daRzV5UG5XdXNQSEt4NTc0bURSWWdoN3V3?oc=5",
+  "title": "Augustus Minerals Raises $900,000 via Share Placement to Fund Music Well Drilling",
+  "summary": "Augustus Minerals Raises $900,000 via Share Placement to Fund Music Well Drilling Kalkine",
+  "source": "Kalkine",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-21T23:15:02.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "c0ddff9b35c55a5e",
@@ -1156,6 +1314,26 @@
   "firstSeen": "2026-12-22T13:55:16.091Z"
  },
  {
+  "id": "40706bc18e197882",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tV2lIejlGUEd5WUtqYlUwM0s2ZlhWb180eEhfTGVOLTZwMUpEUHpTclZ6c2o5NmVPVnBKOXZpcV9lOV93OVo5aDB5MGRmcFNyb1lwUG11WUNwZDZHcFgyUl94b2tuOTVoSTlmMldQSG1wUzRw?oc=5",
+  "title": "Statement on the Passing of Frankie Valli",
+  "summary": "Statement on the Passing of Frankie Valli Warner Music Group",
+  "source": "Warner Music Group",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-21T18:09:21.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 16,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
   "id": "b8553120d1513f5c",
   "url": "https://www.billboard.com/pro/top-2026-music-lawsuits-doechii-gotye-prince-estate-battle/",
   "title": "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
@@ -1170,6 +1348,22 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-22T13:55:16.091Z"
+ },
+ {
+  "id": "c22bcc98d08d89cc",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1scEQ2YXAtOFpzaXY5MEcwU1hHU1phLUplMFVpQW9GU2gyMWJoLWdDaVUwYkdlb3ViNWVtazRlNFh5eHdMQmNBNDBodm9rVElrMTVKZWFtVml4Q1dB?oc=5",
+  "title": "All Of Us | Epic Viking Hip-Hop & Norse Battle Anthem (Official Music Video) ⚔️🔥",
+  "summary": "All Of Us | Epic Viking Hip-Hop & Norse Battle Anthem (Official Music Video) ⚔️🔥 YouTube",
+  "source": "YouTube",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-21T16:53:12.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "9a86f76799fac195",
@@ -1593,6 +1787,22 @@
   "firstSeen": "2026-12-23T13:40:07.300Z"
  },
  {
+  "id": "a768f9b3637f14b4",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3c4U0owa2ZpSWJDX05QdE1qeDZNQTdibWhnMGtLNWxqSHlZN25WOGdsVXVQRk5qZlZyb09ua25kOHQyOVY2M3M3U1B4Yk9WTVA5NV9zU2hXdjlrR0FaVUVMSVd6aHlkbGs2eVFrLXBzZEczUFJkNzNNVV9YUkpKUTZ0R0U?oc=5",
+  "title": "Music royalties from digital platforms are being distributed; creators and publishers are urged to come forward with written agreements",
+  "summary": "Music royalties from digital platforms are being distributed; creators and publishers are urged to come forward with written agreements TechPana",
+  "source": "TechPana",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-19T13:54:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
   "id": "2f63c743069bb7da",
   "url": "https://news.pollstar.com/2026/12/19/marshall-arts-ltd-50th-anniversary-hub/",
   "title": "Marshall Arts Ltd. 50th Anniversary Hub",
@@ -1802,6 +2012,26 @@
   "topics": [],
   "score": 22,
   "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "7fbdce20a13cef25",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSjZNeERnZ3ZXQlpjS1A0V0tFbk1uSUZ2QUZCcUt4b2RjNV80ZldMME92aU1yNmhaMlBHWHJ2VDk4MjhZd0F0SEVDUzc2TFRnQmhMM251SU1oSGtEODlNOXdoUzFDeEUtekNkZjg2Q3Vma1V4dDEzNHo2S1NfQkpaMVNyR0FOOUZrMTZSZ3c0dnRJSXFYSWE4X2plWGZra2xLM3ZyUTZkd2F3N1dUN3NrQXhPU2pNLW51Z2NJV3l1WW9fN3NreS0zR2k2aFRqbXhB?oc=5",
+  "title": "Warner Music Group updates executive contracts for Tom Corson and Guy Moot",
+  "summary": "Warner Music Group updates executive contracts for Tom Corson and Guy Moot Investing.com Nigeria",
+  "source": "Investing.com Nigeria",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T23:46:05.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 14,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "4a863a853f51eb8c",
@@ -2141,6 +2371,22 @@
   ],
   "score": 28,
   "firstSeen": "2026-12-19T11:57:04.474Z"
+ },
+ {
+  "id": "177ca4f1b3848b9d",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE1YODUwaVZGWVh5M19NcmNVdzI0LU4zN01SbzZTbWxaZmpRakdBNE5tMzkxVGJXNE5SLW5EZU04b1Y4TW1WTTRPa3ZxanlBVlFnT3F0dEdpQ3JMdUlhY2JOUUhaaElWTTgyZU1SOWVwbm9aQ3VsV1ZOdDB3SVplVnM3ek1qdWUxRHU3Q1FxNnpVamlGamVIb0pKSU1LNGNHMUQxSQ?oc=5",
+  "title": "2027 Music Industry Predictions From Lumoza’s CEO",
+  "summary": "2027 Music Industry Predictions From Lumoza’s CEO InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T17:16:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-26T12:55:50.068Z"
  },
  {
   "id": "decea024dcd55629",
