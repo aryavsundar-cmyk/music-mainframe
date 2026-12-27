@@ -1,5 +1,41 @@
 [
  {
+  "id": "a84c1be8d77856c6",
+  "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+  "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+  "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media. “Enjoy my mixtape or don’t but i hope you do,” she wrote on…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-26T19:55:51.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
+  "id": "9405c1e291d5100c",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkp0TEVfSl91aXcySlRQcEYzZEoxN0ZoSUJycDUxalN4aXU2YUQ4UEw1c2NZYzdqU0QyQTlxRzFXMHNfaTdDdXczcGFCTUZwUUJiTDZrdndra0RuTlctZTZvbE12UVQ4eVVFMUtwQngwVG42MUVyTHZTTkRvc0tpenBxeXBGRkVGdmZ4TkhYMVZVNkV0T2c?oc=5",
+  "title": "Warner Music Group (WMG), Why Is It Getting Fresh Attention Now?",
+  "summary": "Warner Music Group (WMG), Why Is It Getting Fresh Attention Now? Yahoo Finance",
+  "source": "Yahoo Finance",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-26T15:08:36.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [],
+  "score": 24,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
   "id": "d2d17349bb15e860",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOejc5Z3BkMDlTTG5sNjRCYW9XVFp6S1RfZEtqMTJ3NEkxVWdVakZIYlA3WmxBcFoybm9mRDY5LUlGT2V1bWNMbjZMUkQzNUVFb2ltNFRKM0l3TU02WjFLcjVLOWs5RFl3aWhZRXpGTDU5REdzMUtPLWpVZng1ajZyNzhjakc?oc=5",
   "title": "The evolution of music mogul Lyor Cohen",
@@ -18,6 +54,38 @@
   "topics": [],
   "score": 27,
   "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
+  "id": "e207a3fb0df35242",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sbUl4VS1jU19yQWpxQi1vVjVFUjBrbndRUEViTlV6QmE4UjBWZjlqLVN6anhoT0ZnWmxOSk5NVVdkZndmd0pxeUpRZmttcDcwektPZ2FHd1dzakhUYVZHMG4yUjB1VjdjZmFiT0p1RkIyTUU5Nk9LV3pR?oc=5",
+  "title": "Sauti Sol's Sh50 million investment exposes the difficult economics of building a Kenyan music business",
+  "summary": "Sauti Sol's Sh50 million investment exposes the difficult economics of building a Kenyan music business TechTrendsKE",
+  "source": "TechTrendsKE",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-26T09:26:52.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
+  "id": "39b9ca86f12e1c4b",
+  "url": "https://www.digitalmusicnews.com/2026/12/25/musicians-on-call-holidays-2026/",
+  "title": "The Music Industry Gives Back: This Holiday Season, Musicians On Call Has Been Touring Nationwide With EJAE, Walker Hayes, Alex Warren, Mickey Guyton, and More Joining In",
+  "summary": "Lindsay Ell, Charles Esten, Tigirlily Gold, and additional artists joined Musicians On Call this holiday season to deliver the healing power of music to hospital patients, families, and caregivers. From lighting up the Manhattan skyline to singing beside hospital beds, Musicians…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-25T17:42:41.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
  },
  {
   "id": "b923321db030fa3b",
@@ -66,6 +134,40 @@
   "topics": [],
   "score": 5,
   "firstSeen": "2026-12-26T12:55:50.068Z"
+ },
+ {
+  "id": "6a82026d4800dfb6",
+  "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
+  "title": "Multiple Music Publisher Lawsuits Against Anthropic Are Suddenly Moving Forward in Lockstep. Is a Game-Changing Settlement on the Horizon?",
+  "summary": "Music publishers are now litigating against Anthropic across at least eight separate-but-similar copyright infringement and DMCA actions. Will the highly coordinated lawsuits deliver a massive settlement in 2027? That all-important question is taking center stage as the latest o…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-25T02:54:22.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "litigation"
+  ],
+  "score": 13,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
+  "id": "bec75076506849d5",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUi1aM2E2dE1FXzE1QjNTSUJBWU1sMDZKTncybld2QnBIVmNIc2pIMlpuelFPaWhLVE5ZZVB3cG43Qm9Sa2YtMEU2Vy1iSFVDeTREdUlfd3hVM05lNXBSeF9iZl9ydmlNU09IS3pyUkg4bHU2WHFrNlp4cVZuaC1ZUA?oc=5",
+  "title": "Christmas Songs Earn Millions Each Year As Mariah Carey Leads Global Streaming Race",
+  "summary": "Christmas Songs Earn Millions Each Year As Mariah Carey Leads Global Streaming Race Noise11",
+  "source": "Noise11",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-24T23:25:39.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
  },
  {
   "id": "9d4238ffd80b0828",
@@ -124,6 +226,22 @@
   ],
   "score": 15,
   "firstSeen": "2026-12-25T13:38:53.255Z"
+ },
+ {
+  "id": "cc2e35942e2a98bb",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzJZMjVnTThUYTd1MVBjMEhLeVdJQnp4NzRQb1JndXUwc0MtaXBlWlhQMmFQZmZ1cmRPSVN4TWpyLW9EeTU5OVZ2NnByOFlZV1A4a0Y5UHhMdmVTZUNCZFRqeWpOWG5aWmZSWkNMTm5IZGZFTjBhVTExZWs4STE4eENWRFlWOFhmUFF2cU5FNnlCVUJ2NXA0V3g4MHdmQ2kwMEN3ZXhwWDEzVWM?oc=5",
+  "title": "Usher, Big Sean, and Industry Partners Commit $5 Million to Train Young Music and Live Event Workers",
+  "summary": "Usher, Big Sean, and Industry Partners Commit $5 Million to Train Young Music and Live Event Workers VIBE.com",
+  "source": "VIBE.com",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-24T15:45:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
  },
  {
   "id": "249e4eaf31433aa4",
@@ -2887,6 +3005,22 @@
   "topics": [],
   "score": 27,
   "firstSeen": "2026-12-18T12:36:41.014Z"
+ },
+ {
+  "id": "92aed84ab539d687",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmRpM1FLX3JnbEF6a1lNbnpqcmc5cDYwbHE0ZjNTYkhMNS1LSWYyNkVyNHUyS0UwOTlwZzc3ck1LeUtSSzU2SUhfZEk5SEFmd1EwV0dJeDNhZFRrV0tySVlLYlAtZVAydlpwZlEwUGFOV3owcFh2WTdqcjJKaExfZnlTREg4VkpRR3Jja09xQlNOdUo5blNRQw?oc=5",
+  "title": "Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis",
+  "summary": "Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis Variety",
+  "source": "Variety",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
  },
  {
   "id": "4d2a7730e5b7a114",
@@ -8119,6 +8253,45 @@
   ],
   "score": 36,
   "firstSeen": "2026-12-15T01:28:51.941Z"
+ },
+ {
+  "id": "0258f124618b9060",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlh5a3kwUmlwSmhidmo5Z2taMEFKRl9iV2xOTWJBa1RQRjVIb1E2dlJpeXNmM1lmSDJDZmlZWGxoNkVqT1hyTzBSalNnNG00ZFNJdjdTT0xSRzFvU2ZLTGVmSENwWHFPc1ZNSkZYc3k4dDFUQUI1YW5WVURqOFNzb092NUlZWHZ6QU1LSG9hakJpWktYclRrX25VYjZMSm4zdWxkRjN2RTEwLXlpU19FalJwZDdQZm9VbVc2SlI3U3g?oc=5",
+  "title": "Jury finds Live Nation, Ticketmaster committed antitrust violations",
+  "summary": "Jury finds Live Nation, Ticketmaster committed antitrust violations Courthouse News",
+  "source": "Courthouse News",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-14T08:00:00.000Z",
+  "entities": [
+   "live-nation",
+   "ticketmaster"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 36,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
+  "id": "99628335c0f55e8f",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeDFBalRoRVAzbjFQQjBtYkd5amtJd0tvMEl5Yk8zQkEyNWhTZHpyTFdqcFl5UWZHWmJTRTM4aGRheXJSVXlJVTY5eWc2b2hYZVN1U3g0SjJTV1RPQzhSdkU0WmEyYUUtWVpXWU1pUkdKVEsyRlRXMkJ4b1kyeWlvSlBST2F4WHRNaEFyTGdXZUQxaFc5NEVEUUkxTVFabFRCTzZiVDNDLWV5azFzek5kUm9SWE5ReU5sbjh0WldqT3lXVEhQMlBoQ3dkaWJ1ZlcySVhIMzFwMEUtOUFXSlRxbm5fd2pTZ2RJS3hkc9IB8gFBVV95cUxOa0tTaWI1UlJ3b3dpZ0ZET0tWY01nRnBVcHo3QXd1RWt5b2VVQ3VlcW1TX2RfSVRHV3J3QnFhd3J0dGVCZjRCbkYxUjZuaTloakhrR2s3YzN4NHhkVDh6cFhkbXRRbkJBZFNlRG90RHhKVl9DUnl0NXJRazdjUHBOcWtKRG1tVFp6cVFtbUprVW5PaDVfcFBRdWZaWUtRVXhJVWVfVUVtVU9WSlRwbm5ibXZnVEdXNE9YSHQzQWpIc2d6RHlCdTU5dEJhQjNHNDFQOVpXMllXLVBfVHFubHBhRTZDRkRDUDlUT043aDZkRHRJZw?oc=5",
+  "title": "Bombay HC says social media music library access does not permit commercial use without licence",
+  "summary": "Bombay HC says social media music library access does not permit commercial use without licence Storyboard18",
+  "source": "Storyboard18",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-14T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 0,
+  "firstSeen": "2026-12-27T13:06:55.707Z"
  },
  {
   "id": "c48039d6fd90ee8a",
