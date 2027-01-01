@@ -1,5 +1,183 @@
 [
  {
+  "id": "3ab909a10fa5a468",
+  "url": "https://www.digitalmusicnews.com/2026/12/31/lil-tony-arrest-felony-murder/",
+  "title": "Rapper Lil Tony Arrested on Felony Murder and Aggravated Assault Charges 18 Months Following Fatal Atlanta Shooting",
+  "summary": "Rapper Lil Tony (real name Tekai Key) has been arrested on a felony murder charge in connection with a 2025 shooting in his native Atlanta. The Atlanta PD’s Fugitive Unit, the FBI Violent Crime Task Force, and other agencies apprehended the “Thou Shalt Not Murder” artist on Dece…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T22:38:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "e369d721c5906ad1",
+  "url": "https://www.billboard.com/lists/music-industry-deaths-2026-executives-songwriters-lost/",
+  "title": "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
+  "summary": "From record label titans to beloved session musicians, the industry lost a wealth of talented people this year.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T21:22:28.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "0034dfe7b222ed47",
+  "url": "https://www.digitalmusicnews.com/2026/12/31/axs-securemypass-trademark-lawsuit/",
+  "title": "Exclusive: AXS Wins Decisive Judgment Over SecureMyPass; Defendant Ordered to Pay $1.3 Million, Slapped With Sweeping Permanent Injunction",
+  "summary": "Back in January, AEG’s AXS sued SecureMyPass (SMP) for allegedly enabling brokers to sell counterfeit event tickets to unsuspecting consumers. Now, the defendant has been slapped with a permanent injunction and ordered to pay nearly $1.3 million. District Judge Sherilyn Garnett…",
+  "source": "Digital Music News",
+  "sourceId": "dmn",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T20:09:19.000Z",
+  "entities": [
+   "aeg"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 28,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "af1c5dade5da9f74",
+  "url": "https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/",
+  "title": "The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum",
+  "summary": "The company's catalog includes songs by BTS, BLACKPINK, Adele and Dua Lipa.",
+  "source": "Billboard Business",
+  "sourceId": "billboard-biz",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T19:03:58.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [
+   "catalog-deal"
+  ],
+  "score": 22,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "47d86f05b7e340ae",
+  "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
+  "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+  "summary": "Millions of viewers who’ve watched “The Mis-Adventures of Cliff Booth” on Netflix or in theaters have come away asking a crucial question: Is the title character alive or dead at the end of the movie? (Or, if the answer might be barely alive, what are his prospects for even surv…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T18:58:30.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "65d46a9654dcb075",
+  "url": "https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/",
+  "title": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring",
+  "summary": "Lana Del Rey kept her promise that she’d reveal something on New Year’s Eve as she announced two albums, “Stove” and “You’ve Got a Friend,” both releasing on April 16, 2027. The singer-songwriter revealed the pair of albums on her website along with their respective tracklists.…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T18:11:13.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "eac4bfa4b7b991e1",
+  "url": "https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/",
+  "title": "Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026",
+  "summary": "Fast-rising pop star Adéla is closing out her breakthrough year with a new song and video, “Nasty Dirty Gross,” released on the morning of New Year’s Eve. First performed at her debut solo live shows in October, the studio recording of the song arrives with a music video directe…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T17:39:38.000Z",
+  "entities": [
+   "hipgnosis-songs-fund"
+  ],
+  "types": [
+   "catalog-fund"
+  ],
+  "topics": [],
+  "score": 28,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "b392d89f8ba5fdf1",
+  "url": "https://news.pollstar.com/2026/12/31/refuge-nyc-bets-on-marathon-format-for-eternia-its-63-hour-new-years-celebration/",
+  "title": "Spare 63 Hours? Check Out Refuge NYC ‘Eternia’ New Year’s Celebration",
+  "summary": "Please login to your Pollstar subscriber account to view this content.",
+  "source": "Pollstar",
+  "sourceId": "pollstar",
+  "category": "live",
+  "kind": "news",
+  "publishedAt": "2026-12-31T16:42:03.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "839c6ac85fc3d392",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXVtN1QwMjZjQmdtN0ZGTUpfUHF6OTVXWVNkQUFXQjlTX2RLRWQxYXJYYVJTSGRUempLTnNWNjl0ZDB1ZmpIV2VDb1lOSjhkM0tXM2MyellwZGRyTWc2SUJRclNCYUVIaEhqSTNoOVhoX1hRd0lBN2NROVpqdEhhdFlNTjBEUTFkUEE?oc=5",
+  "title": "Best AI Music Generator 2027: MakeBestMusic vs Suno",
+  "summary": "Best AI Music Generator 2027: MakeBestMusic vs Suno Nerdbot",
+  "source": "Nerdbot",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-31T16:24:47.000Z",
+  "entities": [
+   "suno"
+  ],
+  "types": [
+   "music-tech"
+  ],
+  "topics": [
+   "ai"
+  ],
+  "score": 26,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "5be8ec7c7c3d7c14",
+  "url": "https://variety.com/2026/film/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-1236985394/",
+  "title": "Remembering Celebrities Who Died in 2026",
+  "summary": "If it seems like this year has been rougher than usual for the deaths of entertainment icons, a case could certainly be made that it’s true. From Bob Weir in January to Clint Eastwood on Dec. 22, it’s been a long year of sad goodbyes to some of the greats of film, television and…",
+  "source": "Variety Music",
+  "sourceId": "variety-music",
+  "category": "trade",
+  "kind": "news",
+  "publishedAt": "2026-12-31T15:30:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 10,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
   "id": "82506b5b293ad3a0",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTzRXSUNBNGd3emVzd1lYVENiZVdqZjVOdTBRVzFjMFljM00tMklxelZKQjg4SHU3ZFYxOEJ3OHFMeS1ncERXN1NVVHpTMXpMcmZLQWN3ZUxER2k5Z2VBeWJmNnVlSDZBdFhwQUp2QlpVQ2FmRFE?oc=5",
   "title": "The Issues That Will Define the Canadian Music Industry in 2027: AI, Funding, Tensions with the U.S. & More",
@@ -67,6 +245,28 @@
   "topics": [],
   "score": 15,
   "firstSeen": "2026-12-31T14:25:40.709Z"
+ },
+ {
+  "id": "f852ad481ab8dda6",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcU56aTNEM0ZCb2JhY0twTDdoVWNFZVR4OVY2UVJwUy03dTBTX1g3TklOWjR4WTl6eXl1czAwTjJiZjZRY1Jxd3Bfa3BVLXZWM3NueEhYT3NXQmNsRzZCck5CbndpSlEzTjVFeVB4X3c4QVBwZmpkMUJOcE5EdFlVNjdjWTZqSUlNM1NwaTYtWG90eGlQS0FJdG9OOUJldlEwVkY1R01qVmJwaDhVWER0MkQxZENPMUJ5TG5jNEw3SkNMbDNkTWlWa2xKb25IWDBqWmtQQXB3Z0NPSDNqM0VMcGRjeWtoTzA?oc=5",
+  "title": "Warner Music Group Sues Crumbl Cookies Over Use Of Music In Social Media Posts",
+  "summary": "Warner Music Group Sues Crumbl Cookies Over Use Of Music In Social Media Posts Legal 500",
+  "source": "Legal 500",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-31T07:54:43.000Z",
+  "entities": [
+   "wmg"
+  ],
+  "types": [
+   "label"
+  ],
+  "topics": [
+   "litigation"
+  ],
+  "score": 27,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
  },
  {
   "id": "3f0469b9efee753b",
@@ -365,6 +565,26 @@
   "firstSeen": "2026-12-31T14:25:40.709Z"
  },
  {
+  "id": "976a15997065b7c6",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTFpURi03M1A0Tlg4eTN0WFVnYnhpSk1ER3JNdGJaZnItVk10NWtEYk5wdmhhOEdxNE5ZME1JN2FMRDBDUFE0SlEyQ1BrRm03S045clF3RVdVSFVCbWE1cm5hNjZqeGVSU1F2a2pqRFZ2ei1XV2c?oc=5",
+  "title": "Dolly Parton, AI, Live Nation and the Music Stories That Defined 2026",
+  "summary": "Dolly Parton, AI, Live Nation and the Music Stories That Defined 2026 The Hollywood Reporter",
+  "source": "The Hollywood Reporter",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-30T16:00:00.000Z",
+  "entities": [
+   "live-nation"
+  ],
+  "types": [
+   "live"
+  ],
+  "topics": [],
+  "score": 15,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
   "id": "831acfc3dcd821a0",
   "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
   "title": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
@@ -379,6 +599,26 @@
   "topics": [],
   "score": 10,
   "firstSeen": "2026-12-31T14:25:40.709Z"
+ },
+ {
+  "id": "bfe9b95c9a2682b7",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHBlVm9kV1ZrelpkWDVtT01WT1FmVlFqMDVYcEhWOE4yVVN6UFdsTlhEd2xHM1NiTXZrOGVleXlhUGY0SWRjRzBNV0daOTJzYi1TWUJXejZXUXRFcFVjT1N1WnlEVVF2LS1lTTNZUXdEU1JoRHJNdzBTSjNrakpqWHpmNHFPQWdQUkx5M080Sk10NjNVLUE?oc=5",
+  "title": "Should You Enroll Every Song in Spotify Discovery Mode? (I Tested It)",
+  "summary": "Should You Enroll Every Song in Spotify Discovery Mode? (I Tested It) Hypebot",
+  "source": "Hypebot",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-30T14:55:52.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 17,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
  },
  {
   "id": "0814303cc95121ea",
@@ -855,6 +1095,22 @@
   "firstSeen": "2026-12-30T14:13:20.809Z"
  },
  {
+  "id": "5d8a6080f16f59f5",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjNXV0NiMmhIY0tkZTN0VDNmQ2ZIbm43TDBTTDdYOTNNY1UtaUc1bmZfNURSVXdVSjB4ZTNBdjl6LXNENl9MVXRoTVV2SnFPUThmM2Uyc2lyYXRwalNVb3k4OGZESHBMMWR6dTlMWFo1T3BoSHZHTUxWbThXRW5JUkhOTk1naUtaNThBV0pCWWJCYUpQWVpWemE0UWswcFhFc21ES3V5dEowN2Zq?oc=5",
+  "title": "2027 Music Industry Predictions: Royalty Fraud Prevention",
+  "summary": "2027 Music Industry Predictions: Royalty Fraud Prevention InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-29T16:51:14.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 5,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
   "id": "7a36ee1397aab1c9",
   "url": "https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
   "title": "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
@@ -940,6 +1196,38 @@
   "topics": [],
   "score": 5,
   "firstSeen": "2026-12-30T14:13:20.809Z"
+ },
+ {
+  "id": "f00f32676fb04679",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVhUbzZYMUlQdE4xRHJYaWMxbm9QQmE0ZE5oY3h4TmlkTU5NaUN2OTZwNGlfUEhzTTNxa25oSExoRllpSnVfS21FTm1YTjNQaFNGdzJla2hrM0tRUVJjdk1nTEF3dS1IYmlRZU1SazJmeU16VmhLUHAzb1NzMFFyUjFjSm9oM3dZellmUGRyQkxrUGQ1eE9NbXhvUmlkSTdMX09YTzJaaDRtdVZFRW1FTUJvNmpueVBRWFd2V0xhZjVOY3BET0hKNGZJa2k?oc=5",
+  "title": "Distributor Delivery vs Collector Registration: ISRC Payer Map",
+  "summary": "Distributor Delivery vs Collector Registration: ISRC Payer Map InterSpace Music Distribution",
+  "source": "InterSpace Music Distribution",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-29T08:53:47.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
+ },
+ {
+  "id": "825988e36906209a",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WQUl0V3NpMEF5SWxQRFVTUWdXVHE1dUVNY2lNcjBseDZsMWI2ZWc2VGVXemx1bzkwX3EzY3RUbEN1WFFHVHhrTXlyd084NlZFRDNKY1pSRFRQVGMyZHA5dVVudWdUZ2RKcU1iSG5BcUR0YkZ1?oc=5",
+  "title": "How to Upload Your Music to All Streaming Platforms",
+  "summary": "How to Upload Your Music to All Streaming Platforms Ones To Watch",
+  "source": "Ones To Watch",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-29T08:00:00.000Z",
+  "entities": [],
+  "types": [],
+  "topics": [],
+  "score": 2,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
  },
  {
   "id": "8ebb4be97616022d",
@@ -1891,6 +2179,26 @@
   "topics": [],
   "score": 5,
   "firstSeen": "2026-12-27T13:06:55.707Z"
+ },
+ {
+  "id": "5a603ebdd21d2391",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VY2N4QmpZWThBZVhZY1lUTFRicVVjZmFpeFdGNFFMdHlXcFJWUFlhTmRfS3BCdDktTHdvMTlJQm5aek9WWWZueDFCeDI2S3VMd2wtZnktOUdtTklrbFpkOVR4RVhaZ3o2bllfZ05zajl5bDc1Sk4yell3?oc=5",
+  "title": "How to Discover New Music Beyond Spotify Playlists",
+  "summary": "How to Discover New Music Beyond Spotify Playlists Ones To Watch",
+  "source": "Ones To Watch",
+  "sourceId": "google_news",
+  "category": "search",
+  "kind": "news",
+  "publishedAt": "2026-12-24T08:00:00.000Z",
+  "entities": [
+   "spotify"
+  ],
+  "types": [
+   "dsp"
+  ],
+  "topics": [],
+  "score": 12,
+  "firstSeen": "2027-01-01T14:53:33.686Z"
  },
  {
   "id": "8de65383bf02912a",
